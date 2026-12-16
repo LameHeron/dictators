@@ -3,6 +3,7 @@ order: 20
 name: {en: Despotism, ru: Деспотия}
 max_rate: 60
 policy_slots: {military: 1, economic: 1}   # civic cards this government can hold
+state_policy: {min: {repression: 1}}   # bounds of the state policy axes (core/state_policy.gd)
 effects:
 - {kind: tile_penalty, threshold: 2, value: 1}
 - {kind: corruption_pct, value: 30}

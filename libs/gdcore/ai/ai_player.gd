@@ -25,6 +25,7 @@ func play_turn(world: World, p: Player) -> void:
 	_manage_religion(world, p)
 	Religion.ai_turn(world, p.id)
 	Policies.ai_fill(world, p.id)
+	StatePolicy.ai_update(world, p.id)
 	_diplomacy(world, p)
 	Diplomacy.ai_turn(world, p.id)
 	Pipelines.ai_turn(world, p.id)

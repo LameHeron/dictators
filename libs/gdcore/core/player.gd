@@ -30,6 +30,8 @@ var religion: String = ""         # id of the religion this player founded
 var policies: Dictionary = {}     # slot key ("economic:0") -> civic id whose card is in it (see Policies)
 var policy_free: bool = false     # cards may change for free (a civic was just adopted or the government changed)
 var tax_level: String = ""        # taxation level id from rules.taxes ("" = default, see Taxes)
+var state_policy: Dictionary = {}       # state policy axis id -> level (see StatePolicy)
+var state_policy_turn: Dictionary = {}  # axis id -> turn of its last change
 var visibility: PackedByteArray = PackedByteArray()
 var visible_cells: PackedInt32Array = PackedInt32Array()  # cache of VIS_VISIBLE indices, not saved
 var met: Dictionary = {}          # player id -> true
@@ -71,6 +73,7 @@ func to_dict() -> Dictionary:
 		"government": government, "target_government": target_government, "anarchy_turns": anarchy_turns,
 		"faith": faith, "religion": religion,
 		"policies": policies.duplicate(), "policy_free": policy_free, "tax_level": tax_level,
+		"state_policy": state_policy.duplicate(), "state_policy_turn": state_policy_turn.duplicate(),
 		"visibility": Marshalls.raw_to_base64(visibility),
 		"met": met.keys(), "at_war": _int_keys(at_war), "peace_since": _int_keys(peace_since),
 		"city_name_index": city_name_index, "units_built": units_built, "era": era, "ai_goal": ai_goal, "seen_wonders": seen_wonders.duplicate(), "gp_points": gp_points.duplicate(), "great_works": great_works, "projects": projects.duplicate(), "culture_total": culture_total, "tourism_total": tourism_total, "gp_count": gp_count.duplicate(),
@@ -128,6 +131,10 @@ static func from_dict(d: Dictionary) -> Player:
 		p.policies[k4] = str(d["policies"][k4])
 	p.policy_free = bool(d.get("policy_free", false))
 	p.tax_level = str(d.get("tax_level", ""))
+	for k5: String in (d.get("state_policy", {}) as Dictionary):
+		p.state_policy[k5] = int(d["state_policy"][k5])
+	for k6: String in (d.get("state_policy_turn", {}) as Dictionary):
+		p.state_policy_turn[k6] = int(d["state_policy_turn"][k6])
 	p.visibility = Marshalls.base64_to_raw(str(d.get("visibility", "")))
 	for m: Variant in d.get("met", []):
 		p.met[int(m)] = true

@@ -279,7 +279,11 @@ func _rebuild() -> void:
 	bars.add_theme_constant_override("h_separation", 8)
 	_side.add_child(bars)
 	bars.add_child(UiKit.icon_rect(UiKit.yield_icon("food"), 20))
-	bars.add_child(UiKit.progress(c.food, box, Color("#5aa83a"), "%d/%d (%+d) · %s" % [c.food, box, surplus, growth], 360, 18))
+	var birth: Dictionary = rep.get("birth", {"pct": 100})
+	var food_bar: Control = UiKit.progress(c.food, box, Color("#5aa83a"), "%d/%d (%+d) · %s · %s" % [c.food, box, surplus, growth, Data.t("city_birth", [int(birth["pct"])])], 360, 18)
+	if birth.has("policy"):
+		food_bar.tooltip_text = Data.t("city_birth_parts", [int(birth["policy"]), int(birth["freedom"]), int(birth["education"]), int(birth["medicine"]), int(birth["wealth"])])
+	bars.add_child(food_bar)
 	var prod_cost: int = 1
 	var prod_name: String = Data.t("city_nothing")
 	if not c.production.is_empty():

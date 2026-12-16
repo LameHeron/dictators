@@ -4,6 +4,7 @@ name: {en: Communism, ru: Коммунизм}
 requires_civic: class_struggle
 max_rate: 80
 policy_slots: {military: 2, economic: 3, diplomatic: 1}   # civic cards this government can hold
+state_policy: {min: {monopolies: 2, propaganda: 1, education: 2}, max: {religion: 1}}   # bounds of the state policy axes
 effects:
 - {kind: corruption_reduction, value: 40}
 - {kind: production_pct, target: building, value: 15}

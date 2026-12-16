@@ -30,7 +30,7 @@ const SPEC: Dictionary = {
 	# Knowledge and government.
 	"set_research": "ps", "set_research_goal": "ps", "set_civic": "ps", "set_rates": "pii",
 	"change_government": "ps", "found_religion": "pss?b", "adopt_belief": "ps",
-	"open_dogma_slot": "p", "set_policy": "pss", "tax_step": "pi",
+	"open_dogma_slot": "p", "set_policy": "pss", "tax_step": "pi", "state_policy_step": "psi",
 	# Diplomacy.
 	"declare_war": "pP", "propose_peace": "pP", "answer_peace": "Pb",
 	"propose_deal": "pPaa", "answer_deal": "ib", "congress_vote": "psb",
@@ -277,6 +277,8 @@ static func apply(world: World, cmd: Dictionary) -> Variant:
 			return Policies.set_card(world, a[0], a[1], a[2])
 		"tax_step":
 			return Taxes.step(world, a[0], a[1])
+		"state_policy_step":
+			return StatePolicy.step(world, a[0], a[1], a[2])
 		"declare_war":
 			return world.declare_war(a[0], a[1])
 		"propose_peace":

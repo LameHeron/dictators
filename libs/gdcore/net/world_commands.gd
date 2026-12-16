@@ -172,6 +172,9 @@ func set_policy(pid: int, key: String, civic_id: String) -> bool:
 func tax_step(pid: int, delta: int) -> bool:
 	return _ok(run("tax_step", [pid, delta]))
 
+func state_policy_step(pid: int, axis_id: String, delta: int) -> bool:
+	return _ok(run("state_policy_step", [pid, axis_id, delta]))
+
 # ---------------------------------------------------------------- diplomacy
 
 func declare_war(a: int, b: int) -> bool:

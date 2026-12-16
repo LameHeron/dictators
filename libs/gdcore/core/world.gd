@@ -1975,6 +1975,7 @@ func _set_government(p: Player, gov_id: String) -> void:
 	p.anarchy_turns = 0
 	p.policy_free = true
 	Policies.prune(self, p.id)
+	StatePolicy.clamp_all(self, p.id)
 	_clamp_rates(p)
 	if p.science_rate + p.luxury_rate == 0:
 		p.science_rate = mini(max_rate(p.id), data.rule_int("economy.default_science_rate", 50))

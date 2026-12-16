@@ -405,6 +405,232 @@ rules:
       - { id: high,     gold_pct: 30,  content: -1, support: -5 }
       - { id: extortionate, gold_pct: 70, content: -2, support: -12 }
 
+  # State policy (core/state_policy.gd): the dictator's dials. Each axis runs
+  # from 0 (free) to 4 (total control); a level's effects replace the previous
+  # level's. Governments bound the axes (governments state_policy: {min, max});
+  # an axis moves one step per turn. Liberty (all axes low) helps science and
+  # creativity but costs support and war resolve; control buys stability,
+  # discipline and births at the price of science, culture and gold.
+  # Extra effect kinds: growth_pct (birth rate), war_support (support while at
+  # war), revolt_pct (chance of revolts), great_people_pct.
+  state_policy:
+    axes:
+      - id: propaganda
+        default: 1
+        levels:
+          - effects:   # free press
+            - { kind: yield_pct, yield: culture, value: 10 }
+            - { kind: yield_pct, yield: science, value: 5 }
+            - { kind: war_support, value: -10 }
+            - { kind: support, value: -3 }
+          - effects: []
+          - effects:
+            - { kind: support, value: 4 }
+            - { kind: war_support, value: 5 }
+            - { kind: yield_pct, yield: culture, value: -5 }
+            - { kind: yield_pct, yield: gold, value: -4 }
+          - requires_tech: printing_press
+            effects:
+            - { kind: support, value: 8 }
+            - { kind: war_support, value: 10 }
+            - { kind: war_unhappiness, value: -1 }
+            - { kind: yield_pct, yield: culture, value: -10 }
+            - { kind: yield_pct, yield: gold, value: -8 }
+          - requires_tech: radio
+            effects:
+            - { kind: support, value: 12 }
+            - { kind: war_support, value: 20 }
+            - { kind: war_unhappiness, value: -2 }
+            - { kind: yield_pct, yield: culture, value: -20 }
+            - { kind: yield_pct, yield: science, value: -5 }
+            - { kind: yield_pct, yield: gold, value: -12 }
+      - id: religion
+        default: 1
+        levels:
+          - effects:   # secular state
+            - { kind: yield_pct, yield: science, value: 5 }
+            - { kind: yield_pct, yield: faith, value: -25 }
+            - { kind: growth_pct, value: -5 }
+          - effects: []
+          - effects:
+            - { kind: yield_pct, yield: faith, value: 15 }
+            - { kind: religion_pressure, value: 2 }
+            - { kind: growth_pct, value: 5 }
+            - { kind: support, value: 2 }
+            - { kind: yield_pct, yield: science, value: -5 }
+          - requires_tech: monotheism
+            effects:
+            - { kind: yield_pct, yield: faith, value: 30 }
+            - { kind: religion_pressure, value: 4 }
+            - { kind: growth_pct, value: 10 }
+            - { kind: support, value: 4 }
+            - { kind: yield_pct, yield: science, value: -10 }
+            - { kind: yield_pct, yield: culture, value: -5 }
+          - requires_tech: monotheism
+            effects:   # theocratic zeal
+            - { kind: yield_pct, yield: faith, value: 50 }
+            - { kind: religion_pressure, value: 6 }
+            - { kind: growth_pct, value: 15 }
+            - { kind: support, value: 6 }
+            - { kind: content, value: 1 }
+            - { kind: yield_pct, yield: science, value: -20 }
+            - { kind: yield_pct, yield: culture, value: -10 }
+      - id: repression
+        default: 1
+        levels:
+          - effects:   # open opposition
+            - { kind: yield_pct, yield: science, value: 5 }
+            - { kind: yield_pct, yield: culture, value: 5 }
+            - { kind: great_people_pct, value: 15 }
+            - { kind: support, value: -5 }
+            - { kind: revolt_pct, value: 50 }
+          - effects: []
+          - effects:
+            - { kind: support, value: 5 }
+            - { kind: revolt_pct, value: -25 }
+            - { kind: yield_pct, yield: science, value: -5 }
+            - { kind: yield_pct, yield: culture, value: -5 }
+            - { kind: great_people_pct, value: -10 }
+          - effects:
+            - { kind: support, value: 10 }
+            - { kind: content, value: 1 }
+            - { kind: revolt_pct, value: -50 }
+            - { kind: yield_pct, yield: science, value: -10 }
+            - { kind: yield_pct, yield: culture, value: -15 }
+            - { kind: great_people_pct, value: -25 }
+            - { kind: yield_pct, yield: gold, value: -5 }
+          - requires_civic: totalitarianism
+            effects:   # terror
+            - { kind: support, value: 15 }
+            - { kind: content, value: 2 }
+            - { kind: revolt_pct, value: -75 }
+            - { kind: yield_pct, yield: science, value: -20 }
+            - { kind: yield_pct, yield: culture, value: -25 }
+            - { kind: great_people_pct, value: -40 }
+            - { kind: yield_pct, yield: gold, value: -10 }
+            - { kind: growth_pct, value: -5 }
+      - id: monopolies
+        default: 1
+        levels:
+          - effects:   # free market
+            - { kind: yield_pct, yield: gold, value: 5 }
+            - { kind: yield_pct, yield: science, value: 5 }
+            - { kind: support, value: -3 }
+          - effects: []
+          - effects:
+            - { kind: yield_pct, yield: gold, value: 10 }
+            - { kind: yield_pct, yield: shields, value: 5 }
+            - { kind: yield_pct, yield: science, value: -5 }
+          - requires_tech: banking
+            effects:
+            - { kind: yield_pct, yield: gold, value: 20 }
+            - { kind: yield_pct, yield: shields, value: 10 }
+            - { kind: yield_pct, yield: science, value: -10 }
+            - { kind: content, value: -1 }
+          - requires_tech: industrialization
+            effects:   # command economy
+            - { kind: yield_pct, yield: gold, value: 30 }
+            - { kind: yield_pct, yield: shields, value: 15 }
+            - { kind: yield_pct, yield: science, value: -15 }
+            - { kind: yield_pct, yield: culture, value: -10 }
+            - { kind: content, value: -1 }
+            - { kind: support, value: 3 }
+      - id: militarization
+        default: 1
+        levels:
+          - effects:   # pacifist society
+            - { kind: yield_pct, yield: science, value: 5 }
+            - { kind: yield_pct, yield: culture, value: 5 }
+            - { kind: unit_strength_pct, stat: attack, value: -10 }
+            - { kind: war_unhappiness, value: 1 }
+            - { kind: war_support, value: -10 }
+          - effects: []
+          - effects:
+            - { kind: unit_strength_pct, stat: attack, value: 5 }
+            - { kind: unit_strength_pct, stat: defense, value: 5 }
+            - { kind: production_pct, target: unit, value: 15 }
+            - { kind: war_unhappiness, value: -1 }
+            - { kind: war_support, value: 5 }
+            - { kind: growth_pct, value: 5 }
+            - { kind: yield_pct, yield: science, value: -5 }
+            - { kind: yield_pct, yield: gold, value: -5 }
+          - requires_tech: conscription
+            effects:
+            - { kind: unit_strength_pct, stat: attack, value: 10 }
+            - { kind: unit_strength_pct, stat: defense, value: 10 }
+            - { kind: production_pct, target: unit, value: 30 }
+            - { kind: veteran_units, value: 1 }
+            - { kind: war_unhappiness, value: -2 }
+            - { kind: war_support, value: 10 }
+            - { kind: growth_pct, value: 10 }
+            - { kind: yield_pct, yield: science, value: -10 }
+            - { kind: yield_pct, yield: culture, value: -10 }
+            - { kind: yield_pct, yield: gold, value: -10 }
+          - requires_civic: mobilization
+            effects:   # total mobilization
+            - { kind: unit_strength_pct, stat: attack, value: 15 }
+            - { kind: unit_strength_pct, stat: defense, value: 15 }
+            - { kind: production_pct, target: unit, value: 50 }
+            - { kind: veteran_units, value: 1 }
+            - { kind: war_unhappiness, value: -3 }
+            - { kind: war_support, value: 20 }
+            - { kind: growth_pct, value: 15 }
+            - { kind: yield_pct, yield: science, value: -15 }
+            - { kind: yield_pct, yield: culture, value: -20 }
+            - { kind: yield_pct, yield: gold, value: -20 }
+            - { kind: yield_pct, yield: food, value: -5 }
+      # State education: not a dial of control (freedom: false), it does not
+      # count in the freedom index. Schools cost gold and lower births, and pay
+      # back in science and creativity; the top level is ideological schooling.
+      - id: education
+        default: 1
+        freedom: false
+        levels:
+          - effects:   # no public schools
+            - { kind: yield_pct, yield: gold, value: 5 }
+            - { kind: yield_pct, yield: science, value: -10 }
+            - { kind: growth_pct, value: 5 }
+          - effects: []
+          - requires_tech: literacy
+            effects:   # public primary schools
+            - { kind: yield_pct, yield: science, value: 10 }
+            - { kind: yield_pct, yield: culture, value: 5 }
+            - { kind: yield_pct, yield: gold, value: -5 }
+            - { kind: growth_pct, value: -3 }
+          - requires_tech: university
+            effects:   # universal state education
+            - { kind: yield_pct, yield: science, value: 20 }
+            - { kind: yield_pct, yield: culture, value: 10 }
+            - { kind: great_people_pct, value: 10 }
+            - { kind: support, value: 3 }
+            - { kind: yield_pct, yield: gold, value: -10 }
+            - { kind: growth_pct, value: -6 }
+          - requires_civic: ideology
+            effects:   # ideological schooling
+            - { kind: yield_pct, yield: science, value: 20 }
+            - { kind: support, value: 8 }
+            - { kind: war_support, value: 10 }
+            - { kind: unit_strength_pct, stat: defense, value: 5 }
+            - { kind: yield_pct, yield: culture, value: -5 }
+            - { kind: great_people_pct, value: -5 }
+            - { kind: yield_pct, yield: gold, value: -15 }
+            - { kind: growth_pct, value: -6 }
+    # Birth rate in percent of normal (food to grow scales by 100/birth):
+    # growth_pct effects, liberty above freedom_from, education and medicine
+    # buildings of the city, and its trade per citizen above wealth_from.
+    demography:
+      freedom_from: 50             # freedom index where liberty starts to lower births
+      freedom_pct_per_10: 3        # births lost per 10 points of freedom above it
+      education: { library: 4, university: 6, examination_hall: 3, madrasa: 3, research_lab: 6, academy_of_sciences: 4 }
+      education_max: 20
+      medicine: { aqueduct: 3, thermae: 2, hospital: 8, sewer_system: 5 }
+      medicine_max: 18
+      wealth_from: 2               # trade per citizen that counts as poor
+      wealth_pct: 3                # births lost per point of trade per citizen above it
+      wealth_max: 20
+      min_pct: 40
+      max_pct: 160
+
   government:
     anarchy_turns: 2
     start: despotism

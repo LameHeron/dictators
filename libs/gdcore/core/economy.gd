@@ -154,15 +154,18 @@ static func housing(world: World, city: City, effects: Array[Dictionary]) -> int
 	return world.data.rule_int("city.base_housing", 6) + Modifiers.total(effects, "housing")
 
 
-static func growth_box(world: World, city: City) -> int:
+## Food a city needs to grow. birth_pct: its birth rate (StatePolicy.birth), 100 = normal.
+static func growth_box(world: World, city: City, birth_pct: int = 100) -> int:
 	var box: int = world.data.rule_int("city.food_box_base", 15) + world.data.rule_int("city.food_box_per_size", 8) * city.size
-	return box * Climate.growth_box_pct(world, city) / 100
+	box = box * Climate.growth_box_pct(world, city) / 100
+	return maxi(1, box * 100 / maxi(1, birth_pct))
 
 
 ## Full report for a city. Keys:
 ##   totals: yields after everything; breakdown: [ [yield, label_key, detail, value] ]
 ##   food_upkeep, food_surplus, shield_upkeep, shield_surplus, corruption,
-##   happy, content, unhappy, disorder, housing, growth_box, tiles: { cell: yields }
+##   happy, content, unhappy, disorder, housing, growth_box, birth (StatePolicy.birth),
+##   tiles: { cell: yields }
 static func compute(world: World, city: City, effects: Array[Dictionary] = []) -> Dictionary:
 	var data: GameData = world.data
 	var player: Player = world.player(city.owner)
@@ -240,6 +243,7 @@ static func compute(world: World, city: City, effects: Array[Dictionary] = []) -
 	var trade: int = int(totals["trade"]) - corruption
 	if corruption > 0:
 		breakdown.append(["trade", "bd_corruption", "", -corruption])
+	var birth: Dictionary = StatePolicy.birth(world, city, effects, trade)
 	var sci: int = trade * player.science_rate / 100
 	var lux: int = trade * player.luxury_rate / 100
 	var gold: int = trade - sci - lux
@@ -302,7 +306,8 @@ static func compute(world: World, city: City, effects: Array[Dictionary] = []) -
 		"shield_upkeep": shield_upkeep, "shield_surplus": shield_surplus,
 		"corruption": corruption,
 		"happy": mood["happy"], "content": mood["content"], "unhappy": mood["unhappy"],
-		"disorder": disorder, "housing": housing(world, city, effects), "growth_box": growth_box(world, city),
+		"disorder": disorder, "housing": housing(world, city, effects), "growth_box": growth_box(world, city, int(birth["pct"])),
+		"birth": birth,
 	}
 
 

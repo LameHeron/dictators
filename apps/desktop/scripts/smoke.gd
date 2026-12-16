@@ -528,6 +528,10 @@ func _faith_policy_demo(game: GameScreen, c: City) -> void:
 	Dialogs.government(game)
 	await _frames(5)
 	await _shot("10k_government_policies")
+	p.state_policy = {"propaganda": 3, "religion": 2, "repression": 3, "monopolies": 2, "militarization": 2, "education": 3}
+	Dialogs.state_policy(game)
+	await _frames(5)
+	await _shot("10l_state_policy")
 	game.close_dialogs()
 	# A geologist on automatic survey and a deep deposit with a quarry.
 	var g: Unit = w.create_unit("geologist", p.id, c.cell)

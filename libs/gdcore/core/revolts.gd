@@ -42,7 +42,8 @@ static func revolt_chance(world: World, cell: Vector2i) -> float:
 		return 0.0
 	if int(world.tile_loyalty[cell]) >= int(r(world, "loyalty_below", 15)):
 		return 0.0
-	return r(world, "war_pct", 6.0) if world.in_war(c.owner) else r(world, "peace_pct", 3.0)
+	var base: float = r(world, "war_pct", 6.0) if world.in_war(c.owner) else r(world, "peace_pct", 3.0)
+	return maxf(0.0, base * float(100 + StatePolicy.total(world, c.owner, "revolt_pct")) / 100.0)
 
 
 ## Who rises: the enemy's militia when the tile is loyal to a country at war

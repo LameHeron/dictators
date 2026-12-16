@@ -49,6 +49,11 @@ static func government(game: GameScreen) -> void:
 			_rates(game, 0, -10)))
 	box.add_child(rates)
 	_tax_row(game, box)
+	var sp_row := UiKit.hbox(8)
+	var fr: int = StatePolicy.freedom(world, game.human)
+	sp_row.add_child(UiKit.label(Data.t("sp_freedom", [fr]) + " · " + Data.t("sp_regime_" + _regime(fr))))
+	sp_row.add_child(UiKit.button(Data.t("sp_open"), func() -> void: state_policy(game)))
+	box.add_child(sp_row)
 	box.add_child(HSeparator.new())
 	_policy_slots(game, box)
 	box.add_child(HSeparator.new())
@@ -145,6 +150,91 @@ static func _policy_slots(game: GameScreen, box: VBoxContainer) -> void:
 		el.custom_minimum_size.x = 220
 		el.autowrap_mode = TextServer.AUTOWRAP_WORD
 		grid.add_child(el)
+
+
+# ---------------------------------------------------------------- state policy
+
+## Regime word for a freedom index.
+static func _regime(freedom: int) -> String:
+	if freedom >= 75:
+		return "free"
+	if freedom >= 45:
+		return "mixed"
+	if freedom >= 20:
+		return "hard"
+	return "total"
+
+
+## The dictator's dials: one row per axis with its level, bounds and effects,
+## then the freedom index and what the whole policy does.
+static func state_policy(game: GameScreen) -> void:
+	var world: World = game.world
+	var pid: int = game.human
+	var box: VBoxContainer = _modal(game, Vector2(720, 0))
+	box.add_child(UiKit.title(Data.t("sp_title")))
+	var fr: int = StatePolicy.freedom(world, pid)
+	box.add_child(UiKit.label(Data.t("sp_freedom", [fr]) + " · " + Data.t("sp_regime_" + _regime(fr)), 15, UiKit.ACCENT))
+	box.add_child(UiKit.label(Data.t("sp_hint"), 12, UiKit.MUTED))
+	var grid := GridContainer.new()
+	grid.columns = 4
+	grid.add_theme_constant_override("h_separation", 8)
+	box.add_child(grid)
+	for id: String in StatePolicy.axis_ids(world):
+		var lvl: int = StatePolicy.level(world, pid, id)
+		var top: int = StatePolicy.top_level(world, id)
+		var b: Vector2i = StatePolicy.bounds(world, pid, id)
+		var name := UiKit.label(Data.t("sp_axis_" + id), 13, UiKit.TEXT)
+		name.custom_minimum_size.x = 190
+		grid.add_child(name)
+		var ctl := UiKit.hbox(4)
+		ctl.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+		var minus := UiKit.button("−", func() -> void: _sp_step(game, id, -1))
+		minus.disabled = not StatePolicy.can_step(world, pid, id, -1)
+		minus.tooltip_text = Data.t(StatePolicy.step_block(world, pid, id, -1)) if minus.disabled else ""
+		ctl.add_child(minus)
+		ctl.add_child(UiKit.progress(lvl, maxi(1, top), (Color("#5aa83a") if not bool(StatePolicy.axis(world, id).get("freedom", true)) else Color("#b03a2e").lerp(Color("#3a78c8"), 1.0 - float(lvl) / float(maxi(1, top)))), "%d/%d" % [lvl, top], 70, 18))
+		var plus := UiKit.button("+", func() -> void: _sp_step(game, id, 1))
+		plus.disabled = not StatePolicy.can_step(world, pid, id, 1)
+		plus.tooltip_text = Data.t(StatePolicy.step_block(world, pid, id, 1)) if plus.disabled else ""
+		ctl.add_child(plus)
+		grid.add_child(ctl)
+		var lname := UiKit.label(Data.t("sp_lvl_%s_%d" % [id, lvl]), 13, UiKit.ACCENT)
+		lname.custom_minimum_size.x = 150
+		lname.tooltip_text = Data.t("sp_bounds", [b.x, b.y])
+		grid.add_child(lname)
+		var eff: PackedStringArray = []
+		for e: Dictionary in StatePolicy.level_info(world, id, lvl).get("effects", []):
+			eff.append(_effect_text(e))
+		var nxt: Dictionary = StatePolicy.level_info(world, id, lvl + 1)
+		if not nxt.is_empty() and not StatePolicy.unlocked(world, pid, id, lvl + 1):
+			var need: String = Data.name_of("techs", str(nxt["requires_tech"])) if nxt.has("requires_tech") else Data.name_of("civics", str(nxt.get("requires_civic", "")))
+			eff.append(Data.t("sp_needs_tech", [need]))
+		var el := UiKit.label(", ".join(eff) if not eff.is_empty() else Data.t("sp_no_effect"), 12, UiKit.MUTED)
+		el.custom_minimum_size.x = 300
+		el.autowrap_mode = TextServer.AUTOWRAP_WORD
+		grid.add_child(el)
+	box.add_child(HSeparator.new())
+	box.add_child(UiKit.label(Data.t("sp_outcomes"), 15, UiKit.ACCENT))
+	var sum: Dictionary = StatePolicy.summary(world, pid)
+	var out := GridContainer.new()
+	out.columns = 2
+	out.add_theme_constant_override("h_separation", 24)
+	for k: String in ["science", "creativity", "discipline", "stability", "war_reaction", "support", "gold", "birth"]:
+		var v: int = int(sum[k])
+		out.add_child(UiKit.label(Data.t("sp_out_" + k, [v]), 13, UiKit.TEXT if v == 0 else (Color("#5aa83a") if v > 0 else Color("#c0503a"))))
+	box.add_child(out)
+	box.add_child(UiKit.label(Data.t("sp_birth_note"), 12, UiKit.MUTED))
+	var row := UiKit.hbox()
+	row.alignment = BoxContainer.ALIGNMENT_END
+	row.add_child(UiKit.button(Data.t("hud_government"), func() -> void: government(game), 160))
+	row.add_child(UiKit.button(Data.t("tree_close"), game.close_dialogs, 120))
+	box.add_child(row)
+
+
+static func _sp_step(game: GameScreen, axis_id: String, delta: int) -> void:
+	if not game.world.cmd.state_policy_step(game.human, axis_id, delta):
+		Sfx.play("error")
+	state_policy(game)
 
 
 static func _rates(game: GameScreen, d_sci: int, d_lux: int) -> void:

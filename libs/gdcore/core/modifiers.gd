@@ -19,8 +19,13 @@ extends RefCounted
 ##   yield_per_follower             - founder belief: capital yield per following city
 ##   policy_slot                    - civic: one more government slot of a kind (core/policies.gd)
 ##   missionary_strength_pct, spread_radius, religious_charges - enhancer beliefs (core/religion.gd)
+##   growth_pct                     - birth rate: food a city needs to grow scales by 100/(100+value)
+##   war_support                    - state support in every city while the owner is at war
+##   revolt_pct                     - change of the chance that tiles revolt (core/revolts.gd)
+##   great_people_pct               - great person points
 ## Player level also takes the active policy cards, the enhancer beliefs of the
-## player's religion and the taxation level (core/taxes.gd).
+## player's religion, the taxation level (core/taxes.gd) and the state policy
+## axes (core/state_policy.gd).
 ## Effects marked capital_only apply only in the capital; scope: player on a
 ## building spreads it to every city of the owner.
 
@@ -47,6 +52,7 @@ static func player_effects(world: World, player: Player) -> Array[Dictionary]:
 	out.append_array(Policies.effects(world, player))
 	out.append_array(Religion.player_effects(world, player))
 	out.append_array(Taxes.effects(world, player))
+	out.append_array(StatePolicy.effects(world, player))
 	var civ: Dictionary = data.find("civilizations", player.civ)
 	if civ.has("ability"):
 		_append(out, (civ["ability"] as Dictionary).get("effects", []), "civilizations", player.civ)

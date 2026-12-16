@@ -142,7 +142,10 @@ static func target(world: World, c: City, reports: Dictionary) -> Dictionary:
 	elif cap != null:
 		capital = maxf(0.0, r(world, "capital_bonus", 15.0) - float(world.map.distance(cap.cell, c.cell)))
 	var garrison: float = minf(float(_garrison(world, c)) * r(world, "garrison_per_unit", 3.0), r(world, "garrison_max", 10.0))
-	var effects: float = float(Modifiers.total(Modifiers.city_effects(world, c), "support"))
+	var ce: Array[Dictionary] = Modifiers.city_effects(world, c)
+	var effects: float = float(Modifiers.total(ce, "support"))
+	if world.in_war(c.owner):
+		effects += float(Modifiers.total(ce, "war_support"))
 	var t: float = share + happiness + neighbors + religion_align + capital + garrison + effects
 	return {
 		"target": clampi(int(roundf(t)), 0, 100), "share": share,

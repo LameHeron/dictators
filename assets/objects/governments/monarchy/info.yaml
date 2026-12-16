@@ -4,6 +4,7 @@ name: {en: Monarchy, ru: Монархия}
 requires_tech: monarchy
 max_rate: 70
 policy_slots: {military: 2, economic: 1, diplomatic: 1}   # civic cards this government can hold
+state_policy: {max: {repression: 3}}   # bounds of the state policy axes (core/state_policy.gd)
 effects:
 - {kind: support, value: 5}
 - {kind: corruption_pct, value: 20}

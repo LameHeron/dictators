@@ -667,6 +667,10 @@ strings:
   eff_yield_per_follower:  { en: "%+d %s per follower city", ru: "%+d %s за каждый город-последователь" }
   eff_max_rate:            { en: "max rate %d%%", ru: "макс. ставка %d%%" }
   eff_support:       { en: "%+d state support", ru: "%+d к господдержке" }
+  eff_growth_pct:          { en: "%+d%% birth rate", ru: "%+d%% к рождаемости" }
+  eff_war_support:         { en: "%+d state support in war", ru: "%+d к господдержке во время войны" }
+  eff_revolt_pct:          { en: "%+d%% chance of revolts", ru: "%+d%% к шансу восстаний" }
+  eff_great_people_pct:    { en: "%+d%% great person points", ru: "%+d%% очков великих людей" }
   eff_player_wide:         { en: "(all cities)", ru: "(все города)" }
   eff_capital_only:        { en: "(capital)", ru: "(столица)" }
   word_unit:               { en: units, ru: юниты }
@@ -978,6 +982,70 @@ strings:
   tax_level_high:    { en: high, ru: высокое }
   tax_level_extortionate: { en: extortionate, ru: грабительское }
   tax_no_effect:     { en: "no extra effects", ru: "без дополнительных эффектов" }
+  sp_title:          { en: State policy, ru: Государственная политика }
+  sp_open:           { en: "State policy…", ru: "Госполитика…" }
+  sp_hint:           { en: "Each dial moves one step per turn. Your government sets how far it may go.", ru: "Каждая шкала сдвигается на одно деление за ход. Пределы задаёт форма правления." }
+  sp_freedom:        { en: "Freedom index: %d / 100", ru: "Индекс свободы: %d / 100" }
+  sp_regime_free:    { en: liberal society, ru: либеральное общество }
+  sp_regime_mixed:   { en: guided society, ru: управляемое общество }
+  sp_regime_hard:    { en: authoritarian state, ru: авторитарное государство }
+  sp_regime_total:   { en: totalitarian dictatorship, ru: тоталитарная диктатура }
+  sp_bounds:         { en: "allowed %d–%d", ru: "разрешено %d–%d" }
+  sp_needs_tech:     { en: "next level needs %s", ru: "след. уровень требует: %s" }
+  sp_no_effect:      { en: "no effects", ru: "без эффектов" }
+  sp_outcomes:       { en: "What it does", ru: "Итог политики" }
+  sp_out_science:    { en: "Science %+d%%", ru: "Наука %+d%%" }
+  sp_out_creativity: { en: "Creativity %+d", ru: "Творчество %+d" }
+  sp_out_discipline: { en: "Discipline %+d", ru: "Дисциплина %+d" }
+  sp_out_stability:  { en: "Stability %+d", ru: "Стабильность %+d" }
+  sp_out_war_reaction: { en: "War resolve %+d", ru: "Отношение к войне %+d" }
+  sp_out_support:    { en: "State support %+d", ru: "Поддержка государства %+d" }
+  sp_out_birth:      { en: "Birth rate %+d%% (before education, medicine, wealth)", ru: "Рождаемость %+d%% (без учёта образования, медицины, достатка)" }
+  sp_out_gold:       { en: "Treasury %+d%%", ru: "Казна %+d%%" }
+  sp_birth_note:     { en: "Liberty, education, medicine and wealth lower the birth rate of a city.", ru: "Свобода, образование, медицина и достаток снижают рождаемость в городе." }
+  sp_block_invalid:  { en: "Not possible", ru: "Невозможно" }
+  sp_block_anarchy:  { en: "No policy during anarchy", ru: "Во время анархии политика не меняется" }
+  sp_block_government: { en: "Your government does not allow it", ru: "Форма правления этого не допускает" }
+  sp_block_locked:   { en: "Not discovered yet", ru: "Ещё не открыто" }
+  sp_block_turn:     { en: "Already changed this turn", ru: "Уже меняли в этот ход" }
+  sp_axis_propaganda:     { en: Propaganda, ru: Пропаганда }
+  sp_axis_religion:       { en: State religion, ru: Навязывание религии }
+  sp_axis_repression:     { en: Persecution of opposition, ru: Гонения на оппозицию }
+  sp_axis_monopolies:     { en: State monopolies, ru: Госмонополии }
+  sp_axis_militarization: { en: Militarization, ru: Милитаризация общества }
+  sp_axis_education:      { en: State education, ru: Государственное образование }
+  sp_lvl_education_0:   { en: no public schools, ru: нет общих школ }
+  sp_lvl_education_1:   { en: church and private schools, ru: церковные и частные школы }
+  sp_lvl_education_2:   { en: public primary schools, ru: начальные гос. школы }
+  sp_lvl_education_3:   { en: universal state education, ru: всеобщее гос. образование }
+  sp_lvl_education_4:   { en: ideological schooling, ru: идеологическое воспитание }
+  sp_lvl_propaganda_0:  { en: free press, ru: свободная пресса }
+  sp_lvl_propaganda_1:  { en: official line, ru: официальная позиция }
+  sp_lvl_propaganda_2:  { en: state media, ru: госСМИ }
+  sp_lvl_propaganda_3:  { en: censorship, ru: цензура }
+  sp_lvl_propaganda_4:  { en: personality cult, ru: культ личности }
+  sp_lvl_religion_0:    { en: secular state, ru: светское государство }
+  sp_lvl_religion_1:    { en: tolerance, ru: веротерпимость }
+  sp_lvl_religion_2:    { en: favored faith, ru: привилегированная вера }
+  sp_lvl_religion_3:    { en: state church, ru: государственная церковь }
+  sp_lvl_religion_4:    { en: theocratic zeal, ru: теократия }
+  sp_lvl_repression_0:  { en: open opposition, ru: открытая оппозиция }
+  sp_lvl_repression_1:  { en: watchful eye, ru: присмотр }
+  sp_lvl_repression_2:  { en: harassment, ru: давление }
+  sp_lvl_repression_3:  { en: secret police, ru: тайная полиция }
+  sp_lvl_repression_4:  { en: terror, ru: террор }
+  sp_lvl_monopolies_0:  { en: free market, ru: свободный рынок }
+  sp_lvl_monopolies_1:  { en: mixed economy, ru: смешанная экономика }
+  sp_lvl_monopolies_2:  { en: state companies, ru: госкомпании }
+  sp_lvl_monopolies_3:  { en: monopolies, ru: монополии }
+  sp_lvl_monopolies_4:  { en: command economy, ru: плановая экономика }
+  sp_lvl_militarization_0: { en: pacifism, ru: пацифизм }
+  sp_lvl_militarization_1: { en: standing army, ru: регулярная армия }
+  sp_lvl_militarization_2: { en: military drill, ru: военная подготовка }
+  sp_lvl_militarization_3: { en: conscription, ru: всеобщая повинность }
+  sp_lvl_militarization_4: { en: total mobilization, ru: тотальная мобилизация }
+  city_birth:        { en: "Birth rate %d%%", ru: "Рождаемость %d%%" }
+  city_birth_parts:  { en: "policy %+d, liberty %+d, education %+d, medicine %+d, wealth %+d", ru: "политика %+d, свобода %+d, образование %+d, медицина %+d, достаток %+d" }
   pol_title:         { en: "Policy slots", ru: "Слоты политик" }
   pol_none:          { en: "No policy slots under this government.", ru: "При этом правлении нет слотов политик." }
   pol_free:          { en: "Cards can be changed for free this turn.", ru: "В этот ход карточки меняются бесплатно." }

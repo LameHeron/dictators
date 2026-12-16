@@ -45,6 +45,10 @@ static func update(world: World, pid: int) -> void:
 	if p.barbarian or world.cities_of(pid).is_empty():
 		return
 	var inc: Dictionary = income(world, pid)
+	var gp_pct: int = Modifiers.total(Modifiers.player_effects(world, p), "great_people_pct")
+	if gp_pct != 0:
+		for t0: String in inc:
+			inc[t0] = maxi(0, int(inc[t0]) * (100 + gp_pct) / 100)
 	for t: String in inc:
 		p.gp_points[t] = int(p.gp_points.get(t, 0)) + int(inc[t])
 	for t2: String in TYPES:

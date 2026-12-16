@@ -4,6 +4,7 @@ name: {en: Fascism, ru: Фашизм}
 requires_civic: totalitarianism
 max_rate: 70
 policy_slots: {military: 3, economic: 2, diplomatic: 1}   # civic cards this government can hold
+state_policy: {min: {militarization: 2, propaganda: 2, repression: 1}}   # bounds of the state policy axes
 effects:
 - {kind: unit_strength_pct, stat: attack, value: 15}
 - {kind: production_pct, target: unit, value: 25}

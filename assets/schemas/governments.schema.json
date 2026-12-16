@@ -58,6 +58,27 @@
           "minimum": 0
         }
       }
+    },
+    "state_policy": {
+      "type": "object",
+      "description": "Bounds of the state policy axes (rules.state_policy.axes): lowest and highest level by axis id",
+      "additionalProperties": false,
+      "properties": {
+        "min": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "max": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
     }
   }
 }

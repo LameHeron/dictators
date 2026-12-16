@@ -4,6 +4,7 @@ name: {en: Republic, ru: Республика}
 requires_tech: the_republic
 max_rate: 80
 policy_slots: {military: 1, economic: 2, diplomatic: 1, wildcard: 1}   # civic cards this government can hold
+state_policy: {max: {repression: 2, propaganda: 3, monopolies: 3}}   # bounds of the state policy axes
 effects:
 - {kind: tile_yield, yield: trade, value: 1, min: 1}
 - {kind: corruption_pct, value: 15}
