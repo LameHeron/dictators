@@ -41,11 +41,21 @@ From the source tree (build the data once: `make import`):
 godot --headless --quiet --path /path/to/crazydictators/apps/desktop -- --mcp
 ```
 
-From the macOS release:
+From a release build:
 
-```bash
-/Applications/Dictators.app/Contents/MacOS/Dictators --headless --quiet -- --mcp
-```
+| system | command |
+|---|---|
+| macOS | `/Applications/Dictators.app/Contents/MacOS/Dictators --headless --quiet -- --mcp` |
+| Windows | `"C:\Games\Dictators\Dictators.console.exe" --headless --quiet -- --mcp` |
+| Linux | `/path/to/Dictators.x86_64 --headless --quiet -- --mcp` |
+
+On Windows use **Dictators.console.exe** (shipped next to Dictators.exe): the
+plain .exe is a window program and has no standard input and output for MCP.
+The AI friend screen in the game shows the right path on every system.
+
+Claude Desktop keeps its config in `~/Library/Application Support/Claude/claude_desktop_config.json`
+(macOS) or `%APPDATA%\Claude\claude_desktop_config.json` (Windows); it has no
+Linux version, use Claude Code there. Codex CLI and Grok Build CLI work on all three.
 
 **Claude Code**:
 
@@ -68,7 +78,7 @@ claude mcp add dictators -- godot --headless --quiet --path /path/to/crazydictat
 
 Use the full path to `godot` (`which godot`) if the client does not find it.
 
-**Over HTTP** (Windows, or any client that speaks Streamable HTTP): start the seat
+**Over HTTP** (any client that speaks Streamable HTTP): start the seat
 yourself and point the client at it.
 
 ```bash

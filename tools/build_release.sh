@@ -81,7 +81,7 @@ build_windows() {
   mkdir -p "$dir"
   "$GODOT" --headless --path "$GAME" --export-release "Windows Desktop" "$dir/Dictators.exe"
   (cd "$dir" && zip -qr "$zip" .)
-  echo "Built $dir/Dictators.exe"
+  echo "Built $dir/Dictators.exe (and Dictators.console.exe: stdio for the MCP seat, see docs/mcp.md)"
   echo "Built $zip"
 }
 

@@ -1080,8 +1080,10 @@ strings:
   ai_tab_claude:     { en: Claude, ru: Claude }
   ai_tab_chatgpt:    { en: ChatGPT, ru: ChatGPT }
   ai_tab_grok:       { en: Grok, ru: Grok }
-  ai_claude_code:    { en: "Claude Code: run in a terminal", ru: "Claude Code: выполните в терминале" }
+  ai_claude_code:    { en: "Claude Code: run in a terminal (PowerShell on Windows)", ru: "Claude Code: выполните в терминале (PowerShell в Windows)" }
   ai_claude_desktop: { en: "Claude Desktop: Settings -> Developer -> Edit Config, add to claude_desktop_config.json, restart", ru: "Claude Desktop: Настройки -> Developer -> Edit Config, добавьте в claude_desktop_config.json, перезапустите" }
+  ai_config_file:    { en: "File: %s", ru: "Файл: %s" }
+  ai_claude_desktop_linux: { en: "Claude Desktop has no Linux version: use Claude Code above.", ru: "У Claude Desktop нет версии для Linux: используйте Claude Code выше." }
   ai_chatgpt_desktop: { en: "ChatGPT desktop app: Settings -> MCP servers (developer mode) -> add, type STDIO, command:", ru: "Приложение ChatGPT для компьютера: Настройки -> MCP-серверы (режим разработчика) -> добавить, тип STDIO, команда:" }
   ai_chatgpt_codex:  { en: "Codex CLI (shares the config with the desktop app): run in a terminal", ru: "Codex CLI (общая настройка с приложением): выполните в терминале" }
   ai_grok_cli:       { en: "Grok Build CLI: run in a terminal", ru: "Grok Build CLI: выполните в терминале" }

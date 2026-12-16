@@ -33,7 +33,7 @@ static func open(parent: Node, app_: Node) -> AiFriendScreen:
 
 ## The program and arguments that start the MCP seat of this copy of the game.
 static func launch_args(player_name: String) -> PackedStringArray:
-	var out: PackedStringArray = [OS.get_executable_path(), "--headless", "--quiet"]
+	var out: PackedStringArray = [program_path(), "--headless", "--quiet"]
 	# An exported game carries its project; the editor binary needs the folder.
 	if not OS.has_feature("template"):
 		out.append_array(["--path", ProjectSettings.globalize_path("res://").trim_suffix("/")])
@@ -43,12 +43,30 @@ static func launch_args(player_name: String) -> PackedStringArray:
 	return out
 
 
-## Arguments as one shell line (quoted where needed).
+## The program an AI app starts. On Windows the game is a window program
+## without standard input and output, so the console wrapper exported next to
+## it (Dictators.console.exe, or Godot's *_console.exe) is used.
+static func program_path() -> String:
+	var exe: String = OS.get_executable_path()
+	if OS.get_name() == "Windows":
+		var base: String = exe.get_basename()
+		for c: String in [base + ".console.exe", base + "_console.exe"]:
+			if FileAccess.file_exists(c):
+				return c
+	return exe
+
+
+## Arguments as one shell line (quoted where needed): POSIX shells, or
+## PowerShell and cmd on Windows (plain double quotes, backslashes kept).
 static func shell_line(args: PackedStringArray) -> String:
+	var windows: bool = OS.get_name() == "Windows"
 	var parts: PackedStringArray = []
 	for a: String in args:
-		if a.is_empty() or a.contains(" ") or a.contains("'") or a.contains("\"") or a.contains("$"):
-			parts.append("\"%s\"" % a.replace("\\", "\\\\").replace("\"", "\\\"").replace("$", "\\$"))
+		if a.is_empty() or a.contains(" ") or a.contains("'") or a.contains("\"") or a.contains("$") or a.contains("&") or a.contains("("):
+			if windows:
+				parts.append("\"%s\"" % a.replace("\"", "\\\""))
+			else:
+				parts.append("\"%s\"" % a.replace("\\", "\\\\").replace("\"", "\\\"").replace("$", "\\$"))
 		else:
 			parts.append(a)
 	return " ".join(parts)
@@ -58,6 +76,16 @@ static func shell_line(args: PackedStringArray) -> String:
 static func json_config(args: PackedStringArray) -> String:
 	var rest: Array = Array(args.slice(1))
 	return JSON.stringify({"mcpServers": {"dictators": {"command": args[0], "args": rest}}}, "  ", false)
+
+
+## Where Claude Desktop keeps its config on this system.
+static func claude_config_path() -> String:
+	match OS.get_name():
+		"Windows":
+			return "%APPDATA%\\Claude\\claude_desktop_config.json"
+		"macOS":
+			return "~/Library/Application Support/Claude/claude_desktop_config.json"
+	return "~/.config/Claude/claude_desktop_config.json"
 
 
 func _build() -> void:
@@ -108,8 +136,12 @@ func _fill_tab() -> void:
 		"claude":
 			_tab_box.add_child(UiKit.label(Data.t("ai_claude_code"), 14, UiKit.ACCENT))
 			_copy_field("claude mcp add dictators -- " + line)
-			_tab_box.add_child(UiKit.label(Data.t("ai_claude_desktop"), 14, UiKit.ACCENT))
-			_copy_field(json_config(args), true)
+			if OS.get_name() == "Linux":
+				_tab_box.add_child(_text(Data.t("ai_claude_desktop_linux"), 12, UiKit.MUTED))
+			else:
+				_tab_box.add_child(UiKit.label(Data.t("ai_claude_desktop"), 14, UiKit.ACCENT))
+				_tab_box.add_child(_text(Data.t("ai_config_file", [claude_config_path()]), 12, UiKit.MUTED))
+				_copy_field(json_config(args), true)
 		"chatgpt":
 			_tab_box.add_child(UiKit.label(Data.t("ai_chatgpt_desktop"), 14, UiKit.ACCENT))
 			_copy_field(line)
