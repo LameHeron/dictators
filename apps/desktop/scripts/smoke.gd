@@ -23,6 +23,14 @@ func run() -> void:
 		await _shot("01s_settings_%d" % tab)
 	settings.close()
 	await _frames(2)
+	# The AI friend (MCP) screen, one shot per AI.
+	var ai: AiFriendScreen = AiFriendScreen.open(menu, app)
+	for who: String in AiFriendScreen.AIS:
+		ai._pick(who)
+		await _frames(4)
+		await _shot("01m_ai_friend_%s" % who)
+	ai._close()
+	await _frames(2)
 	app.call("show_new_game")
 	await _frames(5)
 	var ng: NewGameScreen = (app.get("_screen") as CanvasLayer).get_child(0) as NewGameScreen

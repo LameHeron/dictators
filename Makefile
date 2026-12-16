@@ -9,11 +9,14 @@ MAP       ?=
 FILTER    ?=
 SIM_TURNS ?= 250
 SIM_CIVS  ?= 5
+MCP_PORT  ?= 8765
+LINK      ?=
+NAME      ?=
  
 .DEFAULT_GOAL := help
 .PHONY: help data import run run-map mapeditor edit edit-mapeditor test sim \
         screenshots build build-fast build-macos build-windows build-linux build-all \
-        clean clean-all webrtc signaling test-net deploy-signaling
+        clean clean-all webrtc signaling test-net deploy-signaling mcp mcp-http test-mcp
  
 help: ## Show this help
 	@echo "Usage: make <target> [VAR=value]"
@@ -58,6 +61,15 @@ signaling: import ## Local signaling server for direct play on ws://0.0.0.0:8787
 test-net: import ## Live network check: host and client over WebRTC (local signaling) and LAN
 	$(GODOT) --headless --path $(GAME) -s res://addons/gdcore/tests/net_live.gd -- online
 	$(GODOT) --headless --path $(GAME) -s res://addons/gdcore/tests/net_live.gd -- lan
+
+mcp: ## AI friend's seat over MCP on stdio for an MCP client (run `make import` once first; see docs/mcp.md)
+	@$(GODOT) --headless --quiet --path $(GAME) -- --mcp $(if $(LINK),--mcp-join=$(LINK)) $(if $(NAME),--mcp-name=$(NAME))
+
+mcp-http: import ## AI friend's seat over MCP at http://127.0.0.1:$(MCP_PORT)/mcp (LINK=, NAME= optional)
+	$(GODOT) --headless --quiet --path $(GAME) -- --mcp-http=$(MCP_PORT) $(if $(LINK),--mcp-join=$(LINK)) $(if $(NAME),--mcp-name=$(NAME))
+
+test-mcp: import ## Live MCP check: a host and the AI friend's seat play a turn over ENet and HTTP
+	$(GODOT) --headless --path $(GAME) -s res://addons/gdcore/tests/mcp_live.gd
 
 deploy-signaling: ## Deploy the signaling server to Cloudflare Workers (tools/signaling)
 	cd tools/signaling && npx wrangler deploy

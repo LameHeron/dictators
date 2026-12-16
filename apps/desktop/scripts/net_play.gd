@@ -15,6 +15,7 @@ var session: NetSession = null    # direct play; null for play by email
 var world: World
 var screen: GameScreen = null
 var turn_cmds: Array = []         # commands of the turn in progress (own or watched)
+var chat_lines: Array[String] = []  # direct play: "name: text", oldest first
 
 var _layer: CanvasLayer
 var _overlay: Control
@@ -25,6 +26,8 @@ var _tick: float = 0.0
 var _auto_ended_seq: int = -1
 var _skipping: bool = false
 var _last_state: String = ""
+var _chat_log: RichTextLabel = null   # the open chat window's log
+var _unread: int = 0
 
 
 func _ready() -> void:
@@ -236,7 +239,7 @@ func _refresh_bar(force: bool) -> void:
 	var left: int = game.time_left()
 	if left >= 0 and not world.game_over:
 		text += "  ·  " + Data.t("net_time_left", [_time_text(left)])
-	var state: String = "%s|%d|%s|%s" % [mine, seat, game.overdue(), str(session.online) if session != null else ""]
+	var state: String = "%s|%d|%s|%s|%d" % [mine, seat, game.overdue(), str(session.online) if session != null else "", _unread]
 	if not force and state == _last_state and _box.get_child_count() > 0:
 		(_box.get_child(0) as Label).text = text
 		return
@@ -245,6 +248,8 @@ func _refresh_bar(force: bool) -> void:
 	var l := UiKit.label(text, 15, UiKit.ACCENT if mine else UiKit.TEXT)
 	_box.add_child(l)
 	if session != null:
+		var chat_text: String = Data.t("net_chat") + (" (%d)" % _unread if _unread > 0 else "")
+		_box.add_child(UiKit.button(chat_text, open_chat))
 		for i: int in game.seats.size():
 			var on: bool = i < session.online.size() and bool(session.online[i])
 			var tag := UiKit.label(("● " if on else "○ ") + game.seat_name(i), 12, UiKit.TEXT if on else UiKit.MUTED)
@@ -276,8 +281,67 @@ func _on_files_dropped(files: PackedStringArray) -> void:
 
 
 func _on_chat(seat: int, text: String) -> void:
+	var line: String = "%s: %s" % [game.seat_name(seat), text]
+	chat_lines.append(line)
+	if chat_lines.size() > 100:
+		chat_lines.remove_at(0)
+	if seat == game.my_seat:
+		_show_chat()
+		return
+	if _chat_log != null and is_instance_valid(_chat_log):
+		_show_chat()
+	else:
+		_unread += 1
+		_refresh_bar(true)
+	Sfx.play("envoy")
 	if world != null:
-		_notice("%s: %s" % [game.seat_name(seat), text], false)
+		_notice(line, false)
+
+
+## The chat window of direct play: the log and a line to write in (Enter sends).
+func open_chat() -> void:
+	if session == null:
+		return
+	_unread = 0
+	_refresh_bar(true)
+	var parent: Control = screen.dialogs if screen != null and is_instance_valid(screen) else _overlay
+	var box: VBoxContainer = UiKit.modal(parent, Vector2(520, 0))
+	box.add_child(UiKit.title(Data.t("net_chat")))
+	_chat_log = UiKit.rich()
+	_chat_log.custom_minimum_size = Vector2(480, 260)
+	_chat_log.scroll_following = true
+	box.add_child(_chat_log)
+	_show_chat()
+	var row := UiKit.hbox(8)
+	box.add_child(row)
+	var input := LineEdit.new()
+	input.placeholder_text = Data.t("net_chat_hint")
+	input.max_length = 300
+	input.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	row.add_child(input)
+	var send := func(_t: String = "") -> void:
+		var t: String = input.text.strip_edges()
+		if t.is_empty():
+			return
+		session.send_chat(t)
+		# The host's own lines do not come back to it.
+		if session.is_host:
+			_on_chat(game.my_seat, t)
+		input.clear()
+	input.text_submitted.connect(send)
+	row.add_child(UiKit.primary(Data.t("net_chat_send"), func() -> void: send.call()))
+	box.add_child(UiKit.button(Data.t("net_done"), func() -> void:
+		_chat_log = null
+		close_modal(box)))
+	input.grab_focus.call_deferred()
+
+
+func _show_chat() -> void:
+	if _chat_log == null or not is_instance_valid(_chat_log):
+		return
+	_chat_log.clear()
+	for l: String in chat_lines:
+		_chat_log.add_text(l + "\n")
 
 
 func _on_session_failed(reason: String) -> void:

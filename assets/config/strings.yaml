@@ -1073,6 +1073,27 @@ strings:
   gov_slots:         { en: "policy slots: %s", ru: "слоты политик: %s" }
   # Network games (play by email, direct play)
   menu_multiplayer:  { en: Multiplayer, ru: Мультиплеер }
+  menu_ai_friend:    { en: "AI friend (MCP)", ru: "ИИ-друг (MCP)" }
+  ai_title:          { en: "Play with an AI friend", ru: "Игра с ИИ-другом" }
+  ai_intro:          { en: "An AI (Claude, ChatGPT, Grok) can take a seat in your network game through MCP. Your AI app starts a copy of this game without a window, which joins your game like a player. The AI plays for your fun, not to crush you, unless you ask it to.", ru: "ИИ (Claude, ChatGPT, Grok) может занять место в вашей сетевой игре через MCP. Ваше ИИ-приложение запускает копию этой игры без окна, и она заходит в игру как обычный игрок. ИИ играет ради вашего удовольствия, а не чтобы разгромить вас, если вы сами не попросите иначе." }
+  ai_name:           { en: "AI's name in the game:", ru: "Имя ИИ в игре:" }
+  ai_tab_claude:     { en: Claude, ru: Claude }
+  ai_tab_chatgpt:    { en: ChatGPT, ru: ChatGPT }
+  ai_tab_grok:       { en: Grok, ru: Grok }
+  ai_claude_code:    { en: "Claude Code: run in a terminal", ru: "Claude Code: выполните в терминале" }
+  ai_claude_desktop: { en: "Claude Desktop: Settings -> Developer -> Edit Config, add to claude_desktop_config.json, restart", ru: "Claude Desktop: Настройки -> Developer -> Edit Config, добавьте в claude_desktop_config.json, перезапустите" }
+  ai_chatgpt_desktop: { en: "ChatGPT desktop app: Settings -> MCP servers (developer mode) -> add, type STDIO, command:", ru: "Приложение ChatGPT для компьютера: Настройки -> MCP-серверы (режим разработчика) -> добавить, тип STDIO, команда:" }
+  ai_chatgpt_codex:  { en: "Codex CLI (shares the config with the desktop app): run in a terminal", ru: "Codex CLI (общая настройка с приложением): выполните в терминале" }
+  ai_grok_cli:       { en: "Grok Build CLI: run in a terminal", ru: "Grok Build CLI: выполните в терминале" }
+  ai_grok_web:       { en: "grok.com and the Grok app reach only servers on the Internet, not this computer.", ru: "grok.com и приложение Grok видят только серверы в интернете, не этот компьютер." }
+  ai_note_claude:    { en: "Then say in the chat: \"Read how_to_be_a_good_game_partner and join my Dictators game: <link>\".", ru: "Потом напишите в чате: «Прочитай how_to_be_a_good_game_partner и зайди в мою игру Dictators: <ссылка>»." }
+  ai_note_chatgpt:   { en: "Menu names change between versions; the guide on GitHub has the current steps. chatgpt.com in a browser cannot start programs on this computer.", ru: "Названия пунктов меняются от версии к версии, актуальные шаги в руководстве на GitHub. chatgpt.com в браузере не может запускать программы на этом компьютере." }
+  ai_note_grok:      { en: "Then ask Grok in the CLI to join your game with the link.", ru: "Потом попросите Grok в CLI зайти в игру по ссылке." }
+  ai_http_note:      { en: "Clients that need a URL: start the seat with --mcp-http=8765 and use http://127.0.0.1:8765/mcp (see the guide).", ru: "Клиентам, которым нужен адрес: запустите место с --mcp-http=8765 и укажите http://127.0.0.1:8765/mcp (см. руководство)." }
+  ai_then:           { en: "Then play", ru: "Дальше играем" }
+  ai_steps:          { en: "1. Multiplayer -> Host in local network -> Open room.  2. Press \"Invite for AI\" and paste the message to your AI.  3. When it shows up in the lobby, start the game. The Chat button above the map talks to it.", ru: "1. Мультиплеер -> Хост в локальной сети -> Открыть комнату.  2. Нажмите «Приглашение для ИИ» и вставьте текст своему ИИ.  3. Когда он появится в лобби, начинайте игру. Кнопка «Чат» над картой — разговор с ним." }
+  ai_host_now:       { en: Host a game, ru: Создать игру }
+  ai_guide:          { en: "Full guide (GitHub)", ru: "Подробно (GitHub)" }
   mp_title:          { en: Multiplayer, ru: Мультиплеер }
   mp_your_name:      { en: "Your name:", ru: "Ваше имя:" }
   mp_email_title:    { en: Play by email, ru: Игра по почте }
@@ -1116,6 +1137,12 @@ strings:
   net_turn_word:     { en: turn, ru: ход }
   net_online:        { en: Online, ru: В сети }
   net_offline:       { en: offline, ru: не в сети }
+  net_chat:          { en: Chat, ru: Чат }
+  net_chat_hint:     { en: "Write to the other players, Enter sends", ru: "Напишите другим игрокам, Enter отправляет" }
+  net_chat_send:     { en: Send, ru: Отправить }
+  mp_ai_friend_hint: { en: "An AI friend joins with the same link: give it to an AI connected to the Dictators MCP seat.", ru: "ИИ-друг заходит по той же ссылке: дайте её ИИ, подключённому к MCP-месту Dictators." }
+  mp_ai_friend_copy: { en: Invite for AI, ru: Приглашение для ИИ }
+  mp_ai_friend_invite: { en: "Join my game of Dictators and play with me: %s", ru: "Присоединяйся к моей игре в Dictators и сыграй со мной: %s" }
   net_open_turn:     { en: Open turn file, ru: Открыть файл хода }
   net_paste_turn:    { en: Paste turn from mail, ru: Вставить ход из письма }
   net_resend:        { en: Send my turn again, ru: Отправить ход ещё раз }

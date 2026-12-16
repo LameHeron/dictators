@@ -142,6 +142,23 @@ whose turn it was, then replays the commands and the computer players' moves and
 compares the result: the game logic uses only the world's seeded random
 generator, so replays match exactly.
 
+In direct play the **Chat** button in the bar above the map opens a chat with
+the other players.
+
+### Playing with an AI friend (MCP)
+
+An AI (Claude or any [MCP](https://modelcontextprotocol.io) client) can take a seat
+in a direct-play game: the game started with `--headless --quiet -- --mcp` is an
+MCP server that joins your game by its link like a human player and gives the AI
+tools to see its civilization (only what it knows), give orders, end turns and
+chat. Host a game, press **Invite for AI**, paste the message to the AI.
+
+```bash
+claude mcp add dictators -- godot --headless --quiet --path "$PWD/apps/desktop" -- --mcp --mcp-name=Claude
+```
+
+Setup for Claude Desktop, HTTP and the full list of tools: [docs/mcp.md](docs/mcp.md).
+
 ### Oil, gas and pipelines
 
 Workers lay oil pipelines (Refining) and gas pipelines (Combustion) like roads;
@@ -828,7 +845,8 @@ godot --headless --path apps/desktop -s res://addons/gdcore/tests/sim.gd -- 250 
 
 Network checks: `make test-net` runs a host and two players in one process over
 WebRTC (local signaling server) and over ENet; `-- --smoke-net=<dir>` tours the
-multiplayer screens with screenshots.
+multiplayer screens with screenshots. `make test-mcp` plays a turn of the AI
+friend's MCP seat against a host (see [docs/mcp.md](docs/mcp.md)).
 
 ## Release build
 

@@ -17,13 +17,18 @@ func _ready() -> void:
 	Prefs.apply_display()
 	DirAccess.make_dir_recursive_absolute(SAVE_DIR)
 	NetGame.app_version = str(ProjectSettings.get_setting("application/config/version", ""))
-	Sfx.enabled = Data.sound_enabled
-	Sfx.set_library(Data.sounds)
-	Data.reloaded.connect(func() -> void: Sfx.set_library(Data.sounds))
 	var args: Dictionary = _user_args()
 	# --lang=en: language for this run only (not saved), e.g. for screenshots.
 	if args.has("lang"):
 		Data.language = str(args["lang"])
+	# --mcp / --mcp-http=PORT: no window and no sound, an AI friend's seat served
+	# over MCP (see libs/gdcore/mcp and docs/mcp.md).
+	if args.has("mcp") or args.has("mcp-http"):
+		start_mcp(args)
+		return
+	Sfx.enabled = Data.sound_enabled
+	Sfx.set_library(Data.sounds)
+	Data.reloaded.connect(func() -> void: Sfx.set_library(Data.sounds))
 	if args.has("smoke"):
 		show_main_menu()
 		var tour := SmokeTour.new()
@@ -58,7 +63,20 @@ func _user_args() -> Dictionary:
 		if a.begins_with("--") and a.contains("="):
 			var kv: PackedStringArray = a.substr(2).split("=", true, 1)
 			out[kv[0]] = kv[1]
+		elif a.begins_with("--"):
+			out[a.substr(2)] = ""
 	return out
+
+
+## Serves an AI friend's seat over MCP instead of showing the game.
+func start_mcp(args: Dictionary) -> void:
+	var f := McpFriend.new()
+	f.name = "McpFriend"
+	f.data = Data.data
+	f.version = NetGame.app_version
+	f.configure(args)
+	Sfx.enabled = false
+	add_child(f)
 
 
 func _set_screen(node: Node) -> void:

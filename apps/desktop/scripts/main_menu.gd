@@ -48,6 +48,7 @@ func _build() -> void:
 	_box.add_child(cont)
 	_box.add_child(UiKit.menu_button(Data.t("menu_load_game"), _show_loads))
 	_box.add_child(UiKit.menu_button(Data.t("menu_multiplayer"), func() -> void: app.call("show_multiplayer", "")))
+	_box.add_child(UiKit.menu_button(Data.t("menu_ai_friend"), func() -> void: AiFriendScreen.open(self, app)))
 	_box.add_child(UiKit.menu_button(Data.t("pedia_title") + "  [F1]", func() -> void: _open_pedia()))
 	_box.add_child(UiKit.menu_button(Data.t("menu_settings"), open_settings))
 	_box.add_child(UiKit.divider())

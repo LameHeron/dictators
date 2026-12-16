@@ -402,6 +402,17 @@ func _show_link(box: VBoxContainer, link: String, status: Label) -> void:
 	row.add_child(UiKit.button(Data.t("net_copy_text"), func() -> void: DisplayServer.clipboard_set(link)))
 	box.add_child(row)
 	box.move_child(row, status.get_index() + 1)
+	# An AI friend (Claude or another MCP client running the game's MCP seat,
+	# see docs/mcp.md) joins with the same link.
+	var ai := UiKit.hbox(8)
+	var hint := UiKit.label(Data.t("mp_ai_friend_hint"), 12, UiKit.MUTED)
+	hint.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	hint.custom_minimum_size.x = 380
+	hint.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	ai.add_child(hint)
+	ai.add_child(UiKit.button(Data.t("mp_ai_friend_copy"), func() -> void: DisplayServer.clipboard_set(Data.t("mp_ai_friend_invite", [link]))))
+	box.add_child(ai)
+	box.move_child(ai, row.get_index() + 1)
 	DisplayServer.clipboard_set(link)
 
 
