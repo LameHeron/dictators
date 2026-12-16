@@ -306,6 +306,13 @@ MOTIFS["crane"] = ["llllllll", "l.....l.", "l.....y.", "l.....y.", "l....bbb", "
 MOTIFS["crates"] = ["bbbb....", "bnnb....", "bbbbbbbb", "bnnbbnnb", "bbbbbbbb", "bnnbbnnb", "bbbbbbbb", "mmmmmmmm"]
 MOTIFS["lyre"] = ["y......y", "y......y", ".y.ll.y.", ".yllll y".replace(" ", "."), "..yllly.", "..yyyy..", "...yy...", "........"]
 
+MOTIFS["eiffel"] = ["...nn...", "...nn...", "...bb...", "..nbbn..", "..b..b..", ".nb..bn.", ".b....b.", "nn....nn"]
+MOTIFS["clock"] = ["...nn...", "..tttt..", ".twwwwt.", ".twKwwt.", ".twwKwt.", ".twwwwt.", ".tttttt.", ".tttttt."]
+MOTIFS["skyscraper"] = ["...l....", "...l....", "..lll...", "..lcl...", ".llcll..", ".lclcl..", "llclcll.", "lllllll."]
+MOTIFS["dome"] = ["...yy...", "..llll..", ".llllll.", "llllllll", "wlwwlwwl", "wlwwlwwl", "wwwwwwww", "mmmmmmmm"]
+MOTIFS["dam"] = ["cccccccc", "cccccccc", "llllllll", ".llllll.", ".lmllml.", "..llll..", "..cccc..", "..cccc.."]
+MOTIFS["train"] = ["......m.", "..ddd.m.", "rrrrrddd", "rwwrrddd", "rrrrrddd", "ddddddd.", ".m.m.m..", "llllllll"]
+
 # Badge colors by object type.
 BADGE = {
     "buildings": rgb("5a6a9a"),
@@ -380,19 +387,19 @@ MOTIF_OF = {
     "arcology_city": "house",
     "manhattan_project": "lightning",
     "satellite_launch": "rocket",
-    "eiffel_tower": "tower",
-    "big_ben": "tower",
+    "eiffel_tower": "eiffel",
+    "big_ben": "clock",
     "statue_of_liberty": "statue",
-    "trans_siberian": "wheel",
+    "trans_siberian": "train",
     "panama_canal": "ship",
-    "empire_state": "tower",
-    "hoover_dam": "lightning",
+    "empire_state": "skyscraper",
+    "hoover_dam": "dam",
     "kola_borehole": "pickaxe",
     "sydney_opera": "lyre",
     "apollo_program": "rocket",
     "internet_hub": "globe",
     "large_hadron_collider": "flask",
-    "burj_khalifa": "tower",
+    "burj_khalifa": "skyscraper",
     "iss": "globe",
     # specialized district buildings
     "stock_exchange": "scales", "shopping_mall": "coin", "research_lab": "flask", "monastery": "book",
@@ -406,12 +413,12 @@ MOTIF_OF = {
     "parthenon": "column",
     "great_wall": "wall",
     "pharos": "tower",
-    "hagia_sophia": "temple",
+    "hagia_sophia": "dome",
     "angkor_wat": "temple",
     "machu_picchu": "mountain",
     "himeji_castle": "tower",
     "sistine_chapel": "mask",
-    "taj_mahal": "crown",
+    "taj_mahal": "dome",
     "st_basils": "temple",
     "porcelain_tower": "tower",
     "castle": "wall",

@@ -1522,6 +1522,189 @@ DISTRICTS = {
 }
 
 
+# Own silhouettes for units that used to be recolors of another unit and could
+# not be told apart from it (the ships, the war elephant, the APC, the flak gun,
+# the caravel and the great people).
+UNITS.update({
+    "destroyer": [
+        "..............",
+        "..............",
+        "........l.....",
+        "........l.....",
+        ".......dll....",
+        "......lllll...",
+        ".ddm.llllllll.",
+        "mmmmmmmmmmmmmm",
+        ".mmmmmmmmmmmm.",
+        "..cccccccccc..",
+    ],
+    "battleship": [
+        "......d.......",
+        ".....ddd......",
+        ".....dmd......",
+        "....ddmdd.....",
+        "lllmm.m..mmlll",
+        "...mmmmmmmmm..",
+        "mmmmmmmmmmmmmm",
+        "dmmmmmmmmmmmmd",
+        ".dddddddddddd.",
+        "cccccccccccccc",
+    ],
+    "samurai": [
+        "....y...y.....",
+        "....yqqqy.....",
+        "....qqqqq.....",
+        ".....sss......",
+        ".....sss....l.",
+        "......s....l..",
+        "....qqqqq.l...",
+        "...sqqyqqs....",
+        "....qqqqq.....",
+        "....qqqqq.....",
+        "....qq.qq.....",
+        "....qq.qq.....",
+        "...nn..nn.....",
+    ],
+    "missile_cruiser": [
+        "..............",
+        "........c.....",
+        ".......lll....",
+        "........m.....",
+        ".......mmm....",
+        "..r.r.mmmmm...",
+        "..l.l.mmmmmm..",
+        ".mlmlmmmmmmmm.",
+        "uuuuuuuuuuuuuu",
+        ".uuuuuuuuuuuu.",
+        "..cccccccccc..",
+    ],
+    "transport": [
+        "..............",
+        "..........dd..",
+        "..........ll..",
+        "..........ll..",
+        ".oruog...llll.",
+        ".ugorr...llll.",
+        "mmmmmmmmmmmmmm",
+        ".rrrrrrrrrrrr.",
+        "..cccccccccc..",
+    ],
+    "pipelayer": [
+        "..........m...",
+        "..nnnn....mm..",
+        ".nbbbbn...m.m.",
+        ".nbnnbn...m..m",
+        ".nbbbbn...m..d",
+        "..nnnn..llm..d",
+        "yyyyyyyyyyyy.d",
+        ".oyyyyyyyyyy.d",
+        "..cccccccccc.d",
+    ],
+    "caravel": [
+        "......b.......",
+        ".....wb.......",
+        "....wwb...b...",
+        "...wrwb..wb...",
+        "..rrrwb.wwb...",
+        ".wwrwwbwwwb...",
+        "......b...b...",
+        "bbbbbbbbbbbbb.",
+        ".bnbnbnbnbbb..",
+        "..bbbbbbbbb...",
+    ],
+    "war_elephant": [
+        "...rr.........",
+        "...ss.........",
+        ".yryyry.......",
+        ".yyyyyy..mm...",
+        ".mmmmmmmmmmm..",
+        "mmmmmmmmlmmKm.",
+        "mmmmmmmmlmmmmm",
+        "mmmmmmmmmmwlmm",
+        ".mmmmmmmm.w.mm",
+        ".mm.mm.mm...m.",
+        ".mm.mm.mm...m.",
+        ".dd.dd.dd...d.",
+    ],
+    "mech_infantry": [
+        "..............",
+        "..............",
+        "......kkkd....",
+        "......kkkdddd.",
+        "..kkkkkkkkkk..",
+        ".kkkkkkkkkkkkk",
+        ".kckkkkckkkkkk",
+        ".kkkkkkkkkkkkk",
+        ".ddd.ddd.ddd..",
+        ".dmd.dmd.dmd..",
+        "..d...d...d...",
+    ],
+    "anti_aircraft": [
+        "...........d.d",
+        "..........d.d.",
+        ".........d.d..",
+        "........d.d...",
+        ".......d.d....",
+        "......kkkk....",
+        ".....kkkkkk...",
+        "...kkkkkkkkk..",
+        ".kkkkkkkkkkkk.",
+        ".dddddddddddd.",
+        "..nmn....nmn..",
+        "...n......n...",
+    ],
+    "great_scientist": [
+        "..............",
+        "......lll.....",
+        ".....lsssl....",
+        "......sss.....",
+        ".......s......",
+        ".....wwwww....",
+        "....swwwwws...",
+        "....swwuwww.l.",
+        ".....wwuww.lgl",
+        ".....wwuww.ggg",
+        "....wwwwwww...",
+        "....wwwwwww...",
+        ".....n...n....",
+    ],
+    "great_artist": [
+        "..............",
+        ".....qqqq.....",
+        "....qqqqqq....",
+        "......sss.....",
+        "......sss.....",
+        ".......s......",
+        ".....ppppp....",
+        ".ttt.pppppps.n",
+        "trut.ppppp..n.",
+        "tyttsppppp....",
+        ".tt..ppppp....",
+        "....ppppppp...",
+        ".....n...n....",
+    ],
+    "great_prophet": [
+        "............y.",
+        "......lll...n.",
+        ".....lsssl..n.",
+        "......sss...n.",
+        "......www...n.",
+        ".......w....n.",
+        ".....ttttt..n.",
+        "....sttyttt.n.",
+        ".....ttyttt.n.",
+        ".....ttyttt.n.",
+        "....ttttttt.n.",
+        "....ttttttt.n.",
+        ".....n...n..n.",
+    ],
+})
+for _gid in ("great_scientist", "great_artist", "great_prophet"):
+    UNITS[_gid] = recolor(UNITS[_gid], {}, [(0, 0, "y"), (1, 0, "y")])
+UNITS["minas_geraes"] = recolor(UNITS["battleship"], {"d": "g"}, [(0, 0, "y")])
+UNITS["samurai"] = recolor(UNITS["samurai"], {}, [(0, 0, "y")])
+
+
 # ------------------------------------------------------------------ wonders of the world
 # Drawn on the wonder's own tile, by its sprite_kind (buildings/<id>/sprite.png).
 
@@ -1535,11 +1718,551 @@ def w_base(cv: Canvas) -> None:
                 cv.set(x, y, rgb("c8b890") if y > 24 else rgb("e0d4b0"))
 
 
+# Wonders that share a sprite_kind with others get their own drawing here, so
+# no two wonders look alike (the kind stays as a fallback for new wonders).
+
+
+def ellipse(cv: Canvas, cx: float, cy: float, rx: float, ry: float, c: Color, inner: tuple[float, float] | None = None) -> None:
+    """A filled ellipse, or a ring when inner (rx, ry) is given."""
+    for y in range(int(cy - ry - 1), int(cy + ry + 2)):
+        for x in range(int(cx - rx - 1), int(cx + rx + 2)):
+            dx, dy = x + 0.5 - cx, y + 0.5 - cy
+            if (dx / rx) ** 2 + (dy / ry) ** 2 > 1:
+                continue
+            if inner and (dx / inner[0]) ** 2 + (dy / inner[1]) ** 2 < 1:
+                continue
+            cv.set(x, y, c)
+
+
+def minaret(cv: Canvas, x: int, top: int, bottom: int, body: Color, cap: Color) -> None:
+    cv.rect(x, top + 2, 2, bottom - top - 2, body)
+    cv.rect(x, top + 1, 2, 1, cap)
+    cv.set(x, top, cap)
+    cv.rect(x - 1, top + 5, 4, 1, shade(body, -0.25))
+
+
+def a_eiffel(cv: Canvas) -> None:
+    iron, light, dark = rgb("8c6440"), rgb("b48450"), rgb("5c3c20")
+    for y in range(3, 24):
+        t = (y - 3) / 20
+        half = int(1 + 9.5 * t ** 2.1)
+        for x in range(14 - half, 14 + half):
+            edge = min(x - (14 - half), (14 + half - 1) - x)
+            if y >= 19 and edge > 1 + (y - 19) // 2:
+                continue                       # the arch between the legs
+            if edge <= 0:
+                cv.set(x, y, dark if x >= 14 else light)
+            elif (x + y) % 2 == 0 or edge == 1:
+                cv.set(x, y, iron)
+    for y, half in ((9, 3), (16, 6)):           # the two viewing platforms
+        cv.rect(14 - half, y, half * 2, 1, dark)
+    cv.rect(13, 0, 2, 3, iron)
+    cv.set(13, 0, rgb("f0e0a0"))
+
+
+def a_big_ben(cv: Canvas) -> None:
+    stone, sd, slate = rgb("d4b46c"), rgb("a0844c"), rgb("3c4c50")
+    # Palace of Westminster wing on the right
+    cv.rect(16, 17, 9, 7, stone)
+    for x in range(17, 25, 2):
+        cv.rect(x, 19, 1, 3, sd)
+    for x in (16, 20, 24):
+        cv.rect(x, 15, 1, 2, stone)
+    cv.rect(16, 16, 9, 1, slate)
+    # the clock tower
+    cv.rect(9, 11, 6, 13, stone)
+    for y in range(12, 23, 3):
+        cv.rect(10, y, 1, 2, sd)
+        cv.rect(13, y, 1, 2, sd)
+    cv.rect(14, 11, 1, 13, sd)
+    cv.rect(8, 5, 8, 6, stone)                  # clock stage
+    cv.rect(15, 5, 1, 6, sd)
+    cv.rect(10, 6, 4, 4, rgb("fffbe8"))
+    for x, y in ((10, 6), (13, 6), (10, 9), (13, 9)):
+        cv.set(x, y, rgb("e8dcb8"))
+    cv.set(11, 7, rgb("3c3c3c"))                # hands
+    cv.set(12, 8, rgb("3c3c3c"))
+    cv.set(12, 7, rgb("8c7c5c"))
+    cv.rect(9, 4, 6, 1, slate)                  # belfry and spire
+    for k in range(5):
+        half = 3 - (k + 1) // 2
+        cv.rect(12 - half, 3 - k, half * 2, 1, slate if k % 2 == 0 else rgb("5c7070"))
+    cv.set(8, 4, slate)
+    cv.set(15, 4, slate)
+    cv.set(11, 0, GOLD_C)
+
+
+def a_empire_state(cv: Canvas) -> None:
+    lit, sh, win = rgb("d0ccc0"), rgb("8c8a84"), rgb("6c7488")
+    for x, y, w_ in ((7, 18, 14), (9, 12, 10), (10, 7, 8), (12, 4, 4)):
+        cv.rect(x, y, w_, 24 - y, lit)
+        cv.rect(x + w_ - 2, y, 2, 24 - y, sh)
+        for xx in range(x + 1, x + w_ - 2, 2):
+            for yy in range(y + 1, 24, 2):
+                cv.set(xx, yy, win)
+    cv.rect(13, 1, 2, 3, sh)
+    cv.rect(13, 0, 1, 1, lit)
+
+
+def a_burj(cv: Canvas) -> None:
+    glass, gd, band = rgb("d8e4f0"), rgb("8ca0bc"), rgb("b0c4dc")
+    steps = [(8, 20, 12), (9, 16, 10), (10, 12, 8), (11, 8, 6), (12, 5, 4)]
+    for x, y, w_ in steps:
+        cv.rect(x, y, w_, 24 - y, glass)
+        cv.rect(x + w_ // 2 + 1, y, w_ - w_ // 2 - 1, 24 - y, gd)
+    for y in range(6, 24, 2):
+        for x in range(8, 20):
+            if cv.get(x, y) == glass:
+                cv.set(x, y, band)
+    cv.rect(13, 0, 2, 5, glass)
+    cv.rect(14, 0, 1, 5, gd)
+
+
+def a_apollo(cv: Canvas) -> None:
+    white, grey, red = rgb("f4f4f0"), rgb("b8b8b4"), rgb("c43c2c")
+    # launch umbilical tower
+    for y in range(4, 24):
+        cv.set(19, y, red)
+        cv.set(22, y, red)
+        if y % 3 == 0:
+            cv.rect(19, y, 4, 1, red)
+        if y % 3 == 1:
+            cv.set(20, y, red)
+            cv.set(21, y + 1, red)
+    for y in (8, 14, 19):
+        cv.rect(16, y, 3, 1, red)
+    # Saturn V
+    cv.rect(12, 6, 4, 17, white)
+    cv.rect(15, 6, 1, 17, grey)
+    for y in (9, 15, 20):
+        cv.rect(12, y, 4, 1, BLACK)
+    cv.rect(12, 16, 2, 2, BLACK)
+    cv.rect(13, 4, 2, 2, white)
+    cv.set(13, 3, white)
+    cv.rect(13, 1, 1, 2, grey)
+    cv.rect(10, 21, 2, 3, white)
+    cv.rect(16, 21, 2, 3, grey)
+    cv.rect(12, 23, 4, 1, rgb("f0a020"))
+
+
+def a_arcology(cv: Canvas) -> None:
+    glass, gd, green = rgb("88c8e8"), rgb("4c88b0"), rgb("4ca040")
+    for k in range(8):
+        y = 22 - k * 2
+        half = 11 - k * 1.2
+        x0, x1 = int(14 - half), int(14 + half)
+        cv.rect(x0, y, x1 - x0, 2, glass)
+        cv.rect(14, y, x1 - 14, 2, gd)
+        for x in range(x0, x1):
+            if (x + k) % 3 == 0:
+                cv.set(x, y, green)
+        for x in range(x0 + 1, x1 - 1, 2):
+            cv.set(x, y + 1, rgb("f8f0a0") if (x * 7 + k) % 5 == 0 else cv.get(x, y + 1))
+    cv.rect(13, 3, 2, 4, rgb("d8e8f0"))
+    cv.set(13, 2, rgb("e04040"))
+
+
+def a_iss(cv: Canvas) -> None:
+    pan, pl, truss, mod = rgb("2c4cc4"), rgb("5c88e8"), rgb("a8a8a8"), rgb("f0f0ea")
+    cv.rect(3, 11, 22, 1, truss)
+    for x0 in (3, 7, 17, 21):
+        for y in range(4, 19):
+            if y in (10, 11, 12):
+                continue
+            cv.rect(x0, y, 3, 1, pl if (y % 2) else pan)
+        cv.rect(x0 + 1, 4, 1, 15, truss)
+    cv.rect(11, 8, 6, 7, mod)
+    cv.rect(10, 10, 8, 3, mod)
+    cv.rect(16, 8, 1, 7, rgb("c8c8c0"))
+    cv.rect(13, 6, 2, 2, mod)
+    cv.rect(13, 15, 2, 2, mod)
+    # mission-control dish on the ground
+    ellipse(cv, 14, 20, 4, 2, rgb("e8e8e0"))
+    cv.rect(13, 21, 2, 3, rgb("8c8c8c"))
+    cv.set(14, 19, rgb("6c6c6c"))
+
+
+def a_kola(cv: Canvas) -> None:
+    steel, sd, shed, roof = rgb("9ca4ac"), rgb("5c646c"), rgb("5c7c9c"), rgb("3c4c6c")
+    for y in range(1, 18):
+        half = 1 + (y - 1) * 4 // 17
+        cv.set(13 - half, y, steel)
+        cv.set(14 + half, y, sd)
+        if y % 4 == 1:
+            cv.rect(13 - half, y, half * 2 + 2, 1, steel)
+        elif y % 4 in (2, 3, 0):
+            k = (y % 4)
+            cv.set(13 - half + k, y, sd)
+            cv.set(14 + half - k, y, sd)
+    cv.rect(12, 0, 4, 1, sd)
+    # the drill hall wrapped around the tower foot
+    cv.rect(5, 16, 18, 8, shed)
+    cv.rect(5, 15, 18, 1, roof)
+    for x in range(7, 22, 3):
+        cv.rect(x, 18, 2, 2, rgb("c8dce8"))
+    cv.rect(12, 21, 4, 3, roof)
+    cv.rect(22, 12, 2, 4, rgb("c43c2c"))       # red banner
+    cv.set(22, 11, sd)
+
+
+def a_space_elevator(cv: Canvas) -> None:
+    cable, pod, base, bd = rgb("d8f0ff"), rgb("e8c040"), rgb("6c7480"), rgb("3c4450")
+    cv.rect(13, 0, 2, 17, cable)
+    cv.rect(14, 0, 1, 17, rgb("88b8d8"))
+    cv.rect(11, 6, 6, 3, pod)
+    cv.rect(11, 8, 6, 1, rgb("b08c20"))
+    cv.rect(12, 5, 4, 1, pod)
+    ellipse(cv, 14, 20, 10, 4, base)
+    ellipse(cv, 14, 21, 10, 3, bd)
+    cv.rect(10, 16, 8, 3, base)
+    for x in (6, 10, 18, 22):
+        cv.set(x, 21, rgb("70e0ff"))
+
+
+def a_hagia_sophia(cv: Canvas) -> None:
+    wall, wd, dome, dd = rgb("e0a888"), rgb("b07858"), rgb("98a4ac"), rgb("68747c")
+    cv.rect(6, 15, 16, 9, wall)
+    cv.rect(18, 15, 4, 9, wd)
+    for x in range(8, 21, 3):
+        cv.rect(x, 18, 1, 3, wd)
+    ellipse(cv, 9, 15, 3, 2, dome)            # semidomes
+    ellipse(cv, 19, 15, 3, 2, dome)
+    for dy in range(6):
+        half = int((36 - (5 - dy) ** 2) ** 0.5) + 1
+        cv.rect(14 - half, 9 + dy, half * 2, 1, dome)
+        cv.rect(14 + half - 2, 9 + dy, 2, 1, dd)
+    cv.rect(8, 14, 12, 1, wd)
+    cv.set(13, 8, GOLD_C)
+    for x, top in ((2, 6), (25, 6)):
+        minaret(cv, x, top, 24, rgb("f0e8dc"), rgb("68747c"))
+
+
+def a_taj_mahal(cv: Canvas) -> None:
+    marble, md = rgb("fcfcf8"), rgb("d4d4d8")
+    cv.rect(6, 16, 16, 8, marble)
+    cv.rect(18, 16, 4, 8, md)
+    cv.rect(11, 17, 6, 7, rgb("e0dcd0"))       # the great iwan
+    cv.rect(12, 19, 4, 5, rgb("8c8c98"))
+    cv.set(12, 19, rgb("e0dcd0"))
+    cv.set(15, 19, rgb("e0dcd0"))
+    # bulbous onion dome: wider than its drum, pointed tip
+    for dy, half in enumerate((1, 2, 3, 4, 5, 5, 5, 4)):
+        cv.rect(14 - half, 7 + dy, half * 2, 1, marble)
+        cv.rect(14 + half - 2, 7 + dy, 2, 1, md)
+    cv.rect(11, 15, 6, 1, md)
+    cv.rect(13, 4, 2, 3, marble)
+    cv.rect(13, 3, 2, 1, GOLD_C)
+    for x in (8, 19):                          # chhatris
+        cv.rect(x, 13, 2, 3, marble)
+        cv.rect(x - 1, 12, 4, 1, md)
+        cv.set(x, 11, marble)
+    for x in (2, 25):
+        minaret(cv, x, 7, 24, marble, md)
+    cv.rect(4, 24, 20, 1, rgb("5ca8e8"))       # reflecting pool
+
+
+def a_sistine(cv: Canvas) -> None:
+    brick, bd = rgb("c07048"), rgb("8c4830")
+    cv.rect(5, 9, 18, 15, brick)
+    cv.rect(19, 9, 4, 15, bd)
+    for x in range(5, 23, 2):                  # battlements
+        cv.set(x, 8, brick if x < 19 else bd)
+    cv.rect(5, 9, 18, 1, bd)
+    for x in range(7, 22, 3):
+        cv.rect(x, 11, 1, 2, rgb("3c2c24"))
+    # the frescoed vault, seen through the open side
+    cv.rect(7, 15, 14, 7, rgb("7ca8d8"))
+    cv.rect(7, 15, 14, 1, rgb("d8c088"))
+    cv.rect(7, 21, 14, 1, rgb("d8c088"))
+    cv.rect(8, 17, 4, 2, rgb("f0b484"))        # two reaching hands
+    cv.rect(16, 17, 4, 2, rgb("f0b484"))
+    cv.set(12, 18, rgb("f0b484"))
+    cv.set(15, 17, rgb("f0b484"))
+    cv.set(9, 19, rgb("d87020"))
+    cv.set(18, 19, rgb("c42424"))
+
+
+def a_fusion(cv: Canvas) -> None:
+    metal, md, plasma = rgb("a0a8b8"), rgb("5c6478"), rgb("e070f0")
+    cv.rect(4, 17, 20, 7, rgb("7c8494"))
+    for x in range(6, 23, 4):
+        cv.rect(x, 19, 2, 2, rgb("c8d0dc"))
+    ellipse(cv, 14, 12, 11, 6, metal, inner=(5, 2.2))
+    ellipse(cv, 14, 13, 11, 5, md, inner=(10, 4.6))
+    ellipse(cv, 14, 12, 8, 4, plasma, inner=(6.5, 3))
+    ellipse(cv, 14, 12, 5, 2.2, rgb("40206c"))
+    cv.rect(13, 11, 2, 1, rgb("ffc8ff"))
+
+
+def a_lhc(cv: Canvas) -> None:
+    ring, field = rgb("3c70d8"), rgb("6cb858")
+    ellipse(cv, 14, 18, 12, 6, field)
+    ellipse(cv, 14, 18, 12, 6, ring, inner=(10.5, 4.6))
+    ellipse(cv, 16, 18, 4, 2, ring, inner=(3, 1.2))
+    # the detector, a giant octagonal drum with radial magnets
+    cv.disc(9, 12, 6.2, rgb("7c8494"))
+    cv.disc(9, 12, 4.5, rgb("e8c040"))
+    cv.disc(9, 12, 2.5, rgb("c43c2c"))
+    for dx, dy in ((0, -5), (0, 5), (-5, 0), (5, 0), (-3, -3), (3, 3), (-3, 3), (3, -3)):
+        cv.set(9 + dx, 12 + dy, rgb("3c4450"))
+    cv.rect(8, 11, 2, 2, rgb("3c4450"))
+
+
+def a_hoover(cv: Canvas) -> None:
+    rock, rd, conc, cd, water = rgb("b87848"), rgb("84502c"), rgb("e4dccc"), rgb("b0a898"), rgb("3c80d0")
+    for x in range(3, 25):
+        # concave dam face: lower in the middle
+        top = 9 + int(abs(x - 13.5) < 7) * (2 - int(abs(x - 13.5) / 4))
+        cv.rect(x, top, 1, 24 - top, conc if x < 17 else cd)
+    for y in range(13, 24, 3):
+        cv.rect(8, y, 12, 1, cd)
+    cv.rect(3, 7, 22, 2, water)               # Lake Mead behind the crest
+    for x in (9, 18):                          # intake towers
+        cv.rect(x, 5, 2, 5, conc)
+        cv.set(x, 4, cd)
+    for x in range(3, 25):
+        cv.set(x, 23, water if 11 <= x <= 16 else cv.get(x, 23))
+    for x0, side in ((0, 1), (27, -1)):        # canyon walls
+        for k in range(7):
+            x = x0 + side * k
+            cv.rect(x, 4 + k, 1, 20 - k, rock if k % 2 else rd)
+
+
+def a_panama(cv: Canvas) -> None:
+    water, conc, gate, jungle = rgb("3c80d0"), rgb("c8c4b8"), rgb("5c3818"), rgb("3c8c3c")
+    cv.rect(2, 9, 24, 15, jungle)
+    for x in range(3, 25, 3):
+        cv.set(x, 9, rgb("58b048"))
+    for k, y in enumerate((11, 15, 19)):     # three lock chambers, stepping down
+        x0 = 4 + k * 2
+        cv.rect(x0, y, 20 - k * 2, 4, conc)
+        cv.rect(x0 + 1, y + 1, 18 - k * 2, 2, water)
+        cv.rect(x0 + 1, y + 1, 1, 2, gate)
+    cv.rect(10, 15, 9, 1, rgb("c43c2c"))       # a ship in the middle lock
+    cv.rect(12, 14, 6, 2, rgb("c43c2c"))
+    cv.rect(15, 12, 2, 2, rgb("f0f0ea"))
+    cv.set(15, 11, rgb("3c3c3c"))
+
+
+def a_trans_siberian(cv: Canvas) -> None:
+    for x in (4, 8, 21, 24):                  # birches
+        cv.rect(x, 8, 1, 12, rgb("f4f4ec"))
+        cv.set(x, 11, BLACK)
+        cv.set(x, 15, BLACK)
+        cv.disc(x + 0.5, 8, 2.4, rgb("58a048"))
+    for x in range(2, 26):                    # track
+        cv.set(x, 23, rgb("6c5c4c") if x % 2 else rgb("8c7c6c"))
+        cv.set(x, 22, rgb("a8a8b0"))
+    loco, red = rgb("2c3034"), rgb("c43c2c")
+    cv.rect(17, 15, 8, 6, loco)                # locomotive
+    cv.rect(22, 12, 3, 4, loco)
+    cv.rect(23, 13, 1, 2, rgb("f8e070"))
+    cv.rect(17, 19, 8, 1, red)
+    cv.rect(18, 12, 2, 3, loco)
+    cv.rect(17, 9, 3, 2, rgb("e0e0e0"))
+    cv.rect(16, 7, 2, 2, rgb("c8c8c8"))
+    cv.rect(3, 15, 13, 6, rgb("3c7c4c"))       # green carriages
+    cv.rect(9, 15, 1, 6, rgb("2c5c38"))
+    for x in (4, 6, 11, 13):
+        cv.rect(x, 16, 1, 2, rgb("f8e8a0"))
+    for x in (5, 12, 19, 23):
+        cv.rect(x, 21, 2, 1, BLACK)
+
+
+def a_oracle(cv: Canvas) -> None:
+    rock, rd, stone = rgb("a09078"), rgb("74685a"), rgb("f0ece0")
+    for k in range(8):                        # Mount Parnassus behind
+        cv.rect(2 + k, 23 - k * 2, 24 - k * 2, 2, rock if k % 2 else rd)
+    cv.rect(6, 21, 16, 3, rgb("d8ccb0"))       # stepped base
+    cv.rect(7, 20, 14, 1, rgb("e8dcc0"))
+    for x in (8, 11, 14, 17, 20):              # round tholos colonnade
+        cv.rect(x, 13, 1 if x in (8, 20) else 2, 7, stone)
+    cv.rect(7, 12, 14, 1, stone)
+    cv.rect(8, 11, 12, 1, rgb("c8bca0"))
+    cv.rect(13, 17, 2, 3, rgb("b08040"))       # the tripod and its fumes
+    for x, y in ((13, 9), (14, 8), (13, 7), (12, 6), (13, 5), (14, 4)):
+        cv.set(x, y, rgb("b088c8"))
+        cv.set(x + 1, y, rgb("d0b8e0"))
+
+
+def a_internet_hub(cv: Canvas) -> None:
+    body, bd, rack = rgb("4c5464"), rgb("2c3240"), rgb("1c2028")
+    cv.rect(4, 14, 20, 10, body)
+    cv.rect(20, 14, 4, 10, bd)
+    for y in range(16, 23, 2):
+        cv.rect(6, y, 13, 1, rack)
+        for x in range(6, 19, 3):
+            cv.set(x, y, rgb("50f080") if (x + y) % 2 else rgb("40c8ff"))
+    cv.rect(16, 4, 1, 10, rgb("8c8c8c"))       # mast with beacon
+    cv.set(16, 3, rgb("ff4040"))
+    ellipse(cv, 9, 10, 4, 2.5, rgb("e8e8e0"))   # satellite dish
+    cv.rect(9, 12, 1, 2, rgb("8c8c8c"))
+    cv.set(9, 10, rgb("8c8c8c"))
+    for x in range(4, 24, 4):                  # fibre lines leaving the hall
+        cv.set(x, 24, rgb("40c8ff"))
+
+
+def a_liberty(cv: Canvas) -> None:
+    cu, cd, ped = rgb("70c0a0"), rgb("3c8870"), rgb("c8bca0")
+    cv.rect(9, 16, 10, 8, ped)                 # pedestal on its star fort
+    cv.rect(16, 16, 3, 8, rgb("9c9078"))
+    cv.rect(7, 22, 14, 2, rgb("a89c80"))
+    cv.rect(11, 18, 6, 1, rgb("9c9078"))
+    cv.rect(12, 8, 4, 8, cu)                   # robed figure
+    cv.rect(15, 8, 1, 8, cd)
+    cv.rect(11, 12, 1, 4, cu)
+    cv.rect(10, 11, 2, 2, cd)                  # the tablet
+    cv.rect(13, 6, 2, 2, cu)
+    for x, y in ((12, 5), (13, 4), (14, 4), (15, 5)):   # crown rays
+        cv.set(x, y, cu)
+    cv.rect(16, 3, 1, 6, cu)                   # raised arm and torch
+    cv.rect(15, 2, 3, 1, cd)
+    cv.rect(16, 0, 1, 2, rgb("f0a020"))
+    cv.set(15, 1, rgb("f8d040"))
+
+
+def a_colossus(cv: Canvas) -> None:
+    bronze, bd, sea = rgb("c88848"), rgb("8c5428"), rgb("3c80d0")
+    cv.rect(4, 21, 20, 3, sea)                # the harbour mouth
+    for x in (4, 18):                          # two quay pedestals
+        cv.rect(x, 18, 6, 6, STONE)
+        cv.rect(x + 4, 18, 2, 6, STONE_D)
+    for k in range(7):                         # legs astride the entrance
+        cv.rect(7 + k // 2, 17 - k, 2, 1, bronze)
+        cv.rect(19 - k // 2, 17 - k, 2, 1, bd)
+    cv.rect(11, 6, 6, 6, bronze)               # torso
+    cv.rect(15, 6, 2, 6, bd)
+    cv.rect(10, 10, 8, 2, bronze)
+    cv.rect(12, 3, 4, 3, bronze)               # head with sun rays
+    for x, y in ((11, 2), (13, 1), (15, 1), (17, 2)):
+        cv.set(x, y, GOLD_C)
+    cv.rect(17, 2, 1, 6, bronze)               # arm raising the beacon
+    cv.rect(17, 0, 2, 2, rgb("f0a020"))
+    cv.rect(9, 7, 2, 4, bd)
+
+
+def a_great_wall(cv: Canvas) -> None:
+    hill, hd, wall, wd = rgb("6cb058"), rgb("4c8c40"), rgb("b4a088"), rgb("7c6c58")
+    for x in range(1, 27):                    # rolling hills
+        top = 15 + int(3 * math.sin(x / 4.0))
+        cv.rect(x, top, 1, 24 - top, hill if x % 5 else hd)
+    prev = None
+    for x in range(1, 27):                    # wall snaking over the ridge
+        y = 13 + int(3 * math.sin(x / 4.0))
+        cv.rect(x, y, 1, 3, wall)
+        cv.set(x, y + 2, wd)
+        if x % 2 == 0:
+            cv.set(x, y - 1, wall)
+        prev = y
+    for x in (5, 18):                         # watchtowers
+        y = 13 + int(3 * math.sin(x / 4.0))
+        cv.rect(x - 1, y - 5, 5, 7, wall)
+        cv.rect(x + 2, y - 5, 1, 7, wd)
+        cv.rect(x, y - 3, 1, 2, rgb("3c3028"))
+        for k in range(0, 5, 2):
+            cv.set(x - 1 + k, y - 6, wall)
+
+
+def a_sydney_opera(cv: Canvas) -> None:
+    shell, sd = rgb("fcfcf4"), rgb("c8ccd0")
+    cv.rect(2, 20, 24, 4, rgb("d8b890"))       # podium
+    cv.rect(2, 23, 24, 1, rgb("5ca8e8"))
+    for ox, h in ((3, 9), (9, 13), (16, 10)):
+        for dy in range(h):
+            y = 20 - h + dy
+            w_ = 1 + dy * 7 // h               # a sail: narrow tip, wide base, leaning left
+            x0 = ox + (h - dy) // 3
+            for x in range(x0, x0 + w_):
+                cv.set(x, y, shell if (x - y) % 3 else sd)
+            cv.set(x0 + w_ - 1, y, sd)
+
+
+def a_st_basils(cv: Canvas) -> None:
+    wall, wd = rgb("c04838"), rgb("8c3028")
+    cols = [rgb("e8c040"), rgb("40a050"), rgb("3c70d8"), rgb("e08030"), rgb("e04040")]
+    cv.rect(4, 17, 20, 7, wall)
+    cv.rect(20, 17, 4, 7, wd)
+    for x in range(6, 22, 3):
+        cv.rect(x, 19, 1, 2, rgb("f0e0c0"))
+    cv.rect(12, 6, 4, 11, wall)                # the central tent tower
+    cv.rect(15, 6, 1, 11, wd)
+    for k in range(5):
+        cv.rect(14 - (5 - k) // 2, 1 + k, (5 - k) // 2 * 2 or 1, 1, rgb("40a050") if k % 2 else rgb("e8c040"))
+    cv.set(13, 0, GOLD_C)
+    for i, (x, top) in enumerate(((6, 10), (21, 10), (9, 8), (18, 8))):
+        cv.rect(x - 1, top + 4, 3, 17 - top - 4, wall)
+        c = cols[i]
+        for dy, half in enumerate((0, 1, 2, 2, 1)):
+            for dx in range(-half, half + 1):
+                cv.set(x + dx, top - 1 + dy, c if (dx + dy) % 2 else shade(c, 0.35))
+        cv.set(x, top - 2, GOLD_C)
+
+
+def a_angkor(cv: Canvas) -> None:
+    st, sd = rgb("a8987c"), rgb("74684e")
+    cv.rect(3, 19, 22, 5, st)                  # outer gallery
+    for x in range(4, 24, 2):
+        cv.rect(x, 20, 1, 3, sd)
+    cv.rect(3, 18, 22, 1, sd)
+    for x, base, h in ((6, 18, 7), (21, 18, 7), (10, 17, 9), (17, 17, 9), (14, 16, 14)):
+        for dy in range(h):                    # lotus-bud tower: bulging, then a point
+            t = dy / h
+            half = max(0, int(2.6 * math.sin(math.pi * min(1.0, t * 1.15)) + (0.6 if t > 0.25 else 0)))
+            y = base - h + dy
+            if t < 0.12:
+                half = 0
+            cv.rect(x - half, y, half * 2 + 1, 1, st if dy % 2 else sd)
+            cv.set(x + half, y, sd)
+
+
+def a_machu_picchu(cv: Canvas) -> None:
+    rock, rg, terr = rgb("6c7c6c"), rgb("4c8c48"), rgb("70b858")
+    for dy in range(18):                       # Huayna Picchu peak behind
+        half = 1 + dy * 5 // 17
+        cv.rect(19 - half, 2 + dy, half * 2 + 1, 1, rg if (dy // 3) % 2 else rock)
+    for k in range(4):                         # terraces
+        cv.rect(3 + k, 21 - 2 * k, 22 - 2 * k, 2, terr if k % 2 else rgb("58a048"))
+        cv.rect(3 + k, 22 - 2 * k, 22 - 2 * k, 1, STONE_D)
+    for x, y in ((5, 13), (9, 12), (13, 13)):  # granite houses with thatch
+        cv.rect(x, y, 3, 2, rgb("c8c0b0"))
+        cv.rect(x - 1, y - 1, 5, 1, rgb("a08040"))
+        cv.set(x, y - 2, rgb("a08040"))
+        cv.set(x + 1, y - 2, rgb("a08040"))
+
+
+def a_ziggurat(cv: Canvas) -> None:
+    for k, (w_, h) in enumerate(((20, 5), (14, 5), (8, 4))):
+        y = 23 - sum(hh for _, hh in ((20, 5), (14, 5), (8, 4))[: k + 1]) + 1
+        cv.rect(14 - w_ // 2, y, w_, h, rgb("c8a060") if k % 2 == 0 else rgb("b08848"))
+        for x in range(14 - w_ // 2, 14 + w_ // 2, 2):
+            cv.set(x, y + h - 1, rgb("8c6c3c"))
+    cv.rect(12, 10, 4, 3, rgb("d8b878"))       # shrine on top
+    cv.rect(13, 8, 2, 2, rgb("3c70d8"))
+    cv.rect(13, 11, 2, 13, rgb("e0c890"))      # the great stair
+    for y in range(12, 24, 2):
+        cv.rect(13, y, 2, 1, rgb("a88848"))
+
+
+WONDER_ART = {
+    "colossus": a_colossus, "great_wall": a_great_wall, "st_basils": a_st_basils, "angkor_wat": a_angkor,
+    "machu_picchu": a_machu_picchu, "ziggurat": a_ziggurat,
+    "eiffel_tower": a_eiffel, "big_ben": a_big_ben, "empire_state": a_empire_state, "burj_khalifa": a_burj,
+    "apollo_program": a_apollo, "arcology_city": a_arcology, "iss": a_iss, "kola_borehole": a_kola,
+    "space_elevator": a_space_elevator, "hagia_sophia": a_hagia_sophia, "taj_mahal": a_taj_mahal,
+    "sistine_chapel": a_sistine, "sydney_opera": a_sydney_opera, "fusion_reactor": a_fusion,
+    "large_hadron_collider": a_lhc, "hoover_dam": a_hoover, "panama_canal": a_panama,
+    "trans_siberian": a_trans_siberian, "oracle": a_oracle, "internet_hub": a_internet_hub,
+    "statue_of_liberty": a_liberty,
+}
+
+
 def wonder_sprite(kind: str, wid: str) -> Canvas:
     cv = Canvas(TILE_W, TILE_H)
     rng = random.Random(f"wonder/{wid}")
     w_base(cv)
-    if kind == "pyramid":
+    if wid in WONDER_ART:
+        WONDER_ART[wid](cv)
+    elif kind == "pyramid":
         for dy in range(14):
             half = dy + 1
             for dx in range(-half, half):
@@ -1642,7 +2365,8 @@ def wonder_sprite(kind: str, wid: str) -> Canvas:
         cv.set(14, 4, GOLD_C)
     for _ in range(3):
         x, y = rng.randrange(4, 24), rng.randrange(4, 10)
-        cv.set(x, y, rgb("fff0a0"))
+        if cv.get(x, y)[3] == 0:
+            cv.set(x, y, rgb("fff0a0"))
     return cv.outline(rgb("1c1810"))
 
 
