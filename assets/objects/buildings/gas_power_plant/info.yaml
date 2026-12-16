@@ -1,0 +1,9 @@
+# buildings: Gas Power Plant
+order: 117
+name: {en: Gas Power Plant, ru: Газовая электростанция}
+district: industrial
+cost: 130
+upkeep: 3
+requires_tech: combustion
+requires_resource: [natural_gas]
+power: 9

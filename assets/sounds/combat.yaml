@@ -1,0 +1,7 @@
+# Battle: metallic clashes over a drum roll.
+volume: 0.55
+voices:
+  - instrument: clash
+    notes: [ { note: G3, ms: 110 }, { rest: 40 }, { note: D4, ms: 110 }, { rest: 60 }, { note: A3, ms: 200 } ]
+  - instrument: drum
+    notes: [ { note: C2, ms: 80 }, { note: C2, ms: 80 }, { note: C2, ms: 80 }, { note: G1, ms: 80 }, { note: C2, ms: 240 } ]

@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "natural_wonders.schema.json",
+  "title": "Natural wonders: one object (assets/objects/natural_wonders/<id>/info.yaml)",
+  "type": "object",
+  "required": [
+    "name",
+    "size",
+    "terrain",
+    "yields",
+    "discover",
+    "sprite_kind",
+    "color"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "order": {
+      "type": "integer"
+    },
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "color": {
+      "$ref": "common.schema.json#/$defs/color"
+    },
+    "size": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 4
+    },
+    "terrain": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/id"
+      },
+      "minItems": 1
+    },
+    "near_terrain": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/id"
+      }
+    },
+    "coastal": {
+      "type": "boolean"
+    },
+    "river": {
+      "type": "boolean"
+    },
+    "latitude": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "0 equator .. 1 pole"
+    },
+    "impassable": {
+      "type": "boolean"
+    },
+    "yields": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "propertyNames": {
+        "$ref": "common.schema.json#/$defs/yield_name"
+      }
+    },
+    "neighbor_yields": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "propertyNames": {
+        "$ref": "common.schema.json#/$defs/yield_name"
+      }
+    },
+    "yields_tech": {
+      "type": "object",
+      "required": [
+        "tech",
+        "yields"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "tech": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "yields": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "propertyNames": {
+            "$ref": "common.schema.json#/$defs/yield_name"
+          }
+        }
+      }
+    },
+    "discover": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "propertyNames": {
+        "$ref": "common.schema.json#/$defs/yield_name"
+      }
+    },
+    "sprite_kind": {
+      "enum": [
+        "summit",
+        "cone",
+        "abyss",
+        "canyon",
+        "lake",
+        "falls",
+        "reef",
+        "flat_top",
+        "oasis",
+        "rock",
+        "geysers",
+        "salt_lake",
+        "rainforest"
+      ]
+    }
+  }
+}

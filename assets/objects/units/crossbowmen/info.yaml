@@ -1,0 +1,11 @@
+# units: Crossbowmen
+order: 55
+name: {en: Crossbowmen, ru: Арбалетчики}
+glyph: Cb
+domain: land
+cost: 35
+attack: 4
+defense: 2
+moves: 1
+requires_tech: feudalism
+obsoleted_by: musketeers

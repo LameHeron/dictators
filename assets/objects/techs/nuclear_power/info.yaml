@@ -1,0 +1,6 @@
+# techs: Nuclear Power
+order: 514
+name: {en: Nuclear Power, ru: Атомная энергетика}
+era: atomic
+cost: 1500
+requires: [nuclear_fission, electronics]

@@ -1,0 +1,11 @@
+# improvements: Wooden bridge
+order: 20
+name: {en: Wooden bridge, ru: Деревянный мост}
+layer: bridge
+key: G
+build_turns: 3
+requires_tech: construction
+requires_river: true
+max_road: road                 # the fastest road that crosses at full speed
+terrain: [grassland, plains, desert, oasis, tundra, forest, jungle, swamp, hills, mountains, arctic, steppe, taiga, palm_grove, canyon, volcano]
+color: '#8a5a2a'

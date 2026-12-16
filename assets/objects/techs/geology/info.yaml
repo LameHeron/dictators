@@ -1,0 +1,6 @@
+# techs: Geology
+order: 235
+name: {en: Geology, ru: Геология}
+era: classical
+cost: 100
+requires: [mathematics, bronze_working]

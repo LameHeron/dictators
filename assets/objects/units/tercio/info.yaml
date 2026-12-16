@@ -1,0 +1,13 @@
+# units: Tercio
+order: 640
+name: {en: Tercio, ru: Терция}
+glyph: Te
+domain: land
+cost: 30
+attack: 2
+defense: 4
+moves: 1
+requires_tech: feudalism
+obsoleted_by: musketeers
+unique_to: spanish
+replaces: pikemen

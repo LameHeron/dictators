@@ -1,0 +1,12 @@
+# units: SAM Battery
+order: 157
+name: {en: SAM Battery, ru: "Зенитный ракетный комплекс"}
+glyph: SA
+domain: land
+cost: 90
+attack: 2
+defense: 8
+moves: 2
+abilities: [anti_air, sam]
+requires_tech: rocketry
+requires_resource: [aluminum]

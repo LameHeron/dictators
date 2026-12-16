@@ -1,0 +1,14 @@
+# civilizations: Mongols
+order: 60
+name: {en: Mongols, ru: Монголы}
+leader: {en: Temujin, ru: Темучин}
+color: '#b070ff'
+start_units: [settlers, settlers, horsemen, workers]
+start_techs: [horseback_riding]
+city_names: [Karakorum, Beshbalik, Turfan, Hsia, Old Sarai, Samarkand, Bukhara, Khotan, Kashgar, Almaliq, Otrar,
+  Urgench]
+ability:
+  name: {en: 'Steppe Riders', ru: 'Всадники степей'}
+  description: {en: '+10% attack for all units.', ru: '+10% к атаке всех юнитов.'}
+  effects:
+  - {kind: unit_strength_pct, stat: attack, value: 10}

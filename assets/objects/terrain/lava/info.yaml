@@ -1,0 +1,13 @@
+# terrain: Lava
+order: 127
+name: {en: Lava, ru: Лава}
+domain: land
+yields: {food: 0, shields: 0, trade: 0}
+move_cost: 3
+defense: 0
+impassable: true             # burns everything; cools into basalt (rules.living_map.volcanoes)
+pattern: mountains
+color: '#e0501a'
+flat: true                   # drawn as seamless ground (ground.png), no tile sprite
+blend_priority: 58            # higher spreads a ragged edge onto lower neighbors
+soil: volcanic

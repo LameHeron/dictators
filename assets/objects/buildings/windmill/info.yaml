@@ -1,0 +1,10 @@
+# buildings: Windmill
+order: 33
+name: {en: Windmill, ru: Ветряная мельница}
+district: city_center
+cost: 60
+upkeep: 1
+requires_tech: invention
+effects:
+- {kind: yield_flat, yield: food, value: 1}
+- {kind: yield_flat, yield: shields, value: 2}

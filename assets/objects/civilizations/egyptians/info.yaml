@@ -1,0 +1,13 @@
+# civilizations: Egyptians
+order: 20
+name: {en: Egyptians, ru: Египтяне}
+leader: {en: Ramesses, ru: Рамсес}
+color: '#ffe14a'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [masonry]
+city_names: [Thebes, Memphis, Oryx, Heliopolis, Gaza, Alexandria, Byblos, Cairo, Coptos, Edfu, Tanis, Abydos]
+ability:
+  name: {en: 'Builders of the Nile', ru: 'Строители Нила'}
+  description: {en: 'Wonders are built 20% faster.', ru: 'Чудеса света строятся на 20% быстрее.'}
+  effects:
+  - {kind: production_pct, target: wonder, value: 20}

@@ -1,0 +1,14 @@
+# units: Fighter
+order: 210
+name: {en: Fighter, ru: Истребитель}
+glyph: Fi
+domain: air
+cost: 60
+attack: 4
+defense: 3
+moves: 10
+abilities: [intercept]
+fuel: 1
+requires_tech: flight
+requires_resource: [oil, rubber]
+obsoleted_by: jet_fighter

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "features.schema.json",
+  "title": "Tile features: one object (assets/objects/features/<id>/info.yaml)",
+  "description": "The object id is the folder name.",
+  "type": "object",
+  "required": [
+    "name",
+    "bonus",
+    "color"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "order": {
+      "type": "integer",
+      "description": "Sort key within the type (lower first)"
+    },
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "bonus": {
+      "$ref": "common.schema.json#/$defs/yields"
+    },
+    "color": {
+      "$ref": "common.schema.json#/$defs/color"
+    }
+  }
+}

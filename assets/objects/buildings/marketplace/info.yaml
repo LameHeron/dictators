@@ -1,0 +1,11 @@
+# buildings: Marketplace
+order: 120
+name: {en: Marketplace, ru: Рынок}
+district: commercial
+cost: 60
+upkeep: 1
+requires_tech: currency
+specialists: {merchant: 1}
+effects:
+- {kind: yield_pct, yield: gold, value: 50}
+- {kind: yield_pct, yield: luxury, value: 50}

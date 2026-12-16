@@ -1,0 +1,6 @@
+# techs: Currency
+order: 140
+name: {en: Currency, ru: Деньги}
+era: ancient
+cost: 60
+requires: [bronze_working]

@@ -1,0 +1,14 @@
+# buildings: Empire State Building
+order: 385
+name: {en: "Empire State Building", ru: "Эмпайр-стейт-билдинг"}
+district: city_center
+cost: 620
+upkeep: 0
+wonder: true
+tile: {coastal: true, terrain: [grassland, plains], zones: [temperate]}   # where the wonder stands (own tile)
+sprite_kind: tower
+tourism: 3
+requires_tech: mass_production
+effects:
+- {kind: yield_pct, yield: shields, value: 15}
+- {kind: yield_pct, yield: gold, value: 15}

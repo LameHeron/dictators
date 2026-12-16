@@ -1,0 +1,14 @@
+# buildings: Great Wall
+order: 207
+name: {en: "Great Wall", ru: "Великая стена"}
+district: city_center
+cost: 240
+upkeep: 0
+wonder: true
+tourism: 2
+tile: {border: true, terrain: [hills, mountains, plains, steppe, grassland, desert]}   # where the wonder stands (own tile)
+sprite_kind: wall
+requires_tech: construction
+effects:
+- {kind: city_defense_pct, value: 50, scope: player}
+- {kind: support, value: 5}

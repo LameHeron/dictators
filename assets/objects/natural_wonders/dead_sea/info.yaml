@@ -1,0 +1,10 @@
+# natural_wonders: Dead Sea
+order: 120
+name: {en: Dead Sea, ru: Мёртвое море}
+color: '#b0c8d0'
+size: 1
+terrain: [lake]
+near_terrain: [desert]
+yields: {faith: 2, gold: 2}
+discover: {faith: 30}   # for the first to see it
+sprite_kind: salt_lake

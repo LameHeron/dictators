@@ -1,0 +1,13 @@
+# civics: Post-Scarcity
+order: 214
+name: {en: Post-Scarcity, ru: Постдефицит}
+era: future
+cost: 2000
+requires: [digital_democracy, environmentalism]
+effects:
+- {kind: yield_pct, yield: science, value: 15}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: wildcard
+  name: {en: "Automated Economy", ru: "Автоматизированная экономика"}
+  effects:
+  - {kind: yield_pct, yield: shields, value: 15}

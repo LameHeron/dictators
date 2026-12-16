@@ -1,0 +1,9 @@
+# districts: Spaceport
+order: 95
+name: {en: Spaceport, ru: Космодром}
+glyph: Sp
+color: '#c0d0ff'
+cost: 150
+requires_tech: space_flight
+terrain: [grassland, plains, desert, tundra, steppe]
+yields: {science: 2}

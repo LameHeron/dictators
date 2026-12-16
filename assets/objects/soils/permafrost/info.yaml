@@ -1,0 +1,5 @@
+# soils: Permafrost
+order: 80
+name: {en: Permafrost, ru: Вечная мерзлота}
+fertility: 15
+color: "#b0c0c8"

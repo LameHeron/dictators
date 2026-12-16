@@ -1,0 +1,11 @@
+# improvements: Watchtower
+order: 91
+name: {en: Watchtower, ru: Дозорная башня}
+layer: watch                  # its own layer: shares the tile with any farm, mine, plantation or road
+build_turns: 4
+requires_tech: masonry
+vision: 3                     # sees this far (+1 on hills and mountains, see core/watch.gd)
+signal_range: 5               # passes the alarm to posts and warns cities this far away
+defense_pct: 25               # land units on the tile defend better
+terrain: [grassland, plains, desert, oasis, tundra, forest, jungle, swamp, hills, mountains, arctic, steppe, taiga, palm_grove, canyon, basalt, snow_mountains]
+color: '#a08868'

@@ -1,0 +1,14 @@
+# buildings: Angkor Wat
+order: 261
+name: {en: "Angkor Wat", ru: "Ангкор-Ват"}
+district: city_center
+cost: 320
+upkeep: 0
+wonder: true
+tourism: 2
+tile: {fresh_water: true, terrain: [jungle, grassland, swamp, plains], zones: [tropical]}   # where the wonder stands (own tile)
+sprite_kind: angkor
+requires_tech: crop_rotation
+effects:
+- {kind: housing, value: 1, scope: player}
+- {kind: yield_flat, yield: faith, value: 2}

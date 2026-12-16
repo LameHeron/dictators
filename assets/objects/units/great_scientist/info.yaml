@@ -1,0 +1,11 @@
+# units: Great Scientist
+order: 600
+name: {en: Great Scientist, ru: Великий учёный}
+glyph: GS
+domain: land
+cost: 1
+attack: 0
+defense: 1
+moves: 2
+abilities: [great_person]
+buildable: false              # born from great person points, never built

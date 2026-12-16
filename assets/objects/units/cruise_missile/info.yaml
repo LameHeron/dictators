@@ -1,0 +1,13 @@
+# units: Cruise Missile
+order: 220
+name: {en: Cruise Missile, ru: Крылатая ракета}
+glyph: CM
+domain: air
+cost: 60
+attack: 18
+defense: 1
+moves: 12
+abilities: [missile]
+fuel: 1
+requires_tech: rocketry
+requires_resource: [aluminum]

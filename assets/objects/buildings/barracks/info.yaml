@@ -1,0 +1,9 @@
+# buildings: Barracks
+order: 70
+name: {en: Barracks, ru: Казармы}
+district: encampment
+cost: 40
+upkeep: 1
+requires_tech: bronze_working
+effects:
+- {kind: veteran_units, value: 1}

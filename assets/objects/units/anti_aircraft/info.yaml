@@ -1,0 +1,12 @@
+# units: Anti-Aircraft Gun
+order: 155
+name: {en: Anti-Aircraft Gun, ru: Зенитное орудие}
+glyph: AA
+domain: land
+cost: 50
+attack: 1
+defense: 5
+moves: 1
+abilities: [anti_air]
+requires_tech: radio
+obsoleted_by: sam

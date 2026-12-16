@@ -1,0 +1,10 @@
+# natural_wonders: Grand Canyon
+order: 40
+name: {en: Grand Canyon, ru: Большой каньон}
+color: '#d0703a'
+size: 3
+terrain: [canyon]
+yields: {culture: 2, science: 1}
+neighbor_yields: {science: 1}
+discover: {gold: 40}   # for the first to see it
+sprite_kind: canyon

@@ -1,0 +1,13 @@
+# natural_wonders: Kilimanjaro
+order: 80
+name: {en: Kilimanjaro, ru: Килиманджаро}
+color: '#c8d8e0'
+size: 1
+terrain: [mountains, hills]
+near_terrain: [steppe, grassland, plains]
+latitude: [0.0, 0.35]
+impassable: true
+yields: {food: 2, shields: 1}
+neighbor_yields: {food: 1}
+discover: {gold: 30}   # for the first to see it
+sprite_kind: flat_top

@@ -1,0 +1,11 @@
+# resources: Bananas
+order: 310
+name: {en: Bananas, ru: Бананы}
+kind: luxury
+terrain: [jungle, grassland, palm_grove]
+bonus: {food: 2, gold: 1}
+frequency: 1
+color: '#f0e040'
+climate: {temp: [22, 40]}   # outside this the crop yields half
+plantation: {terrain: [grassland, jungle, palm_grove], turns: 5}
+deposit: {renewable: true, depth: {min: 0, max: 0}}

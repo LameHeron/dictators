@@ -1,0 +1,6 @@
+# beliefs: Warrior Monks
+order: 150
+name: {en: Warrior Monks, ru: Монахи-воины}
+kind: follower
+effects:
+- {kind: city_defense_pct, value: 50}

@@ -1,0 +1,12 @@
+# buildings: Madrasa
+order: 601
+name: {en: Madrasa, ru: Медресе}
+district: campus
+cost: 70
+upkeep: 1
+requires_tech: literacy
+unique_to: arabs
+specialists: {scientist: 1}
+effects:
+- {kind: yield_pct, yield: science, value: 25}
+- {kind: yield_flat, yield: faith, value: 2}

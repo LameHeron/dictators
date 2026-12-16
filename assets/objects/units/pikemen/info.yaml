@@ -1,0 +1,11 @@
+# units: Pikemen
+order: 100
+name: {en: Pikemen, ru: Пикинёры}
+glyph: Pk
+domain: land
+cost: 30
+attack: 1
+defense: 3
+moves: 1
+requires_tech: feudalism
+obsoleted_by: musketeers

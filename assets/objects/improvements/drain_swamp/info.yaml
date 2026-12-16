@@ -1,0 +1,10 @@
+# improvements: Drain swamp
+order: 62
+name: {en: Drain swamp, ru: Осушить болото}
+layer: terraform
+terraform: drain_swamp
+key: O
+build_turns: 6
+requires_tech: construction
+terrain: [swamp]
+color: '#6a8a3a'

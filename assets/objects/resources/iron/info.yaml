@@ -1,0 +1,15 @@
+# resources: Iron
+order: 110
+name: {en: Iron, ru: Железо}
+kind: strategic
+terrain: [hills, mountains, desert, volcano]
+bonus: {shields: 2}
+frequency: 2
+color: '#8a8a9a'
+deposit:
+  renewable: false
+  depth: {min: 0, max: 3}
+  depth_weights: [35, 30, 20, 15]
+  amount: {min: 30, max: 300}
+  extract_tech: {"1": bronze_working, "2": mining, "3": seismology}
+  needs_quarry: 2                  # deep deposits need a deep quarry on the tile

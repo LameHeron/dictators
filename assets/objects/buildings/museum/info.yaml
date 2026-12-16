@@ -1,0 +1,11 @@
+# buildings: Museum
+order: 75
+name: {en: Museum, ru: Музей}
+district: theater
+cost: 120
+tourism: 2
+upkeep: 2
+requires_tech: printing_press
+effects:
+- {kind: yield_flat, yield: culture, value: 3}
+- {kind: support, value: 3}

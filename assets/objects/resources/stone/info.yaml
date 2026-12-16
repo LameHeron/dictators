@@ -1,0 +1,14 @@
+# resources: Stone
+order: 130
+name: {en: Stone, ru: Камень}
+kind: bonus
+terrain: [hills, plains, desert, canyon]
+bonus: {shields: 1}
+frequency: 2
+color: '#a0a0a0'
+deposit:
+  renewable: false
+  depth: {min: 0, max: 1}
+  depth_weights: [70, 30]
+  amount: {min: 60, max: 400}
+  extract_tech: {"1": masonry}

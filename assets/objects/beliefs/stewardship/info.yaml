@@ -1,0 +1,6 @@
+# beliefs: Stewardship
+order: 80
+name: {en: Stewardship, ru: Попечительство}
+kind: founder
+effects:
+- {kind: yield_per_follower, yield: gold, value: 2}

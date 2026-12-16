@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Wrapper: creates tools/.venv on first run and runs build_data.py.
+set -euo pipefail
+DIR="$(cd "$(dirname "$0")" && pwd)"
+VENV="$DIR/.venv"
+if [ ! -x "$VENV/bin/python" ]; then
+  python3 -m venv "$VENV"
+  "$VENV/bin/pip" install -q -r "$DIR/requirements.txt"
+fi
+exec "$VENV/bin/python" "$DIR/build_data.py" "$@"

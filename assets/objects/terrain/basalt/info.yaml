@@ -1,0 +1,12 @@
+# terrain: Lava field
+order: 128
+name: {en: Lava field, ru: Застывшая лава}
+domain: land
+yields: {food: 0, shields: 1, trade: 0}
+move_cost: 2
+defense: 0
+pattern: hills
+color: '#3a3434'
+flat: true                   # drawn as seamless ground (ground.png), no tile sprite
+blend_priority: 57            # higher spreads a ragged edge onto lower neighbors
+soil: volcanic

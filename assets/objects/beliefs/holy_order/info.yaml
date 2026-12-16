@@ -1,0 +1,6 @@
+# beliefs: Holy Order
+order: 60
+name: {en: Holy Order, ru: Святой орден}
+kind: founder
+effects:
+- {kind: yield_per_follower, yield: shields, value: 1}

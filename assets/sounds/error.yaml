@@ -1,0 +1,5 @@
+# Invalid action: low buzz.
+volume: 0.35
+voices:
+  - instrument: bass
+    notes: [ { note: E2, ms: 160 } ]

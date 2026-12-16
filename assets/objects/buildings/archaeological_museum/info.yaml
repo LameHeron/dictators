@@ -1,0 +1,11 @@
+# buildings: Archaeological Museum
+order: 77
+name: {en: Archaeological Museum, ru: Археологический музей}
+district: theater
+cost: 150
+tourism: 3
+upkeep: 2
+requires_tech: archaeology
+effects:
+- {kind: yield_flat, yield: culture, value: 4}
+- {kind: support, value: 2}

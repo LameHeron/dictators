@@ -1,0 +1,13 @@
+# civics: Environmentalism
+order: 192
+name: {en: Environmentalism, ru: Экологизм}
+era: information
+cost: 1250
+requires: [cultural_heritage, professional_sports]
+effects:
+- {kind: housing, value: 2}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: economic
+  name: {en: "Ecotourism", ru: "Экотуризм"}
+  effects:
+  - {kind: yield_flat, yield: culture, value: 2}

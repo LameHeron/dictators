@@ -1,0 +1,6 @@
+# techs: Renewable Energy
+order: 530
+name: {en: Renewable Energy, ru: Возобновляемая энергия}
+era: information
+cost: 2100
+requires: [recycling, plastics]

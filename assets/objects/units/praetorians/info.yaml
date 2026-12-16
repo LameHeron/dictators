@@ -1,0 +1,14 @@
+# units: Praetorians
+order: 405
+name: {en: Praetorians, ru: Преторианцы}
+glyph: Pr
+domain: land
+cost: 40
+attack: 5
+defense: 2
+moves: 1
+requires_tech: iron_working
+obsoleted_by: musketeers
+unique_to: romans
+replaces: legion
+requires_resource: [iron]

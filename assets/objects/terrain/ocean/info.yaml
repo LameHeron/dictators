@@ -1,0 +1,12 @@
+# terrain: Ocean
+order: 10
+name: {en: Ocean, ru: Океан}
+domain: water
+yields: {food: 1, shields: 0, trade: 2}
+move_cost: 1
+defense: 0
+climate: {temp: [-2, 32]}   # envelope: deg C, humidity 0..100
+pattern: water
+color: '#1f4fa8'
+flat: true                   # drawn as seamless ground (ground.png), no tile sprite
+blend_priority: 2            # higher spreads a ragged edge onto lower neighbors

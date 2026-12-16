@@ -1,0 +1,14 @@
+# buildings: Hoover Dam
+order: 386
+name: {en: "Hoover Dam", ru: "Плотина Гувера"}
+district: city_center
+cost: 600
+upkeep: 0
+wonder: true
+tile: {river: true, terrain: [canyon, hills, desert, plains], zones: [temperate, subtropical]}   # where the wonder stands (own tile)
+sprite_kind: wall
+tourism: 1
+power: 12
+requires_tech: electricity
+effects:
+- {kind: production_pct, target: any, value: 10, scope: player}

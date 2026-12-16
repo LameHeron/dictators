@@ -1,0 +1,12 @@
+# units: Strike Drone
+order: 223
+name: {en: Strike Drone, ru: "Ударный дрон"}
+glyph: SD
+domain: air
+cost: 70
+attack: 12
+defense: 2
+moves: 12
+fuel: 2
+requires_tech: drones
+requires_resource: [aluminum, microchips, lithium]

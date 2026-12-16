@@ -1,0 +1,15 @@
+# resources: Copper
+order: 120
+name: {en: Copper, ru: Медь}
+kind: strategic
+terrain: [hills, plains, mountains, canyon]
+bonus: {shields: 1, trade: 1}
+frequency: 2
+color: '#c87840'
+deposit:
+  renewable: false
+  depth: {min: 0, max: 3}
+  depth_weights: [40, 35, 15, 10]
+  amount: {min: 30, max: 250}
+  extract_tech: {"2": mining, "3": seismology}
+  needs_quarry: 2                  # deep deposits need a deep quarry on the tile

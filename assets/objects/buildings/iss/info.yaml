@@ -1,0 +1,14 @@
+# buildings: International Space Station
+order: 393
+name: {en: "International Space Station", ru: "Международная космическая станция"}
+district: city_center
+cost: 1000
+upkeep: 0
+wonder: true
+tile: {near_district: spaceport}   # where the wonder stands (own tile)
+sprite_kind: tower
+tourism: 2
+requires_tech: satellites
+requires_resource: [microchips]
+effects:
+- {kind: yield_pct, yield: science, value: 10, scope: player}

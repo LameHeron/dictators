@@ -1,0 +1,10 @@
+# buildings: Satellite Launch
+order: 365
+name: {en: Satellite Launch, ru: Запуск спутника}
+district: spaceport
+cost: 500
+upkeep: 0
+project: true
+on_built: reveal_map
+requires_tech: satellites
+requires_resource: [microchips]

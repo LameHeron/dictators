@@ -1,0 +1,18 @@
+# eras: Industrial Era
+order: 50
+name: {en: Industrial Era, ru: Индустриальная эпоха}
+start_year: 1750
+color: "#8a8a8a"
+# Highlights listed on the new era screen.
+features:
+  - {en: "Railroads move armies and goods across the continent.", ru: "Железные дороги везут армии и грузы через весь континент."}
+  - {en: "Factories, steel mills and coal and oil power plants.", ru: "Фабрики, сталелитейные заводы, угольные и нефтяные электростанции."}
+  - {en: "Oil pipelines, dams and hydroelectric stations.", ru: "Нефтепроводы, плотины и гидроэлектростанции."}
+  - {en: "Nationalism and colonialism: riflemen, artillery, ironclads.", ru: "Национализм и колониализм: стрелки, артиллерия, броненосцы."}
+# Moving parts of scene.png (scene pixels, speeds in pixels per second).
+scene_anim:
+  - {kind: smoke, x: 106, y: 31, color: "#787878"}
+  - {kind: smoke, x: 124, y: 23, color: "#787878", period: 3.5}
+  - {kind: smoke, x: 146, y: 35, color: "#787878", period: 2.6}
+  - {kind: smoke, x: 176, y: 41, color: "#787878", period: 3.2}
+  - {kind: move, sprite: train, x: 24, y: 69, speed: -14, smoke: [4, 1], smoke_color: "#e8e8e8"}

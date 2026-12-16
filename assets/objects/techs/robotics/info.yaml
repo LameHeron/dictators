@@ -1,0 +1,6 @@
+# techs: Robotics
+order: 524
+name: {en: Robotics, ru: Робототехника}
+era: information
+cost: 2000
+requires: [computers, plastics]

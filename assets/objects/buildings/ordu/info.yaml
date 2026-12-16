@@ -1,0 +1,11 @@
+# buildings: Ordu
+order: 611
+name: {en: Ordu, ru: Орду}
+district: encampment
+cost: 50
+upkeep: 1
+requires_tech: horseback_riding
+unique_to: mongols
+effects:
+- {kind: veteran_units, value: 1}
+- {kind: yield_flat, yield: shields, value: 1}

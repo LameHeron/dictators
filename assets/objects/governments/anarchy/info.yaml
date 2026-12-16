@@ -1,0 +1,10 @@
+# governments: Anarchy
+order: 10
+name: {en: Anarchy, ru: Анархия}
+selectable: false
+max_rate: 0
+policy_slots: {}   # civic cards this government can hold
+effects:
+- {kind: tile_penalty, threshold: 2, value: 1}
+- {kind: corruption_pct, value: 100}
+- {kind: free_upkeep, value: 3}

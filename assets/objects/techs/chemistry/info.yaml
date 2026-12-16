@@ -1,0 +1,6 @@
+# techs: Chemistry
+order: 370
+name: {en: Chemistry, ru: Химия}
+era: renaissance
+cost: 300
+requires: [university, mathematics]

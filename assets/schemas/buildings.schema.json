@@ -1,0 +1,225 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "buildings.schema.json",
+  "title": "Buildings, wonders and projects: one object (assets/objects/buildings/<id>/info.yaml)",
+  "description": "The object id is the folder name.",
+  "type": "object",
+  "required": [
+    "name",
+    "district",
+    "cost"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "order": {
+      "type": "integer",
+      "description": "Sort key within the type (lower first)"
+    },
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "district": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "cost": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "upkeep": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "requires_tech": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "unique_to": {
+      "$ref": "common.schema.json#/$defs/id",
+      "description": "Only this civilization builds it (a unique building, in addition to the common ones)"
+    },
+    "requires_building": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "capital": {
+      "type": "boolean"
+    },
+    "wonder": {
+      "type": "boolean"
+    },
+    "project": {
+      "type": "boolean"
+    },
+    "victory": {
+      "enum": [
+        "science"
+      ]
+    },
+    "specialists": {
+      "$ref": "common.schema.json#/$defs/slots"
+    },
+    "effects": {
+      "$ref": "common.schema.json#/$defs/effects"
+    },
+    "tile": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Wonders on their own tile (Civ VII style): where the wonder may stand",
+      "properties": {
+        "terrain": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        },
+        "coastal": {
+          "type": "boolean",
+          "description": "next to the sea"
+        },
+        "river": {
+          "type": "boolean",
+          "description": "on a river"
+        },
+        "fresh_water": {
+          "type": "boolean",
+          "description": "on a river or next to a lake"
+        },
+        "border": {
+          "type": "boolean",
+          "description": "on the edge of the player's land"
+        },
+        "near_district": {
+          "$ref": "common.schema.json#/$defs/id",
+          "description": "next to this district of the city"
+        },
+        "near_terrain": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "description": "next to one of these terrains"
+        },
+        "zones": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "polar",
+              "subarctic",
+              "temperate",
+              "subtropical",
+              "tropical"
+            ]
+          },
+          "description": "Climate zones the tile must be in"
+        }
+      }
+    },
+    "sprite_kind": {
+      "enum": [
+        "pyramid",
+        "ziggurat",
+        "stones",
+        "temple",
+        "wall",
+        "tower",
+        "statue",
+        "dome",
+        "onion",
+        "gardens",
+        "library",
+        "terraces",
+        "angkor",
+        "castle",
+        "pagoda"
+      ],
+      "description": "How tools/gen_sprites.py draws the wonder on the map"
+    },
+    "requires_resource": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/id"
+      },
+      "description": "Strategic resources the owner must have to build it"
+    },
+    "power": {
+      "type": "integer",
+      "description": "Energy the building gives (+) or needs (-) in its city"
+    },
+    "effects_powered": {
+      "$ref": "common.schema.json#/$defs/effects",
+      "description": "Extra effects while the city has enough energy"
+    },
+    "on_built": {
+      "enum": [
+        "reveal_deposits",
+        "reveal_map",
+        "enable_nukes"
+      ],
+      "description": "One-off effect when finished"
+    },
+    "tourism": {
+      "type": "integer",
+      "description": "Tourism per turn this building or wonder brings"
+    },
+    "requires_project": {
+      "$ref": "common.schema.json#/$defs/id",
+      "description": "A project this player must have finished first"
+    },
+    "flood_barrier": {
+      "type": "boolean",
+      "description": "Keeps the rising sea away from the city's land"
+    },
+    "emissions_pct": {
+      "type": "integer",
+      "description": "Change of the owner's emissions in percent (carbon capture)"
+    },
+    "requires_river": {
+      "type": "boolean",
+      "description": "The city center must be on a river"
+    },
+    "missile_shield": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Shoots down nuclear missiles aimed within this many tiles of the city"
+    },
+    "pipeline_terminal": {
+      "enum": [
+        "oil",
+        "gas"
+      ],
+      "description": "Sea terminal for oil or LNG: links the city's pipeline network to every other terminal of the kind"
+    },
+    "produces_resource": {
+      "$ref": "common.schema.json#/$defs/id",
+      "description": "A manufactured resource the owner holds while the building has every requires_resource input (more when the city is powered, rules.industry)"
+    },
+    "airlift": {
+      "type": "boolean",
+      "description": "Land units may fly between cities that have such a building (once a turn)"
+    },
+    "resource_stock": {
+      "type": "boolean",
+      "description": "Every strategic deposit on the city's land counts twice for the owner's stock"
+    },
+    "megaproject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sites"
+      ],
+      "description": "A grand architectural project (core/megaprojects.gd): built once per civilization in the center of a capital, science or culture city; no profit, only culture, content and support, heavy upkeep",
+      "properties": {
+        "sites": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "capital",
+              "science",
+              "culture"
+            ]
+          },
+          "description": "Cities that may host it: the capital, a science city (campus full of buildings), a culture city (theater district full of buildings)"
+        }
+      }
+    }
+  }
+}

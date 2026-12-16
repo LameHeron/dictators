@@ -1,0 +1,16 @@
+# resources: Aluminum
+order: 118
+name: {en: Aluminum, ru: Алюминий}
+kind: strategic
+terrain: [hills, plains, desert, jungle]
+bonus: {shields: 2}
+frequency: 1
+color: '#c0c8d0'
+requires_tech: electricity
+deposit:
+  renewable: false
+  depth: {min: 1, max: 3}
+  depth_weights: [0, 40, 35, 25]
+  extract_tech: {"3": seismology}   # very deep deposits need Seismology
+  amount: {min: 60, max: 400}
+  needs_quarry: 2                  # deep deposits need a deep quarry on the tile

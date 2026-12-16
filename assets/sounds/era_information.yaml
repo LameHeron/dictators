@@ -1,0 +1,11 @@
+# Information era theme: a quick mixolydian arpeggio, original, early-90s FM style.
+volume: 0.45
+voices:
+  - instrument: bell
+    notes: [ { note: G5, ms: 170 }, { note: A5, ms: 170 }, { note: C6, ms: 170 }, { note: D6, ms: 170 }, { note: D#6, ms: 170 }, { note: D#6, ms: 170 }, { note: F6, ms: 170 }, { note: A6, ms: 340 }, { note: A6, ms: 170 }, { note: G6, ms: 170 }, { note: A6, ms: 170 }, { note: A6, ms: 170 }, { note: A6, ms: 170 }, { note: A6, ms: 170 }, { note: A6, ms: 170 }, { note: A6, ms: 340 }, { note: F6, ms: 170 }, { note: G6, ms: 170 }, { note: D#6, ms: 170 }, { note: D#6, ms: 170 }, { note: G6, ms: 170 }, { note: D#6, ms: 170 }, { note: G6, ms: 170 }, { note: D#6, ms: 340 }, { note: F6, ms: 170 }, { note: G6, ms: 170 }, { note: A6, ms: 170 }, { note: A6, ms: 170 }, { note: A6, ms: 170 }, { note: A6, ms: 170 }, { note: A6, ms: 170 }, { note: A6, ms: 340 }, { note: F5, ms: 680 } ]
+  - instrument: pluck
+    notes: [ { note: F4, ms: 680 }, { note: A#4, ms: 680 }, { note: C5, ms: 680 }, { note: F4, ms: 680 }, { note: D5, ms: 680 }, { note: A#4, ms: 680 }, { note: C5, ms: 680 }, { note: F4, ms: 680 }, { note: F4, ms: 680 } ]
+  - instrument: bass
+    notes: [ { note: F3, ms: 340 }, { note: C4, ms: 340 }, { note: A#3, ms: 340 }, { note: F4, ms: 340 }, { note: C4, ms: 340 }, { note: G4, ms: 340 }, { note: F3, ms: 340 }, { note: C4, ms: 340 }, { note: D4, ms: 340 }, { note: A4, ms: 340 }, { note: A#3, ms: 340 }, { note: F4, ms: 340 }, { note: C4, ms: 340 }, { note: G4, ms: 340 }, { note: F3, ms: 340 }, { note: C4, ms: 340 }, { note: F3, ms: 680 } ]
+  - instrument: drum
+    notes: [ { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 170 }, { note: C2, ms: 680 } ]

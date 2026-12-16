@@ -1,0 +1,13 @@
+# units: Imperial Guard
+order: 620
+name: {en: Imperial Guard, ru: Императорская гвардия}
+glyph: IG
+domain: land
+cost: 50
+attack: 6
+defense: 5
+moves: 1
+requires_tech: conscription
+obsoleted_by: infantry
+unique_to: french
+replaces: riflemen

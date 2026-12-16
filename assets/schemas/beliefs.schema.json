@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "beliefs.schema.json",
+  "title": "Religious beliefs: one object (assets/objects/beliefs/<id>/info.yaml)",
+  "description": "The object id is the folder name.",
+  "type": "object",
+  "required": [
+    "name",
+    "kind",
+    "effects"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "order": {
+      "type": "integer",
+      "description": "Sort key within the type (lower first)"
+    },
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "kind": {
+      "enum": [
+        "founder",
+        "follower",
+        "worship",
+        "enhancer"
+      ]
+    },
+    "effects": {
+      "$ref": "common.schema.json#/$defs/effects"
+    }
+  }
+}

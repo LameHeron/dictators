@@ -1,0 +1,6 @@
+# techs: Seafaring
+order: 220
+name: {en: Seafaring, ru: Мореплавание}
+era: classical
+cost: 90
+requires: [pottery, map_making]

@@ -1,0 +1,14 @@
+# improvements: Mine
+order: 30
+name: {en: Mine, ru: Шахта}
+layer: land
+key: M
+build_turns: 10
+terrain: [hills, mountains, desert, canyon, volcano]
+bonus:
+  hills: {shields: 3}
+  mountains: {shields: 1}
+  desert: {shields: 1}
+  canyon: {shields: 2}
+  volcano: {shields: 2}
+color: '#404040'

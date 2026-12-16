@@ -1,0 +1,10 @@
+# buildings: Park
+order: 34
+name: {en: Park, ru: Парк}
+district: residential
+cost: 70
+upkeep: 1
+requires_tech: sanitation
+effects:
+- {kind: content, value: 2}
+- {kind: housing, value: 1}

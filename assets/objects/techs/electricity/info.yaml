@@ -1,0 +1,6 @@
+# techs: Electricity
+order: 440
+name: {en: Electricity, ru: Электричество}
+era: industrial
+cost: 500
+requires: [metallurgy, magnetism]

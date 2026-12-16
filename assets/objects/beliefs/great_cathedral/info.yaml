@@ -1,0 +1,6 @@
+# beliefs: Great Cathedral
+order: 240
+name: {en: Great Cathedral, ru: Великий собор}
+kind: worship
+effects:
+- {kind: yield_flat, yield: culture, value: 2}

@@ -1,0 +1,23 @@
+# improvements: Deep Quarry
+order: 32
+name: {en: Deep Quarry, ru: Карьер}
+layer: land
+key: M
+build_turns: 14
+requires_tech: geology
+deep_extraction: true             # extracts deep deposits (resources with deposit.needs_quarry)
+terrain: [hills, mountains, desert, plains, steppe, tundra, taiga, grassland, canyon, volcano, jungle, forest]
+bonus:
+  hills: {shields: 2}
+  mountains: {shields: 2}
+  desert: {shields: 1}
+  plains: {shields: 1}
+  steppe: {shields: 1}
+  tundra: {shields: 1}
+  taiga: {shields: 1}
+  grassland: {shields: 1}
+  canyon: {shields: 2}
+  volcano: {shields: 2}
+  jungle: {shields: 1}
+  forest: {shields: 1}
+color: '#806040'

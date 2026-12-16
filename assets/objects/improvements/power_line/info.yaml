@@ -1,0 +1,8 @@
+# improvements: Power Line
+order: 77
+name: {en: Power line, ru: ЛЭП}
+layer: power_line
+build_turns: 1
+requires_tech: electricity
+terrain: [grassland, plains, desert, oasis, tundra, forest, jungle, swamp, hills, mountains, arctic, steppe, taiga, palm_grove, canyon]
+color: '#c0c0c8'

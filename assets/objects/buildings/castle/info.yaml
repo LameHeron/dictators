@@ -1,0 +1,11 @@
+# buildings: Castle
+order: 45
+name: {en: Castle, ru: Замок}
+district: city_center
+cost: 90
+upkeep: 2
+requires_tech: feudalism
+requires_building: city_walls
+effects:
+- {kind: city_defense_pct, value: 50}
+- {kind: support, value: 5}

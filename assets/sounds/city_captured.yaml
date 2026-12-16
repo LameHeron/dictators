@@ -1,0 +1,7 @@
+# City captured: martial drums and a minor brass call.
+volume: 0.55
+voices:
+  - instrument: brass
+    notes: [ { note: A4, ms: 160 }, { note: A4, ms: 160 }, { note: C5, ms: 160 }, { note: E5, ms: 480 } ]
+  - instrument: drum
+    notes: [ { note: C2, ms: 160 }, { note: C2, ms: 160 }, { note: C2, ms: 160 }, { note: G1, ms: 480 } ]

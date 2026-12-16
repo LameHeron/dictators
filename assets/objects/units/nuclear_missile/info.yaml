@@ -1,0 +1,14 @@
+# units: Nuclear Missile
+order: 225
+name: {en: Nuclear Missile, ru: Ядерная ракета}
+glyph: NM
+domain: air
+cost: 250
+attack: 99
+defense: 1
+moves: 16
+abilities: [missile, nuclear]
+fuel: 1
+requires_project: manhattan_project
+requires_tech: nuclear_fission
+requires_resource: [uranium]

@@ -1,0 +1,13 @@
+# buildings: Cinema
+order: 77
+name: {en: Cinema, ru: Кинотеатр}
+district: theater
+cost: 100
+upkeep: 2
+requires_tech: electronics
+tourism: 1
+specialists: {entertainer: 1}
+power: -1
+effects:
+- {kind: content, value: 2}
+- {kind: yield_flat, yield: culture, value: 1}

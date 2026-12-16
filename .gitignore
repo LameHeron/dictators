@@ -1,0 +1,47 @@
+# Godot
+.godot/
+*.import
+export/
+*.translation
+export_credentials.cfg
+*.tmp
+
+# Generated data (tools/build_data)
+assets/build/
+
+# Release builds and screenshots (tools/build_release.sh, tools/screenshots.sh)
+build/
+*.dmg
+*.pck
+
+# Python
+tools/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Cloudflare Wrangler (tools/signaling)
+node_modules/
+.wrangler/
+.dev.vars
+
+# Downloaded geodata (tools/gen_earth)
+tools/.cache/
+
+# Downloaded WebRTC extension (tools/fetch_webrtc.sh)
+apps/desktop/addons/webrtc/
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+*.bak
+*.orig
+*.log
+
+# Secrets
+.env
+.env.*

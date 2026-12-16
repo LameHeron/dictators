@@ -1,0 +1,6 @@
+# techs: Alphabet
+order: 10
+name: {en: Alphabet, ru: Алфавит}
+era: ancient
+cost: 30
+requires: []

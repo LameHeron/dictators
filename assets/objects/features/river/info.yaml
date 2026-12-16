@@ -1,0 +1,5 @@
+# features: River
+order: 10
+name: {en: River, ru: Река}
+bonus: {trade: 1}
+color: '#4a9cff'

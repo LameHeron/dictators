@@ -1,0 +1,9 @@
+# improvements: Tobacco plantation
+order: 88
+name: {en: Tobacco plantation, ru: "Плантация: табак"}
+layer: land
+plantation: tobacco
+build_turns: 5
+requires_tech: navigation
+terrain: [plains, grassland]
+color: '#a07040'

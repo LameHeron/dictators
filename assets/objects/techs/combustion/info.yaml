@@ -1,0 +1,6 @@
+# techs: Combustion
+order: 480
+name: {en: Combustion, ru: Двигатель внутреннего сгорания}
+era: modern
+cost: 800
+requires: [refining, steam_engine, vulcanization]

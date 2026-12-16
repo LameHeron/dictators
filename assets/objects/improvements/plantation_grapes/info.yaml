@@ -1,0 +1,9 @@
+# improvements: Grapes plantation
+order: 80
+name: {en: Grapes plantation, ru: "Плантация: виноград"}
+layer: land
+plantation: grapes
+build_turns: 5
+requires_tech: pottery
+terrain: [plains, hills]
+color: '#7a3aa0'

@@ -1,0 +1,6 @@
+# techs: Forestry
+order: 246
+name: {en: Forestry, ru: Лесоводство}
+era: medieval
+cost: 180
+requires: [construction, mysticism]

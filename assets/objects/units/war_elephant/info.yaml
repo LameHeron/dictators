@@ -1,0 +1,14 @@
+# units: War Elephant
+order: 600
+name: {en: War Elephant, ru: Боевой слон}
+glyph: WE
+domain: land
+cost: 20
+attack: 4
+defense: 2
+moves: 1
+requires_tech: horseback_riding
+obsoleted_by: chariot
+requires_resource: [horses]
+unique_to: indians
+replaces: horsemen

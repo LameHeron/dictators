@@ -1,0 +1,13 @@
+# civics: Drama and Poetry
+order: 50
+name: {en: Drama and Poetry, ru: Драма и поэзия}
+era: classical
+cost: 60
+requires: [oral_tradition]
+effects:
+- {kind: yield_pct, yield: culture, value: 15}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: wildcard
+  name: {en: "Patronage", ru: "Меценатство"}
+  effects:
+  - {kind: yield_pct, yield: culture, value: 20}

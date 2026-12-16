@@ -1,0 +1,12 @@
+# buildings: Sphinx
+order: 604
+name: {en: Sphinx, ru: Сфинкс}
+district: city_center
+cost: 50
+upkeep: 1
+requires_tech: masonry
+unique_to: egyptians
+tourism: 1
+effects:
+- {kind: yield_flat, yield: culture, value: 2}
+- {kind: yield_flat, yield: faith, value: 1}

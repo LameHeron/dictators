@@ -1,0 +1,6 @@
+# beliefs: Work Ethic
+order: 110
+name: {en: Work Ethic, ru: Трудовая этика}
+kind: follower
+effects:
+- {kind: yield_pct, yield: shields, value: 10}

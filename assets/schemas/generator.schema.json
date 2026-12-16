@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "generator.schema.json",
+  "title": "Map generator preset (maps/generators)",
+  "type": "object",
+  "required": [
+    "name",
+    "width",
+    "height",
+    "land_ratio",
+    "continents",
+    "noise_frequency",
+    "noise_octaves",
+    "mountain_ratio",
+    "hill_ratio",
+    "forest_ratio",
+    "rivers_per_1000",
+    "resource_density",
+    "polar_rows"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "width": {
+      "type": "integer",
+      "minimum": 16
+    },
+    "height": {
+      "type": "integer",
+      "minimum": 12
+    },
+    "wrap_x": {
+      "type": "boolean"
+    },
+    "land_ratio": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "continents": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "noise_frequency": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "noise_octaves": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "mountain_ratio": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "hill_ratio": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "forest_ratio": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "rivers_per_1000": {
+      "type": "number",
+      "minimum": 0
+    },
+    "resource_density": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "polar_rows": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "lakes_per_1000": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Lakes in low inland basins per 1000 land tiles"
+    },
+    "river_lake_chance": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Chance a river stuck in a basin ends in a lake"
+    },
+    "streams_per_river_cell": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Mountain streams per river cell"
+    },
+    "delta_min_river": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "River cells upstream a mouth needs for a delta"
+    },
+    "delta_chance": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Chance a big river mouth on an open coast forms a delta"
+    },
+    "oasis_chance": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Chance a dry desert tile is an oasis"
+    },
+    "snow_peak_ratio": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Share of mountains (the highest) that are snow peaks"
+    },
+    "volcano_chance": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Chance a remaining mountain is a volcano"
+    },
+    "canyons_per_1000": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Canyons per 1000 land tiles"
+    },
+    "palm_chance": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Chance a warm coastal grassland or plains tile is a palm grove"
+    },
+    "deep_distance": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Tiles from land where the deep ocean begins"
+    }
+  }
+}

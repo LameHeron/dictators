@@ -1,0 +1,6 @@
+# techs: Climate Engineering
+order: 546
+name: {en: Climate Engineering, ru: Климатическая инженерия}
+era: future
+cost: 3200
+requires: [renewable_energy, genetic_engineering]

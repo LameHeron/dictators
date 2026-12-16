@@ -1,0 +1,6 @@
+# techs: The Internet
+order: 522
+name: {en: The Internet, ru: Интернет}
+era: information
+cost: 2000
+requires: [computers, satellites]

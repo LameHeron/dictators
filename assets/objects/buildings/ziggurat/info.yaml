@@ -1,0 +1,14 @@
+# buildings: Great Ziggurat
+order: 182
+name: {en: "Great Ziggurat", ru: "Великий зиккурат"}
+district: city_center
+cost: 160
+upkeep: 0
+wonder: true
+tourism: 2
+tile: {river: true, terrain: [desert, plains, grassland, steppe], zones: [temperate, subtropical, tropical]}   # where the wonder stands (own tile)
+sprite_kind: ziggurat
+requires_tech: writing
+effects:
+- {kind: yield_flat, yield: science, value: 3}
+- {kind: content, value: 1}

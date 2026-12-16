@@ -1,0 +1,6 @@
+# specialists: Merchant
+order: 40
+name: {en: Merchant, ru: Торговец}
+yields: {gold: 3}
+glyph: M
+color: '#ffd040'

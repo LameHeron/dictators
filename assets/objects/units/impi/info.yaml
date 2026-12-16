@@ -1,0 +1,13 @@
+# units: Impi
+order: 660
+name: {en: Impi, ru: Импи}
+glyph: Im
+domain: land
+cost: 30
+attack: 3
+defense: 3
+moves: 2
+requires_tech: feudalism
+obsoleted_by: musketeers
+unique_to: zulus
+replaces: pikemen

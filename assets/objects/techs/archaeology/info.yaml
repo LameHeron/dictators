@@ -1,0 +1,6 @@
+# techs: Archaeology
+order: 445
+name: {en: Archaeology, ru: Археология}
+era: industrial
+cost: 560
+requires: [history, scientific_theory]

@@ -1,0 +1,6 @@
+# techs: Advanced Flight
+order: 496
+name: {en: Advanced Flight, ru: Развитая авиация}
+era: modern
+cost: 1100
+requires: [radio, flight]

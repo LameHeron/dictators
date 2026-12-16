@@ -1,0 +1,6 @@
+# techs: Theory of Gravity
+order: 340
+name: {en: Theory of Gravity, ru: Теория тяготения}
+era: renaissance
+cost: 320
+requires: [astronomy, university]

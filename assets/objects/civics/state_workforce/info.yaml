@@ -1,0 +1,13 @@
+# civics: State Workforce
+order: 60
+name: {en: State Workforce, ru: Государственный труд}
+era: classical
+cost: 60
+requires: [craftsmanship, early_empire]
+effects:
+- {kind: production_pct, target: district, value: 25}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: economic
+  name: {en: "Public Works", ru: "Общественные работы"}
+  effects:
+  - {kind: production_pct, target: district, value: 30}

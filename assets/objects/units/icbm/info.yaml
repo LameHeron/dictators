@@ -1,0 +1,14 @@
+# units: ICBM
+order: 227
+name: {en: ICBM, ru: "Межконтинентальная ракета"}
+glyph: IC
+domain: air
+cost: 320
+attack: 99
+defense: 1
+moves: 60
+abilities: [missile, nuclear]
+fuel: 1
+requires_project: manhattan_project
+requires_tech: satellites
+requires_resource: [uranium, microchips]

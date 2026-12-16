@@ -1,0 +1,13 @@
+# civilizations: Japanese
+order: 90
+name: {en: Japanese, ru: Японцы}
+leader: {en: Tokugawa, ru: Токугава}
+color: '#e0e0ff'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [bronze_working]
+city_names: [Kyoto, Edo, Osaka, Nara, Kamakura, Nagoya, Sendai, Hiroshima, Nagasaki, Kanazawa, Sapporo, Kobe]
+ability:
+  name: {en: 'Bushido', ru: 'Бусидо'}
+  description: {en: '+15% defense for all units.', ru: '+15% к обороне всех юнитов.'}
+  effects:
+  - {kind: unit_strength_pct, stat: defense, value: 15}

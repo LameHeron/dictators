@@ -1,0 +1,5 @@
+# soils: Sand
+order: 40
+name: {en: Sand, ru: Песок}
+fertility: 25
+color: "#e0c890"

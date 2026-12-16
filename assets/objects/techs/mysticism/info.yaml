@@ -1,0 +1,6 @@
+# techs: Mysticism
+order: 150
+name: {en: Mysticism, ru: Мистицизм}
+era: ancient
+cost: 60
+requires: [ceremonial_burial, alphabet]

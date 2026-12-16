@@ -1,0 +1,6 @@
+# techs: Offshore Engineering
+order: 487
+name: {en: Offshore Engineering, ru: Морская инженерия}
+era: modern
+cost: 900
+requires: [combustion, steel]

@@ -1,0 +1,6 @@
+# techs: Philosophy
+order: 190
+name: {en: Philosophy, ru: Философия}
+era: classical
+cost: 110
+requires: [mysticism, literacy]

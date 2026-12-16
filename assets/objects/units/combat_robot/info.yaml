@@ -1,0 +1,11 @@
+# units: Combat Robot
+order: 160
+name: {en: Combat Robot, ru: Боевой робот}
+glyph: CR
+domain: land
+cost: 180
+attack: 24
+defense: 16
+moves: 3
+requires_tech: advanced_robotics
+requires_resource: [aluminum, uranium, microchips, lithium]

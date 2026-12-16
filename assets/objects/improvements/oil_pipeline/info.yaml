@@ -1,0 +1,9 @@
+# improvements: Oil pipeline
+order: 80
+name: {en: Oil pipeline, ru: Нефтепровод}
+layer: pipeline_oil
+pipeline: oil
+build_turns: 3
+requires_tech: refining
+terrain: [grassland, plains, desert, oasis, tundra, forest, jungle, swamp, hills, mountains, arctic, steppe, taiga, palm_grove, canyon]
+color: '#2a2018'

@@ -1,0 +1,11 @@
+# units: Marines
+order: 138
+name: {en: Marines, ru: "Морская пехота"}
+glyph: Ma
+domain: land
+cost: 60
+attack: 8
+defense: 5
+moves: 1
+abilities: [amphibious]
+requires_tech: mass_production

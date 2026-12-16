@@ -1,0 +1,18 @@
+# terrain: Jungle
+order: 80
+name: {en: Jungle, ru: Джунгли}
+domain: land
+yields: {food: 1, shields: 0, trade: 0}
+move_cost: 2
+defense: 50
+climate: {temp: [20, 40], humidity: [65, 100]}   # envelope: deg C, humidity 0..100
+pattern: forest
+color: '#2f8a4a'
+deposits:
+  depth_shift: 1
+blend_priority: 22            # higher spreads a ragged edge onto lower neighbors
+features: {kind: trees, sprites: 3, density: 0.95}   # drawn over the seamless ground (feature_<i>.png)
+soil: clay
+microclimate: {temp: -1.5, near_temp: -0.5, humidity: 15, near_humidity: 5}   # deg C and humidity on itself / on neighbors
+drifts: [forest, grassland, swamp]   # becomes one of these when the climate no longer fits
+wild: true                    # grows by itself; drift never makes it on farmed tiles

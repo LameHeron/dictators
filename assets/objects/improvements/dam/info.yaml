@@ -1,0 +1,11 @@
+# improvements: Dam
+order: 65
+name: {en: Dam, ru: Дамба}
+layer: terraform
+terraform: dam
+key: J
+build_turns: 12
+requires_tech: electricity
+requires_river: true
+terrain: [grassland, plains, desert, tundra, steppe, hills, forest, taiga, oasis]
+color: '#7a8a9a'

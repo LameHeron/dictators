@@ -1,0 +1,14 @@
+# districts: Campus
+order: 30
+name: {en: Campus, ru: Научный квартал}
+glyph: Ca
+color: '#60a0ff'
+cost: 60
+requires_tech: writing
+terrain: [grassland, plains, desert, tundra, hills, forest, jungle, steppe, taiga, palm_grove]
+yields: {science: 2}
+adjacency:
+- {match: terrain, id: mountains, yield: science, amount: 1}
+- {match: terrain, id: jungle, yield: science, amount: 1, per: 2}
+- {match: any_district, yield: science, amount: 1, per: 2}
+specialists: {scientist: 1}

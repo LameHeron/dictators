@@ -1,0 +1,11 @@
+# units: Phalanx
+order: 40
+name: {en: Phalanx, ru: Фаланга}
+glyph: Ph
+domain: land
+cost: 20
+attack: 1
+defense: 2
+moves: 1
+requires_tech: bronze_working
+obsoleted_by: pikemen

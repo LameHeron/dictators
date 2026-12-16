@@ -1,0 +1,14 @@
+# terrain: Grassland
+order: 20
+name: {en: Grassland, ru: Луга}
+domain: land
+yields: {food: 2, shields: 0, trade: 0}
+move_cost: 1
+defense: 0
+climate: {temp: [2, 27], humidity: [45, 85]}   # envelope: deg C, humidity 0..100
+pattern: grass
+color: '#4caf3c'
+flat: true                   # drawn as seamless ground (ground.png), no tile sprite
+blend_priority: 20            # higher spreads a ragged edge onto lower neighbors
+soil: chernozem
+drifts: [plains, forest, swamp, jungle, palm_grove]   # becomes one of these when the climate no longer fits

@@ -1,0 +1,14 @@
+# buildings: Eiffel Tower
+order: 380
+name: {en: "Eiffel Tower", ru: "Эйфелева башня"}
+district: city_center
+cost: 500
+upkeep: 0
+wonder: true
+tile: {terrain: [grassland, plains], zones: [temperate]}   # where the wonder stands (own tile)
+sprite_kind: tower
+tourism: 4
+requires_tech: steel
+effects:
+- {kind: support, value: 5, scope: player}
+- {kind: yield_flat, yield: culture, value: 3}

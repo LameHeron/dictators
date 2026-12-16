@@ -1,0 +1,9 @@
+# resources: Horses
+order: 40
+name: {en: Horses, ru: Лошади}
+kind: strategic
+terrain: [plains, grassland, steppe]
+bonus: {shields: 2}
+frequency: 2
+color: '#a0603a'
+deposit: {renewable: true, depth: {min: 0, max: 0}}

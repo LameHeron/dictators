@@ -1,0 +1,13 @@
+# buildings: Pyramids
+order: 180
+name: {en: Pyramids, ru: Пирамиды}
+district: city_center
+cost: 180
+upkeep: 0
+wonder: true
+tourism: 2
+tile: {terrain: [desert, plains, steppe], zones: [subtropical, tropical]}   # where the wonder stands (own tile)
+sprite_kind: pyramid
+requires_tech: masonry
+effects:
+- {kind: yield_pct, yield: shields, value: 25}

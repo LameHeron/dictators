@@ -1,0 +1,12 @@
+# units: Unmanned Tank
+order: 156
+name: {en: Unmanned Tank, ru: "Беспилотный танк"}
+glyph: UT
+domain: land
+cost: 140
+attack: 20
+defense: 12
+moves: 3
+requires_tech: robotics
+requires_resource: [oil, aluminum, microchips]
+obsoleted_by: combat_robot

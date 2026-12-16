@@ -1,0 +1,5 @@
+# soils: Volcanic soil
+order: 60
+name: {en: Volcanic soil, ru: Вулканическая почва}
+fertility: 95
+color: "#3a2c2c"

@@ -1,0 +1,8 @@
+# improvements: Saplings
+order: 70
+name: {en: Saplings, ru: Саженцы}
+layer: land
+buildable: false              # the result of terraform work
+build_turns: 1
+terrain: []
+color: '#5aa83a'

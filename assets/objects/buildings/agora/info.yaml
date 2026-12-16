@@ -1,0 +1,12 @@
+# buildings: Agora
+order: 608
+name: {en: Agora, ru: Агора}
+district: city_center
+cost: 60
+upkeep: 1
+requires_tech: philosophy
+unique_to: greeks
+effects:
+- {kind: yield_flat, yield: culture, value: 2}
+- {kind: yield_flat, yield: science, value: 1}
+- {kind: support, value: 5}

@@ -1,0 +1,15 @@
+# civics: Urbanization
+order: 140
+name: {en: Urbanization, ru: Урбанизация}
+era: industrial
+cost: 320
+requires: [civil_engineering, humanism]
+effects:
+- {kind: housing, value: 3}
+- {kind: content, value: 1}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: economic
+  name: {en: "Public Housing", ru: "Социальное жильё"}
+  effects:
+  - {kind: housing, value: 2}
+  - {kind: content, value: 1}

@@ -1,0 +1,13 @@
+# civics: Military Tradition
+order: 40
+name: {en: Military Tradition, ru: Военные традиции}
+era: ancient
+cost: 45
+requires: [craftsmanship]
+effects:
+- {kind: unit_strength_pct, stat: attack, value: 10}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: military
+  name: {en: "Agoge", ru: "Агоге"}
+  effects:
+  - {kind: production_pct, target: unit, value: 25}

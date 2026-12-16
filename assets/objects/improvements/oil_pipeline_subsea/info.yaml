@@ -1,0 +1,12 @@
+# improvements: Subsea oil pipeline
+order: 82
+name: {en: Subsea oil pipeline, ru: Подводный нефтепровод}
+layer: pipeline_oil
+pipeline: oil
+subsea: true                     # laid on shallow water by units with lay_pipelines
+build_turns: 3
+requires_tech: offshore_engineering
+requires_resource: [iron]        # pipe steel
+gold_cost: 25                    # paid when the work starts
+terrain: [shallow_sea, lake]
+color: '#2a2018'

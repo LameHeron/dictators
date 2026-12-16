@@ -1,0 +1,13 @@
+# buildings: Statue of Liberty
+order: 382
+name: {en: "Statue of Liberty", ru: "Статуя Свободы"}
+district: city_center
+cost: 480
+upkeep: 0
+wonder: true
+tile: {coastal: true, terrain: [grassland, plains, hills], zones: [temperate, subtropical]}   # where the wonder stands (own tile)
+sprite_kind: statue
+tourism: 3
+requires_tech: democracy
+effects:
+- {kind: content, value: 1, scope: player}

@@ -1,0 +1,12 @@
+# buildings: Research Lab
+order: 127
+name: {en: Research Lab, ru: Исследовательская лаборатория}
+district: campus
+cost: 160
+upkeep: 3
+requires_tech: computers
+requires_building: university
+specialists: {scientist: 1}
+power: -1
+effects:
+- {kind: yield_pct, yield: science, value: 50}

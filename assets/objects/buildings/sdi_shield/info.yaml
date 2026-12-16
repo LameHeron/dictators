@@ -1,0 +1,9 @@
+# buildings: Missile Defense
+order: 41
+name: {en: Missile Defense, ru: Противоракетная оборона}
+district: city_center
+cost: 250
+upkeep: 4
+requires_tech: lasers
+requires_resource: [microchips]
+missile_shield: 3              # shoots down nuclear missiles aimed within 3 tiles

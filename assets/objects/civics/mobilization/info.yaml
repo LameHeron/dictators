@@ -1,0 +1,13 @@
+# civics: Mobilization
+order: 158
+name: {en: Mobilization, ru: Мобилизация}
+era: modern
+cost: 800
+requires: [ideology, colonialism]
+effects:
+- {kind: production_pct, target: unit, value: 15}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: military
+  name: {en: "Conscription", ru: "Воинская повинность"}
+  effects:
+  - {kind: free_upkeep, value: 2}

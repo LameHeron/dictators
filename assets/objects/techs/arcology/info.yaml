@@ -1,0 +1,6 @@
+# techs: Arcology
+order: 550
+name: {en: Arcology, ru: Аркология}
+era: future
+cost: 3400
+requires: [renewable_energy, nanotechnology]

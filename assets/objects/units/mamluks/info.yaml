@@ -1,0 +1,14 @@
+# units: Mamluks
+order: 610
+name: {en: Mamluks, ru: Мамлюки}
+glyph: Ml
+domain: land
+cost: 40
+attack: 5
+defense: 2
+moves: 2
+requires_tech: chivalry
+obsoleted_by: cavalry
+requires_resource: [horses]
+unique_to: arabs
+replaces: knights

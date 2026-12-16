@@ -1,0 +1,10 @@
+# buildings: Flood Barrier
+order: 39
+name: {en: Flood Barrier, ru: Защитная дамба}
+district: city_center
+cost: 160
+upkeep: 2
+requires_tech: climate_engineering
+flood_barrier: true
+effects:
+- {kind: support, value: 5}

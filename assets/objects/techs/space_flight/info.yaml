@@ -1,0 +1,6 @@
+# techs: Space Flight
+order: 510
+name: {en: Space Flight, ru: Космические полёты}
+era: atomic
+cost: 1400
+requires: [rocketry, computers]

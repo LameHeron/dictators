@@ -1,0 +1,12 @@
+# units: Pipe-laying ship
+order: 187
+name: {en: Pipe-laying ship, ru: Судно-трубоукладчик}
+glyph: Pl
+domain: sea
+cost: 60
+attack: 0
+defense: 2
+moves: 4
+abilities: [lay_pipelines]
+work_rate: 1
+requires_tech: offshore_engineering

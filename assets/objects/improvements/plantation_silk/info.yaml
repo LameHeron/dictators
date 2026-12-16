@@ -1,0 +1,9 @@
+# improvements: Silk plantation
+order: 89
+name: {en: Silk plantation, ru: "Плантация: шёлк"}
+layer: land
+plantation: silk
+build_turns: 5
+requires_tech: trade
+terrain: [grassland, forest]
+color: '#f0b0d0'

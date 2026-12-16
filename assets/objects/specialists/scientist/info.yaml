@@ -1,0 +1,6 @@
+# specialists: Scientist
+order: 20
+name: {en: Scientist, ru: Учёный}
+yields: {science: 3}
+glyph: S
+color: '#60a0ff'

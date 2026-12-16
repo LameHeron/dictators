@@ -1,0 +1,6 @@
+# techs: Horseback Riding
+order: 40
+name: {en: Horseback Riding, ru: Верховая езда}
+era: ancient
+cost: 30
+requires: []

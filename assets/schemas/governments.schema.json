@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "governments.schema.json",
+  "title": "Governments: one object (assets/objects/governments/<id>/info.yaml)",
+  "description": "The object id is the folder name.",
+  "type": "object",
+  "required": [
+    "name",
+    "max_rate",
+    "effects"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "order": {
+      "type": "integer",
+      "description": "Sort key within the type (lower first)"
+    },
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "selectable": {
+      "type": "boolean"
+    },
+    "requires_tech": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "max_rate": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "effects": {
+      "$ref": "common.schema.json#/$defs/effects"
+    },
+    "requires_civic": {
+      "$ref": "common.schema.json#/$defs/id",
+      "description": "Civic needed to adopt this government"
+    },
+    "policy_slots": {
+      "type": "object",
+      "description": "Policy card slots by kind (military, economic, diplomatic, wildcard)",
+      "additionalProperties": false,
+      "properties": {
+        "military": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "economic": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "diplomatic": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "wildcard": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}

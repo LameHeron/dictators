@@ -1,0 +1,6 @@
+# techs: Drones
+order: 534
+name: {en: Drones, ru: Дроны}
+era: information
+cost: 2300
+requires: [robotics, satellites]

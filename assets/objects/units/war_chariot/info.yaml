@@ -1,0 +1,14 @@
+# units: War Chariot
+order: 415
+name: {en: War Chariot, ru: Боевая колесница}
+glyph: WC
+domain: land
+cost: 30
+attack: 4
+defense: 1
+moves: 2
+requires_tech: the_wheel
+obsoleted_by: knights
+unique_to: egyptians
+replaces: chariot
+requires_resource: [horses]

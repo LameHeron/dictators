@@ -1,0 +1,12 @@
+# buildings: Palace
+order: 10
+name: {en: Palace, ru: Дворец}
+district: city_center
+cost: 100
+upkeep: 0
+capital: true
+effects:
+- {kind: support, value: 20}
+- {kind: content, value: 1}
+- {kind: yield_flat, yield: culture, value: 1}
+- {kind: yield_flat, yield: science, value: 2}

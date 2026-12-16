@@ -1,0 +1,10 @@
+# buildings: Shrine
+order: 140
+name: {en: Shrine, ru: Святилище}
+district: holy_site
+cost: 40
+upkeep: 1
+requires_tech: mysticism
+specialists: {priest: 1}
+effects:
+- {kind: yield_flat, yield: faith, value: 2}

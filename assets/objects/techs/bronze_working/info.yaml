@@ -1,0 +1,6 @@
+# techs: Bronze Working
+order: 20
+name: {en: Bronze Working, ru: Обработка бронзы}
+era: ancient
+cost: 30
+requires: []

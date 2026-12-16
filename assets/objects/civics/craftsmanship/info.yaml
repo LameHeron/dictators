@@ -1,0 +1,13 @@
+# civics: Craftsmanship
+order: 20
+name: {en: Craftsmanship, ru: Ремесло}
+era: ancient
+cost: 25
+requires: []
+effects:
+- {kind: production_pct, target: building, value: 10}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: economic
+  name: {en: "Corvée", ru: "Барщина"}
+  effects:
+  - {kind: yield_flat, yield: shields, value: 1}

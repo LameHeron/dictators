@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "soils.schema.json",
+  "title": "Soils: one object (assets/objects/soils/<id>/info.yaml)",
+  "description": "The object id is the folder name.",
+  "type": "object",
+  "required": ["name", "fertility", "color"],
+  "additionalProperties": false,
+  "properties": {
+    "order": {"type": "integer"},
+    "name": {"$ref": "common.schema.json#/$defs/localized"},
+    "fertility": {"type": "integer", "minimum": 0, "maximum": 100, "description": "Natural fertility the tile returns to"},
+    "color": {"$ref": "common.schema.json#/$defs/color"}
+  }
+}

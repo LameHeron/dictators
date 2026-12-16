@@ -1,0 +1,6 @@
+# techs: Combat Robotics
+order: 548
+name: {en: Combat Robotics, ru: Боевая робототехника}
+era: future
+cost: 3400
+requires: [artificial_intelligence, nanotechnology]

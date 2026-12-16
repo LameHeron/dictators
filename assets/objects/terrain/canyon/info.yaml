@@ -1,0 +1,13 @@
+# terrain: Canyon
+order: 115
+name: {en: Canyon, ru: Каньон}
+domain: land
+yields: {food: 0, shields: 1, trade: 1}
+move_cost: 2
+defense: 75
+climate: {temp: [5, 40], humidity: [0, 45]}   # envelope: deg C, humidity 0..100
+pattern: sand
+color: '#c06a3a'
+blend_priority: 42            # higher spreads a ragged edge onto lower neighbors
+features: {kind: decal, sprites: 1}   # drawn over the seamless ground (feature_<i>.png)
+soil: rock

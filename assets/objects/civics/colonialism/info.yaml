@@ -1,0 +1,13 @@
+# civics: Colonialism
+order: 135
+name: {en: Colonialism, ru: Колониализм}
+era: industrial
+cost: 480
+requires: [exploration, mercantilism]
+effects:
+- {kind: production_pct, target: unit, value: 10}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: economic
+  name: {en: "Colonial Offices", ru: "Колониальные ведомства"}
+  effects:
+  - {kind: yield_flat, yield: food, value: 1}

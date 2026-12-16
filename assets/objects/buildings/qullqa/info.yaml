@@ -1,0 +1,12 @@
+# buildings: Qullqa
+order: 617
+name: {en: Qullqa, ru: Колька}
+district: city_center
+cost: 50
+upkeep: 1
+requires_tech: pottery
+unique_to: incas
+effects:
+- {kind: yield_flat, yield: food, value: 2}
+- {kind: yield_flat, yield: shields, value: 1}
+- {kind: housing, value: 1}

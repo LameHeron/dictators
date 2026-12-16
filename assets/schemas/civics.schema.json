@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "civics.schema.json",
+  "title": "Civics: one object (assets/objects/civics/<id>/info.yaml)",
+  "description": "The object id is the folder name.",
+  "type": "object",
+  "required": [
+    "name",
+    "cost",
+    "requires",
+    "era"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "order": {
+      "type": "integer",
+      "description": "Sort key within the type (lower first)"
+    },
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "cost": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "requires": {
+      "$ref": "common.schema.json#/$defs/idList"
+    },
+    "effects": {
+      "$ref": "common.schema.json#/$defs/effects"
+    },
+    "era": {
+      "$ref": "common.schema.json#/$defs/id",
+      "description": "Era id (assets/objects/eras)"
+    },
+    "card": {
+      "type": "object",
+      "description": "Policy card this civic unlocks: put into a matching government slot (or a wildcard slot)",
+      "required": [
+        "slot",
+        "name",
+        "effects"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "slot": {
+          "enum": [
+            "military",
+            "economic",
+            "diplomatic",
+            "wildcard"
+          ]
+        },
+        "name": {
+          "$ref": "common.schema.json#/$defs/localized"
+        },
+        "effects": {
+          "$ref": "common.schema.json#/$defs/effects"
+        }
+      }
+    }
+  }
+}

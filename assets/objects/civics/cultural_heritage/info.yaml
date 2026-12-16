@@ -1,0 +1,13 @@
+# civics: Cultural Heritage
+order: 172
+name: {en: Cultural Heritage, ru: Культурное наследие}
+era: atomic
+cost: 950
+requires: [suffrage]
+effects:
+- {kind: yield_pct, yield: culture, value: 15}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: diplomatic
+  name: {en: "Heritage Tourism", ru: "Культурный туризм"}
+  effects:
+  - {kind: yield_pct, yield: culture, value: 20}

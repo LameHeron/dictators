@@ -1,0 +1,13 @@
+# units: Warak'aq
+order: 55
+name: {en: "Warak'aq", ru: "Варак'ак"}
+glyph: Wk
+domain: land
+cost: 30
+attack: 4
+defense: 2
+moves: 1
+requires_tech: warrior_code
+obsoleted_by: crossbowmen
+unique_to: incas
+replaces: archers

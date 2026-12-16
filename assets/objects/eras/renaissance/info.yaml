@@ -1,0 +1,16 @@
+# eras: Renaissance
+order: 40
+name: {en: Renaissance, ru: Возрождение}
+start_year: 1400
+color: "#c07a3a"
+# Highlights listed on the new era screen.
+features:
+  - {en: "Democracy becomes possible.", ru: "Становится возможной демократия."}
+  - {en: "The printing press, museums and observatories speed up science and culture.", ru: "Книгопечатание, музеи и обсерватории ускоряют науку и культуру."}
+  - {en: "Cannons and frigates rule land and sea.", ru: "Пушки и фрегаты правят на суше и на море."}
+  - {en: "The age of exploration and mercantilism.", ru: "Эпоха великих открытий и меркантилизма."}
+# Moving parts of scene.png (scene pixels, speeds in pixels per second).
+scene_anim:
+  - {kind: glint, rect: [0, 84, 240, 12], count: 14, color: "#a8d0f8"}
+  - {kind: move, sprite: ship, x: 154, y: 71, speed: 4, bob: 1}
+  - {kind: move, sprite: cloud, x: 54, y: 8, speed: 2}

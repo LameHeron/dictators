@@ -1,0 +1,16 @@
+# buildings: Colossus
+order: 200
+name: {en: Colossus, ru: Колосс}
+district: city_center
+cost: 160
+upkeep: 0
+wonder: true
+tourism: 2
+tile: {coastal: true, terrain: [grassland, plains, desert, hills, steppe], zones: [temperate, subtropical, tropical]}   # where the wonder stands (own tile)
+sprite_kind: statue
+requires_tech: bronze_working
+effects:
+- kind: tile_yield
+  terrain: [ocean]
+  yield: trade
+  value: 1

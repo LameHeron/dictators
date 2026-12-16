@@ -1,0 +1,12 @@
+# units: Missile Cruiser
+order: 207
+name: {en: Missile Cruiser, ru: Ракетный крейсер}
+glyph: MC
+domain: sea
+cost: 140
+attack: 12
+defense: 10
+moves: 7
+abilities: [anti_air]
+requires_tech: rocketry
+requires_resource: [oil, aluminum]

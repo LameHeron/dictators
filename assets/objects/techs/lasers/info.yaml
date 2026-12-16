@@ -1,0 +1,6 @@
+# techs: Lasers
+order: 526
+name: {en: Lasers, ru: Лазеры}
+era: information
+cost: 2100
+requires: [nuclear_power, computers]

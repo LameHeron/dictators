@@ -1,0 +1,12 @@
+# units: Helicopter
+order: 160
+name: {en: Helicopter, ru: Вертолёт}
+glyph: He
+domain: air
+cost: 90
+attack: 10
+defense: 4
+moves: 8
+fuel: 2
+requires_tech: combined_arms
+requires_resource: [oil]

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "eras.schema.json",
+  "title": "Eras: one object (assets/objects/eras/<id>/info.yaml)",
+  "description": "The object id is the folder name. Order is the historical order.",
+  "type": "object",
+  "required": ["name", "start_year", "color"],
+  "additionalProperties": false,
+  "properties": {
+    "order": {"type": "integer", "description": "Historical order (lower first)"},
+    "name": {"$ref": "common.schema.json#/$defs/localized"},
+    "start_year": {"type": "integer", "description": "Usual first year of the era at standard speed"},
+    "color": {"$ref": "common.schema.json#/$defs/color"},
+    "features": {
+      "type": "array",
+      "description": "Highlights of the era, shown on the full-screen new era screen",
+      "items": {"$ref": "common.schema.json#/$defs/localized"}
+    },
+    "scene_anim": {
+      "type": "array",
+      "description": "Moving parts drawn over scene.png, in scene pixels (see eras/README.md)",
+      "items": {
+        "type": "object",
+        "required": ["kind"],
+        "additionalProperties": false,
+        "properties": {
+          "kind": {"enum": ["move", "lift", "smoke", "turbine", "flag", "twinkle", "glint", "blink"]},
+          "sprite": {"type": "string", "description": "scene_<sprite>.png in the era folder"},
+          "x": {"type": "number"},
+          "y": {"oneOf": [{"type": "number"}, {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2}]},
+          "speed": {"type": "number"},
+          "range": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+          "pingpong": {"type": "boolean"},
+          "bob": {"type": "number"},
+          "trail": {"$ref": "common.schema.json#/$defs/color"},
+          "smoke": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+          "smoke_color": {"$ref": "common.schema.json#/$defs/color"},
+          "color": {"$ref": "common.schema.json#/$defs/color"},
+          "size": {"type": "number"},
+          "rise": {"type": "number"},
+          "drift": {"type": "number"},
+          "puffs": {"type": "integer"},
+          "period": {"type": "number"},
+          "length": {"type": "number"},
+          "rect": {"type": "array", "items": {"type": "number"}, "minItems": 4, "maxItems": 4},
+          "count": {"type": "integer"}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "civilizations.schema.json",
+  "title": "Civilizations: one object (assets/objects/civilizations/<id>/info.yaml)",
+  "description": "The object id is the folder name.",
+  "type": "object",
+  "required": [
+    "name",
+    "leader",
+    "color",
+    "start_units",
+    "city_names"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "order": {
+      "type": "integer",
+      "description": "Sort key within the type (lower first)"
+    },
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "leader": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "color": {
+      "$ref": "common.schema.json#/$defs/color"
+    },
+    "start_units": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "common.schema.json#/$defs/id"
+      }
+    },
+    "start_techs": {
+      "$ref": "common.schema.json#/$defs/idList"
+    },
+    "city_names": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "playable": {
+      "type": "boolean",
+      "description": "false: not offered in new games (bandits)"
+    },
+    "ability": {
+      "type": "object",
+      "required": [
+        "name",
+        "effects"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "$ref": "common.schema.json#/$defs/localized"
+        },
+        "description": {
+          "$ref": "common.schema.json#/$defs/localized"
+        },
+        "effects": {
+          "$ref": "common.schema.json#/$defs/effects"
+        }
+      }
+    }
+  }
+}

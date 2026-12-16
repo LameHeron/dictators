@@ -1,0 +1,11 @@
+# improvements: Nuclear Power Station
+order: 75
+name: {en: Nuclear Power Station, ru: АЭС}
+layer: land                   # takes the whole tile
+build_turns: 10
+requires_tech: nuclear_power
+requires_resource: [uranium]
+gold_cost: 150                # paid when the work starts
+power: 16                     # energy for the owner's cities (see core/power_grid.gd)
+terrain: [grassland, plains, desert, tundra, steppe, hills]
+color: '#a0a0a0'

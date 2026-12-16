@@ -1,0 +1,6 @@
+# techs: Seismology
+order: 435
+name: {en: Seismology, ru: Сейсмология}
+era: industrial
+cost: 500
+requires: [geology, physics]

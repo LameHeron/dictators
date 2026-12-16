@@ -1,0 +1,10 @@
+# buildings: Workshop
+order: 100
+name: {en: Workshop, ru: Мастерская}
+district: industrial
+cost: 60
+upkeep: 1
+requires_tech: construction
+specialists: {engineer: 1}
+effects:
+- {kind: yield_pct, yield: shields, value: 25}

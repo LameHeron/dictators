@@ -1,0 +1,14 @@
+# resources: Quartz
+order: 119
+name: {en: Quartz, ru: Кварц}
+kind: strategic
+terrain: [desert, hills, mountains, plains, steppe, tundra]
+bonus: {shields: 1}
+frequency: 2
+color: '#e8e0f0'
+requires_tech: semiconductors     # high-purity quartz sand matters once silicon can be refined
+deposit:
+  renewable: false
+  depth: {min: 0, max: 1}
+  depth_weights: [60, 40]
+  amount: {min: 100, max: 500}

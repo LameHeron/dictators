@@ -1,0 +1,6 @@
+# techs: Steel
+order: 445
+name: {en: Steel, ru: Сталь}
+era: industrial
+cost: 600
+requires: [industrialization, metallurgy]

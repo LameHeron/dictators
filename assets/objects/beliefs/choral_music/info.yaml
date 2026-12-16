@@ -1,0 +1,6 @@
+# beliefs: Choral Music
+order: 90
+name: {en: Choral Music, ru: Хоровое пение}
+kind: follower
+effects:
+- {kind: content, value: 1}

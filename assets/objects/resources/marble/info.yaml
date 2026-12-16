@@ -1,0 +1,14 @@
+# resources: Marble
+order: 140
+name: {en: Marble, ru: Мрамор}
+kind: luxury
+terrain: [hills, mountains]
+bonus: {shields: 1, trade: 2}
+frequency: 1
+color: '#f0f0f0'
+deposit:
+  renewable: false
+  depth: {min: 0, max: 1}
+  depth_weights: [50, 50]
+  amount: {min: 40, max: 250}
+  extract_tech: {"0": masonry, "1": masonry}

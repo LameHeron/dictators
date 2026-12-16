@@ -1,0 +1,10 @@
+# buildings: Granary
+order: 30
+name: {en: Granary, ru: Амбар}
+district: city_center
+cost: 40
+upkeep: 1
+requires_tech: pottery
+effects:
+- {kind: housing, value: 2}
+- {kind: yield_flat, yield: food, value: 1}

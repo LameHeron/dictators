@@ -1,0 +1,10 @@
+# units: Warriors
+order: 30
+name: {en: Warriors, ru: Воины}
+glyph: Wa
+domain: land
+cost: 10
+attack: 1
+defense: 1
+moves: 1
+obsoleted_by: phalanx

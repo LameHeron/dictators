@@ -1,0 +1,193 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "terrain.schema.json",
+  "title": "Terrain: one object (assets/objects/terrain/<id>/info.yaml)",
+  "description": "The object id is the folder name.",
+  "type": "object",
+  "required": [
+    "name",
+    "domain",
+    "yields",
+    "move_cost",
+    "defense",
+    "pattern",
+    "color"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "order": {
+      "type": "integer",
+      "description": "Sort key within the type (lower first)"
+    },
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "domain": {
+      "enum": [
+        "land",
+        "water"
+      ]
+    },
+    "yields": {
+      "$ref": "common.schema.json#/$defs/yields"
+    },
+    "move_cost": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "defense": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "pattern": {
+      "enum": [
+        "water",
+        "grass",
+        "sand",
+        "ice",
+        "forest",
+        "swamp",
+        "hills",
+        "mountains"
+      ]
+    },
+    "color": {
+      "$ref": "common.schema.json#/$defs/color"
+    },
+    "deposits": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "How this terrain changes deposits on it",
+      "properties": {
+        "depth_shift": {
+          "type": "integer"
+        },
+        "amount_pct": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "extract_tech": {
+          "$ref": "common.schema.json#/$defs/id"
+        }
+      }
+    },
+    "fresh_water": {
+      "type": "boolean",
+      "description": "Gives fresh water to farms on and next to it (lakes, oases)"
+    },
+    "deep": {
+      "type": "boolean",
+      "description": "Deep water: units with coastal: true cannot enter"
+    },
+    "impassable": {
+      "type": "boolean",
+      "description": "No land unit can enter"
+    },
+    "neighbor_bonus": {
+      "$ref": "common.schema.json#/$defs/yields",
+      "description": "Yields added to every land tile next to this one"
+    },
+    "flat": {
+      "type": "boolean",
+      "description": "Drawn as seamless ground texture (ground.png) instead of a per-tile sprite"
+    },
+    "blend_priority": {
+      "type": "integer",
+      "description": "Soft edges: a terrain spreads a ragged strip of its ground onto neighbors of the same domain with a lower priority"
+    },
+    "features": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "What stands on the ground: trees scattered across neighboring cells, peaks joined into ranges, or one decal",
+      "properties": {
+        "kind": {
+          "enum": [
+            "trees",
+            "peaks",
+            "decal"
+          ]
+        },
+        "sprites": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "density": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "kind",
+        "sprites"
+      ]
+    },
+    "elevation": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Relief level: 0 flat, 1 hills, 2 mountains, 3 high peaks (colder per level)"
+    },
+    "climate": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Climate envelope: the tile's temperature (deg C) and humidity (0..100) are kept within these ranges",
+      "properties": {
+        "temp": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "humidity": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      }
+    },
+    "soil": {
+      "$ref": "common.schema.json#/$defs/id",
+      "description": "Usual soil (assets/objects/soils); the generator adjusts it by climate"
+    },
+    "microclimate": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "How the tile changes its own climate and its neighbors' (forests cool and moisten)",
+      "properties": {
+        "temp": {
+          "type": "number"
+        },
+        "near_temp": {
+          "type": "number"
+        },
+        "humidity": {
+          "type": "number"
+        },
+        "near_humidity": {
+          "type": "number"
+        }
+      }
+    },
+    "drifts": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/id"
+      },
+      "description": "Terrains this one may turn into when the climate leaves its envelope (one step at a time)"
+    },
+    "wild": {
+      "type": "boolean",
+      "description": "Grows by itself (forests): never appears on worked or improved tiles by drift"
+    }
+  }
+}

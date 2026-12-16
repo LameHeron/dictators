@@ -1,0 +1,14 @@
+# buildings: Machu Picchu
+order: 262
+name: {en: "Machu Picchu", ru: "Мачу-Пикчу"}
+district: city_center
+cost: 320
+upkeep: 0
+wonder: true
+tourism: 2
+tile: {terrain: [mountains], zones: [tropical, subtropical, temperate]}   # where the wonder stands (own tile)
+sprite_kind: terraces
+requires_tech: invention
+effects:
+- {kind: yield_flat, yield: gold, value: 4}
+- {kind: production_pct, target: building, value: 15}

@@ -1,0 +1,42 @@
+# FM instruments in the style of the AdLib / Sound Blaster (OPL2) music of early-90s
+# DOS strategy games: two operators (modulator -> carrier) with ADSR envelopes.
+#   ratio: operator frequency = note frequency * ratio
+#   level (modulator only): modulation index, higher = brighter / harsher
+#   attack, decay, release: milliseconds; sustain: level 0..1
+#   wave: sine | half_sine | abs_sine (OPL2 waveforms 0..2)
+#   feedback: modulator self-feedback 0..1 (adds buzz, like OPL feedback)
+instruments:
+  - id: brass
+    carrier:   { ratio: 1, wave: sine, attack: 25, decay: 120, sustain: 0.75, release: 80 }
+    modulator: { ratio: 1, wave: sine, level: 2.2, attack: 40, decay: 200, sustain: 0.6, release: 80 }
+    feedback: 0.35
+
+  - id: organ
+    carrier:   { ratio: 1, wave: sine, attack: 8, decay: 60, sustain: 0.85, release: 60 }
+    modulator: { ratio: 2, wave: sine, level: 1.0, attack: 8, decay: 60, sustain: 0.8, release: 60 }
+    feedback: 0.1
+
+  - id: pluck
+    carrier:   { ratio: 1, wave: sine, attack: 2, decay: 260, sustain: 0.0, release: 60 }
+    modulator: { ratio: 3, wave: sine, level: 2.0, attack: 1, decay: 120, sustain: 0.0, release: 40 }
+    feedback: 0.0
+
+  - id: bass
+    carrier:   { ratio: 1, wave: sine, attack: 4, decay: 200, sustain: 0.5, release: 60 }
+    modulator: { ratio: 1, wave: half_sine, level: 1.6, attack: 2, decay: 150, sustain: 0.3, release: 60 }
+    feedback: 0.25
+
+  - id: bell
+    carrier:   { ratio: 1, wave: sine, attack: 2, decay: 700, sustain: 0.0, release: 200 }
+    modulator: { ratio: 3.5, wave: sine, level: 3.0, attack: 1, decay: 500, sustain: 0.0, release: 200 }
+    feedback: 0.0
+
+  - id: drum
+    carrier:   { ratio: 1, wave: sine, attack: 1, decay: 140, sustain: 0.0, release: 30 }
+    modulator: { ratio: 1.41, wave: sine, level: 8.0, attack: 1, decay: 90, sustain: 0.0, release: 30 }
+    feedback: 0.9
+
+  - id: clash
+    carrier:   { ratio: 1, wave: abs_sine, attack: 1, decay: 220, sustain: 0.0, release: 60 }
+    modulator: { ratio: 2.73, wave: sine, level: 9.0, attack: 1, decay: 260, sustain: 0.0, release: 60 }
+    feedback: 1.0

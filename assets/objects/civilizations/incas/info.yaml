@@ -1,0 +1,13 @@
+# civilizations: Incas
+order: 180
+name: {en: Incas, ru: Инки}
+leader: {en: Pachacuti, ru: Пачакутек}
+color: '#c08a20'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [masonry]
+city_names: [Cusco, Machu Picchu, Ollantaytambo, Vilcabamba, Quito, Cajamarca, Huanuco Pampa, Tumebamba, Pisac, Vitcos, Choquequirao, Arequipa]
+ability:
+  name: {en: 'Terrace Farms', ru: 'Террасы'}
+  description: {en: '+1 food from hills.', ru: '+1 еды с холмов.'}
+  effects:
+  - {kind: tile_yield, terrain: [hills], yield: food, value: 1}

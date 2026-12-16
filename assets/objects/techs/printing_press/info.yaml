@@ -1,0 +1,6 @@
+# techs: Printing Press
+order: 345
+name: {en: Printing Press, ru: Книгопечатание}
+era: renaissance
+cost: 300
+requires: [invention, university]

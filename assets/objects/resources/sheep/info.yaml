@@ -1,0 +1,9 @@
+# resources: Sheep
+order: 160
+name: {en: Sheep, ru: Овцы}
+kind: bonus
+terrain: [hills, grassland, plains, steppe]
+bonus: {food: 1, shields: 1}
+frequency: 2
+color: '#f4f4e8'
+deposit: {renewable: true, depth: {min: 0, max: 0}}

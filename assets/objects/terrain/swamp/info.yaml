@@ -1,0 +1,18 @@
+# terrain: Swamp
+order: 90
+name: {en: Swamp, ru: Болото}
+domain: land
+yields: {food: 1, shields: 0, trade: 0}
+move_cost: 2
+defense: 50
+climate: {temp: [2, 35], humidity: [70, 100]}   # envelope: deg C, humidity 0..100
+pattern: swamp
+color: '#4f6b4a'
+deposits:
+  depth_shift: 1
+flat: true                   # drawn as seamless ground (ground.png), no tile sprite
+blend_priority: 10            # higher spreads a ragged edge onto lower neighbors
+soil: peat
+microclimate: {temp: -1, near_temp: -0.3, humidity: 15, near_humidity: 3}   # deg C and humidity on itself / on neighbors
+drifts: [grassland, jungle, taiga]   # becomes one of these when the climate no longer fits
+wild: true                    # grows by itself; drift never makes it on farmed tiles

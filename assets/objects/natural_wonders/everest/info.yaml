@@ -1,0 +1,11 @@
+# natural_wonders: Mount Everest
+order: 10
+name: {en: Mount Everest, ru: Эверест}
+color: '#f0f4ff'
+size: 2
+terrain: [snow_mountains]
+impassable: true
+yields: {faith: 2, science: 1}
+neighbor_yields: {faith: 1}
+discover: {faith: 30, science: 30}   # for the first to see it
+sprite_kind: summit

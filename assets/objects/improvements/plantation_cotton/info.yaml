@@ -1,0 +1,9 @@
+# improvements: Cotton plantation
+order: 84
+name: {en: Cotton plantation, ru: "Плантация: хлопок"}
+layer: land
+plantation: cotton
+build_turns: 5
+requires_tech: trade
+terrain: [grassland, plains]
+color: '#f8f8f0'

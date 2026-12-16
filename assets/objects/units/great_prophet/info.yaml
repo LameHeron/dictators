@@ -1,0 +1,11 @@
+# units: Great Prophet
+order: 603
+name: {en: Great Prophet, ru: Великий пророк}
+glyph: GP
+domain: land
+cost: 1
+attack: 0
+defense: 1
+moves: 2
+abilities: [great_person]
+buildable: false              # born from great person points, never built

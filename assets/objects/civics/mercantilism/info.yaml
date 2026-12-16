@@ -1,0 +1,13 @@
+# civics: Mercantilism
+order: 114
+name: {en: Mercantilism, ru: Меркантилизм}
+era: renaissance
+cost: 400
+requires: [guilds, humanism]
+effects:
+- {kind: yield_pct, yield: gold, value: 10}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: economic
+  name: {en: "Trade Confederation", ru: "Торговая конфедерация"}
+  effects:
+  - {kind: yield_pct, yield: gold, value: 20}

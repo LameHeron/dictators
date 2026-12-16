@@ -1,0 +1,10 @@
+# buildings: Sewer System
+order: 38
+name: {en: Sewer System, ru: Канализация}
+district: city_center
+cost: 100
+upkeep: 2
+requires_tech: sanitation
+requires_building: aqueduct
+effects:
+- {kind: housing, value: 3}

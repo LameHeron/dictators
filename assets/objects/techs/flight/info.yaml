@@ -1,0 +1,6 @@
+# techs: Flight
+order: 490
+name: {en: Flight, ru: Воздухоплавание}
+era: modern
+cost: 900
+requires: [combustion, theory_of_gravity]

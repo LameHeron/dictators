@@ -1,0 +1,6 @@
+# techs: Feudalism
+order: 240
+name: {en: Feudalism, ru: Феодализм}
+era: medieval
+cost: 160
+requires: [monarchy, warrior_code]

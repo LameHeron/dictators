@@ -1,0 +1,13 @@
+# civics: Oral Tradition
+order: 10
+name: {en: Oral Tradition, ru: Устная традиция}
+era: ancient
+cost: 20
+requires: []
+effects:
+- {kind: yield_flat, yield: culture, value: 1, capital_only: true}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: diplomatic
+  name: {en: "Storytellers", ru: "Сказители"}
+  effects:
+  - {kind: yield_flat, yield: culture, value: 1}

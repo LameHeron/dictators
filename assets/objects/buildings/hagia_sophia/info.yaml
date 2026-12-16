@@ -1,0 +1,14 @@
+# buildings: Hagia Sophia
+order: 260
+name: {en: "Hagia Sophia", ru: "Собор Святой Софии"}
+district: city_center
+cost: 300
+upkeep: 0
+wonder: true
+tourism: 2
+tile: {coastal: true, terrain: [grassland, plains, hills], zones: [temperate, subtropical]}   # where the wonder stands (own tile)
+sprite_kind: dome
+requires_tech: monotheism
+effects:
+- {kind: yield_flat, yield: faith, value: 4}
+- {kind: content, value: 2}

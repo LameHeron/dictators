@@ -1,0 +1,13 @@
+# units: Robot Engineer
+order: 24
+name: {en: Robot Engineer, ru: "Робот-инженер"}
+glyph: RE
+domain: land
+cost: 60
+attack: 0
+defense: 3
+moves: 3
+abilities: [build_improvements]
+work_rate: 3
+survey: {depth: 1, radius: 1}
+requires_tech: robotics

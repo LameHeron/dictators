@@ -1,0 +1,13 @@
+# districts: Theater Square
+order: 70
+name: {en: Theater Square, ru: Театральная площадь}
+glyph: Th
+color: '#c060ff'
+cost: 60
+requires_tech: literacy
+terrain: [grassland, plains, desert, tundra, hills, steppe, palm_grove]
+yields: {culture: 2}
+adjacency:
+- {match: any_district, yield: culture, amount: 1, per: 2}
+- {match: city_center, yield: culture, amount: 1}
+specialists: {artist: 1}

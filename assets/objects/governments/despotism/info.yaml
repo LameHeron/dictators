@@ -1,0 +1,9 @@
+# governments: Despotism
+order: 20
+name: {en: Despotism, ru: Деспотия}
+max_rate: 60
+policy_slots: {military: 1, economic: 1}   # civic cards this government can hold
+effects:
+- {kind: tile_penalty, threshold: 2, value: 1}
+- {kind: corruption_pct, value: 30}
+- {kind: free_upkeep, value: 3}

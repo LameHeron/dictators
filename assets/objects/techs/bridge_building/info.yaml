@@ -1,0 +1,6 @@
+# techs: Bridge Building
+order: 230
+name: {en: Bridge Building, ru: Мостостроение}
+era: classical
+cost: 110
+requires: [iron_working, construction]

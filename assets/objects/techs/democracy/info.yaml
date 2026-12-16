@@ -1,0 +1,6 @@
+# techs: Democracy
+order: 350
+name: {en: Democracy, ru: Демократия}
+era: renaissance
+cost: 320
+requires: [banking, invention]

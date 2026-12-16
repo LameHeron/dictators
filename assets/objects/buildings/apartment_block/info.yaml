@@ -1,0 +1,9 @@
+# buildings: Apartment Block
+order: 35
+name: {en: Apartment Block, ru: Многоквартирный дом}
+district: residential
+cost: 90
+upkeep: 1
+requires_tech: steel
+effects:
+- {kind: housing, value: 4}

@@ -1,0 +1,12 @@
+# buildings: Seaport
+order: 172
+name: {en: Seaport, ru: Морской порт}
+district: harbor
+cost: 120
+upkeep: 2
+requires_tech: steam_engine
+requires_building: lighthouse
+specialists: {merchant: 1}
+effects:
+- {kind: tile_yield, terrain: [ocean, shallow_sea, deep_ocean], yield: trade, value: 1}
+- {kind: yield_pct, yield: gold, value: 15}

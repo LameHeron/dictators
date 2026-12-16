@@ -1,0 +1,8 @@
+# improvements: Bananas plantation
+order: 82
+name: {en: Bananas plantation, ru: "Плантация: бананы"}
+layer: land
+plantation: bananas
+build_turns: 5
+terrain: [grassland, jungle, palm_grove]
+color: '#f0e040'

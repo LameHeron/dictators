@@ -1,0 +1,10 @@
+# buildings: Printing House
+order: 125
+name: {en: Printing House, ru: Типография}
+district: campus
+cost: 100
+upkeep: 2
+requires_tech: printing_press
+effects:
+- {kind: yield_flat, yield: science, value: 2}
+- {kind: yield_flat, yield: culture, value: 1}

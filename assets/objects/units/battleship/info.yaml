@@ -1,0 +1,12 @@
+# units: Battleship
+order: 195
+name: {en: Battleship, ru: Линкор}
+glyph: Bs
+domain: sea
+cost: 120
+attack: 12
+defense: 12
+moves: 4
+requires_tech: steel
+requires_resource: [iron, coal]
+obsoleted_by: missile_cruiser

@@ -1,0 +1,14 @@
+# buildings: Sistine Chapel
+order: 340
+name: {en: "Sistine Chapel", ru: "Сикстинская капелла"}
+district: city_center
+cost: 420
+upkeep: 0
+wonder: true
+tourism: 2
+tile: {terrain: [grassland, plains, hills], zones: [temperate, subtropical]}   # where the wonder stands (own tile)
+sprite_kind: dome
+requires_tech: theory_of_gravity
+effects:
+- {kind: yield_flat, yield: culture, value: 5}
+- {kind: specialist_yield, specialist: artist, yield: culture, value: 1, scope: player}

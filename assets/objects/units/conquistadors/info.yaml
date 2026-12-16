@@ -1,0 +1,12 @@
+# units: Conquistadors
+order: 115
+name: {en: Conquistadors, ru: Конкистадоры}
+glyph: Cq
+domain: land
+cost: 60
+attack: 5
+defense: 2
+moves: 2
+requires_tech: magnetism
+obsoleted_by: cavalry
+requires_resource: [horses]

@@ -1,0 +1,11 @@
+# units: Mechanized Infantry
+order: 137
+name: {en: Mechanized Infantry, ru: Мотопехота}
+glyph: MI
+domain: land
+cost: 70
+attack: 6
+defense: 10
+moves: 3
+requires_tech: combined_arms
+requires_resource: [oil]

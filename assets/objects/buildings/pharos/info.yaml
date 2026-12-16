@@ -1,0 +1,14 @@
+# buildings: Pharos of Alexandria
+order: 208
+name: {en: "Pharos of Alexandria", ru: "Александрийский маяк"}
+district: city_center
+cost: 200
+upkeep: 0
+wonder: true
+tourism: 2
+tile: {coastal: true, terrain: [grassland, plains, desert, hills, steppe]}   # where the wonder stands (own tile)
+sprite_kind: tower
+requires_tech: seafaring
+effects:
+- {kind: unit_moves, domain: sea, value: 1, scope: player}
+- {kind: yield_flat, yield: gold, value: 2}

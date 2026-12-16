@@ -1,0 +1,14 @@
+# districts: Commercial Hub
+order: 50
+name: {en: Commercial Hub, ru: Торговый квартал}
+glyph: Co
+color: '#ffd040'
+cost: 60
+requires_tech: currency
+terrain: [grassland, plains, desert, tundra, hills, steppe, palm_grove]
+yields: {gold: 2}
+adjacency:
+- {match: river, yield: gold, amount: 2}
+- {match: district, id: harbor, yield: gold, amount: 2}
+- {match: any_district, yield: gold, amount: 1, per: 2}
+specialists: {merchant: 1}

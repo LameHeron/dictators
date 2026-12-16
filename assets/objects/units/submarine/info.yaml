@@ -1,0 +1,13 @@
+# units: Submarine
+order: 200
+name: {en: Submarine, ru: Подводная лодка}
+glyph: Sb
+domain: sea
+cost: 60
+attack: 8
+defense: 2
+moves: 5
+abilities: [submerged]
+requires_tech: combustion
+requires_resource: [oil]
+obsoleted_by: nuclear_submarine

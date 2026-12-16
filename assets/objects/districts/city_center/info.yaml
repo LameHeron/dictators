@@ -1,0 +1,8 @@
+# districts: City Center
+order: 10
+name: {en: City Center, ru: Центр города}
+buildable: false
+glyph: C
+color: '#d0d0d0'
+cost: 0
+yields: {}

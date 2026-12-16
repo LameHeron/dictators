@@ -1,0 +1,9 @@
+# Building or district completed: organ chord.
+volume: 0.4
+voices:
+  - instrument: organ
+    notes: [ { note: C5, ms: 160 }, { note: F5, ms: 340 } ]
+  - instrument: organ
+    notes: [ { note: E4, ms: 160 }, { note: A4, ms: 340 } ]
+  - instrument: bass
+    notes: [ { note: C3, ms: 160 }, { note: F2, ms: 340 } ]

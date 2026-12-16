@@ -1,0 +1,14 @@
+# buildings: Hanging Gardens
+order: 210
+name: {en: Hanging Gardens, ru: Висячие сады}
+district: city_center
+cost: 200
+upkeep: 0
+wonder: true
+tourism: 2
+tile: {fresh_water: true, terrain: [desert, plains, grassland, oasis], zones: [subtropical, tropical]}   # where the wonder stands (own tile)
+sprite_kind: gardens
+requires_tech: pottery
+effects:
+- {kind: content, value: 1, scope: player}
+- {kind: housing, value: 2}

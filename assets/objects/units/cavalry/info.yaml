@@ -1,0 +1,12 @@
+# units: Cavalry
+order: 150
+name: {en: Cavalry, ru: Кавалерия}
+glyph: Cv
+domain: land
+cost: 60
+attack: 8
+defense: 3
+moves: 2
+requires_tech: conscription
+requires_resource: [horses]
+obsoleted_by: tank

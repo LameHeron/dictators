@@ -1,0 +1,11 @@
+# buildings: Thermae
+order: 612
+name: {en: Thermae, ru: Термы}
+district: city_center
+cost: 60
+upkeep: 1
+requires_tech: construction
+unique_to: romans
+effects:
+- {kind: housing, value: 2}
+- {kind: content, value: 2}

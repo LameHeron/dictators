@@ -1,0 +1,15 @@
+# units: Missionary
+order: 40
+name: {en: Missionary, ru: Проповедник}
+glyph: Mi
+domain: land
+cost: 1
+faith_cost: 60
+buildable: false                 # bought with faith in a city that follows your religion
+attack: 0
+defense: 1
+moves: 2
+requires_tech: mysticism
+abilities: [spread_religion]
+charges: 3
+religious_strength: 15

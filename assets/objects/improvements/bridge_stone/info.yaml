@@ -1,0 +1,12 @@
+# improvements: Stone bridge
+order: 21
+name: {en: Stone bridge, ru: Каменный мост}
+layer: bridge
+key: G
+build_turns: 4
+requires_tech: bridge_building
+requires_river: true
+upgrades_from: bridge_wood
+max_road: road_stone                 # the fastest road that crosses at full speed
+terrain: [grassland, plains, desert, oasis, tundra, forest, jungle, swamp, hills, mountains, arctic, steppe, taiga, palm_grove, canyon, volcano]
+color: '#a09a8a'

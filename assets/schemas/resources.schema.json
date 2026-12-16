@@ -1,0 +1,200 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "resources.schema.json",
+  "title": "Special resources: one object (assets/objects/resources/<id>/info.yaml)",
+  "description": "The object id is the folder name.",
+  "type": "object",
+  "required": [
+    "name",
+    "color"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "order": {
+      "type": "integer",
+      "description": "Sort key within the type (lower first)"
+    },
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "terrain": {
+      "$ref": "common.schema.json#/$defs/idList"
+    },
+    "bonus": {
+      "$ref": "common.schema.json#/$defs/yields"
+    },
+    "frequency": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "requires_tech": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "color": {
+      "$ref": "common.schema.json#/$defs/color"
+    },
+    "deposit": {
+      "type": "object",
+      "required": [
+        "renewable",
+        "depth"
+      ],
+      "additionalProperties": false,
+      "description": "How the resource lies in the ground; every tile picks its own depth and amount inside these bounds",
+      "properties": {
+        "renewable": {
+          "type": "boolean"
+        },
+        "depth": {
+          "type": "object",
+          "required": [
+            "min",
+            "max"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "min": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "max": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "depth_weights": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "amount": {
+          "type": "object",
+          "required": [
+            "min",
+            "max"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "min": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "max": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "extract_tech": {
+          "type": "object",
+          "patternProperties": {
+            "^[0-9]$": {
+              "$ref": "common.schema.json#/$defs/id"
+            }
+          },
+          "additionalProperties": false
+        },
+        "needs_quarry": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Deposits at this depth or deeper yield only with an improvement that has deep_extraction (deep quarry)"
+        }
+      },
+      "if": {
+        "properties": {
+          "renewable": {
+            "const": false
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "amount"
+        ]
+      }
+    },
+    "kind": {
+      "enum": [
+        "bonus",
+        "strategic",
+        "luxury",
+        "manufactured"
+      ],
+      "description": "strategic: needed by some units and buildings; luxury: content citizens in every city; manufactured: never on the map, made by buildings with produces_resource and used like a strategic resource"
+    },
+    "climate": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "temp": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "humidity": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "description": "Where it grows: outside, a plantation yields half"
+    },
+    "plantation": {
+      "type": "object",
+      "required": [
+        "terrain",
+        "turns"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "terrain": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        },
+        "tech": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "turns": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "description": "Workers may plant it (with a seedling: the resource at home or by trade)"
+    },
+    "pipeline": {
+      "enum": [
+        "oil",
+        "gas"
+      ],
+      "description": "Pipelines of this kind carry the resource (see core/pipelines.gd)"
+    }
+  },
+  "if": {
+    "properties": {
+      "kind": {
+        "const": "manufactured"
+      }
+    },
+    "required": [
+      "kind"
+    ]
+  },
+  "else": {
+    "required": [
+      "terrain",
+      "bonus",
+      "deposit"
+    ]
+  }
+}

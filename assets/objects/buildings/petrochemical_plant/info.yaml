@@ -1,0 +1,12 @@
+# buildings: Petrochemical Plant
+order: 121
+name: {en: Petrochemical Plant, ru: Нефтехимический завод}
+district: industrial
+cost: 170
+upkeep: 3
+requires_tech: plastics
+requires_resource: [oil]
+power: -2                        # a powered plant makes rules.industry.powered_output units
+produces_resource: plastics
+effects:
+- {kind: yield_flat, yield: shields, value: 1}

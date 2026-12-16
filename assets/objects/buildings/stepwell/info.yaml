@@ -1,0 +1,12 @@
+# buildings: Stepwell
+order: 609
+name: {en: Stepwell, ru: Ступенчатый колодец}
+district: city_center
+cost: 40
+upkeep: 1
+requires_tech: pottery
+unique_to: indians
+effects:
+- {kind: yield_flat, yield: food, value: 2}
+- {kind: housing, value: 2}
+- {kind: yield_flat, yield: faith, value: 1}

@@ -1,0 +1,6 @@
+# techs: Superconductors
+order: 540
+name: {en: Superconductors, ru: Сверхпроводники}
+era: future
+cost: 2800
+requires: [lasers, plastics]

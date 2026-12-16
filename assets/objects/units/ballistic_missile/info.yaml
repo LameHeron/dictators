@@ -1,0 +1,13 @@
+# units: Ballistic Missile
+order: 226
+name: {en: Ballistic Missile, ru: "Баллистическая ракета"}
+glyph: BM
+domain: air
+cost: 140
+attack: 26
+defense: 1
+moves: 30
+abilities: [missile]
+fuel: 1
+requires_tech: satellites
+requires_resource: [aluminum, microchips]

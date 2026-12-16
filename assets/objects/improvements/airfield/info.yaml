@@ -1,0 +1,9 @@
+# improvements: Airfield
+order: 72
+name: {en: Airfield, ru: Аэродром}
+layer: land
+build_turns: 4
+requires_tech: flight
+air_base: true
+terrain: [grassland, plains, desert, tundra, steppe, hills]
+color: '#8a8a8a'

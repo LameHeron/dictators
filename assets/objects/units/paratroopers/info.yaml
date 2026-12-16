@@ -1,0 +1,12 @@
+# units: Paratroopers
+order: 139
+name: {en: Paratroopers, ru: "Десантники"}
+glyph: Pa
+domain: land
+cost: 70
+attack: 6
+defense: 4
+moves: 1
+abilities: [paradrop]
+drop_range: 8
+requires_tech: advanced_flight

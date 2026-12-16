@@ -1,0 +1,6 @@
+# beliefs: Zeal
+order: 160
+name: {en: Zeal, ru: Рвение}
+kind: follower
+effects:
+- {kind: religion_pressure, value: 2}

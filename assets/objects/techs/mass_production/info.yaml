@@ -1,0 +1,6 @@
+# techs: Mass Production
+order: 494
+name: {en: Mass Production, ru: Массовое производство}
+era: modern
+cost: 1000
+requires: [automobile, the_corporation]

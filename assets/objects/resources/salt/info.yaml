@@ -1,0 +1,13 @@
+# resources: Salt
+order: 150
+name: {en: Salt, ru: Соль}
+kind: luxury
+terrain: [desert, plains, tundra]
+bonus: {food: 1, trade: 1}
+frequency: 1
+color: '#e8e8d8'
+deposit:
+  renewable: false
+  depth: {min: 0, max: 1}
+  depth_weights: [60, 40]
+  amount: {min: 50, max: 300}

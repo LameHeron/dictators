@@ -1,0 +1,6 @@
+# specialists: Artist
+order: 60
+name: {en: Artist, ru: Художник}
+yields: {culture: 2}
+glyph: A
+color: '#c060ff'

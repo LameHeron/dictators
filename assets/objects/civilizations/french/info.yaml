@@ -1,0 +1,14 @@
+# civilizations: French
+order: 120
+name: {en: French, ru: Французы}
+leader: {en: Napoleon, ru: Наполеон}
+color: '#5070e0'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [pottery]
+city_names: [Paris, Lyon, Orleans, Marseille, Bordeaux, Toulouse, Reims, Rouen, Nantes, Lille, Strasbourg, Avignon]
+ability:
+  name: {en: 'Grand Tour', ru: 'Гран-тур'}
+  description: {en: 'Wonders are built 15% faster; +10% culture.', ru: 'Чудеса света строятся на 15% быстрее; +10% культуры.'}
+  effects:
+  - {kind: production_pct, target: wonder, value: 15}
+  - {kind: yield_pct, yield: culture, value: 10}

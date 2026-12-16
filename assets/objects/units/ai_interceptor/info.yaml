@@ -1,0 +1,13 @@
+# units: AI Interceptor
+order: 214
+name: {en: AI Interceptor, ru: "Перехватчик с ИИ"}
+glyph: AI
+domain: air
+cost: 150
+attack: 16
+defense: 14
+moves: 18
+abilities: [intercept]
+fuel: 2
+requires_tech: artificial_intelligence
+requires_resource: [aluminum, microchips]

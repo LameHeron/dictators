@@ -1,0 +1,9 @@
+# buildings: Manhattan Project
+order: 360
+name: {en: Manhattan Project, ru: Манхэттенский проект}
+district: city_center
+cost: 600
+upkeep: 0
+project: true
+on_built: enable_nukes
+requires_tech: nuclear_fission

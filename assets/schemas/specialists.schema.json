@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "specialists.schema.json",
+  "title": "Specialists: one object (assets/objects/specialists/<id>/info.yaml)",
+  "description": "The object id is the folder name.",
+  "type": "object",
+  "required": [
+    "name",
+    "yields",
+    "glyph",
+    "color"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "order": {
+      "type": "integer",
+      "description": "Sort key within the type (lower first)"
+    },
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "yields": {
+      "$ref": "common.schema.json#/$defs/yields"
+    },
+    "always_available": {
+      "type": "boolean"
+    },
+    "glyph": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2
+    },
+    "color": {
+      "$ref": "common.schema.json#/$defs/color"
+    }
+  }
+}

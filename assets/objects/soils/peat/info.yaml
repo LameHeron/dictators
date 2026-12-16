@@ -1,0 +1,5 @@
+# soils: Peat
+order: 70
+name: {en: Peat, ru: Торф}
+fertility: 60
+color: "#4a3a2a"

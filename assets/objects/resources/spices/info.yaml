@@ -1,0 +1,11 @@
+# resources: Spices
+order: 335
+name: {en: Spices, ru: Пряности}
+kind: luxury
+terrain: [jungle]
+bonus: {gold: 3}
+frequency: 1
+color: '#d06020'
+climate: {temp: [24, 40]}   # outside this the crop yields half
+plantation: {terrain: [jungle], turns: 10, tech: seafaring}
+deposit: {renewable: true, depth: {min: 0, max: 0}}

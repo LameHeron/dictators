@@ -1,0 +1,9 @@
+# buildings: Solar Farm
+order: 116
+name: {en: Solar Farm, ru: Солнечная электростанция}
+district: industrial
+cost: 140
+upkeep: 1
+requires_tech: renewable_energy
+requires_resource: [silicon_wafers]
+power: 5

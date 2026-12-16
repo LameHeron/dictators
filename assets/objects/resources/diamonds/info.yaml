@@ -1,0 +1,15 @@
+# resources: Diamonds
+order: 82
+name: {en: Diamonds, ru: Алмазы}
+kind: luxury
+terrain: [hills, tundra, taiga, plains, jungle]
+bonus: {trade: 5}
+frequency: 1
+color: '#e0f4ff'
+deposit:
+  renewable: false
+  depth: {min: 1, max: 3}
+  depth_weights: [0, 30, 40, 30]
+  amount: {min: 30, max: 200}
+  extract_tech: {"2": geology, "3": seismology}
+  needs_quarry: 2

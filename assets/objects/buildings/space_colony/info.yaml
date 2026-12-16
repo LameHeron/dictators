@@ -1,0 +1,11 @@
+# buildings: Mars Colony
+order: 370
+name: {en: Mars Colony, ru: Колония на Марсе}
+district: spaceport
+cost: 2400
+upkeep: 0
+project: true
+victory: science
+requires_project: moon_landing
+requires_tech: mars_colonization
+requires_resource: [microchips]

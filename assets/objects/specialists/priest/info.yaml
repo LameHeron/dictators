@@ -1,0 +1,6 @@
+# specialists: Priest
+order: 50
+name: {en: Priest, ru: Священник}
+yields: {faith: 2}
+glyph: P
+color: '#e0e0ff'

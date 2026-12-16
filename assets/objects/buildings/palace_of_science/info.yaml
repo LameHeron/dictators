@@ -1,0 +1,13 @@
+# buildings: Palace of Science
+order: 254
+name: {en: Palace of Science, ru: Дворец науки}
+district: city_center
+cost: 480
+upkeep: 8
+tourism: 2
+requires_tech: electricity
+megaproject: {sites: [capital, science]}
+effects:
+- {kind: yield_flat, yield: culture, value: 5}
+- {kind: content, value: 2}
+- {kind: support, value: 6}

@@ -1,0 +1,11 @@
+# governments: Republic
+order: 40
+name: {en: Republic, ru: Республика}
+requires_tech: the_republic
+max_rate: 80
+policy_slots: {military: 1, economic: 2, diplomatic: 1, wildcard: 1}   # civic cards this government can hold
+effects:
+- {kind: tile_yield, yield: trade, value: 1, min: 1}
+- {kind: corruption_pct, value: 15}
+- {kind: free_upkeep, value: 0}
+- {kind: war_unhappiness, value: 1}

@@ -1,0 +1,11 @@
+# Written by tools/gen_sprites.py. Files listed here are regenerated;
+# remove a name to keep a hand-drawn replacement.
+generator: tools/gen_sprites.py
+files:
+  - deck_0.png
+  - deck_1.png
+  - deck_2.png
+  - deck_3.png
+  - deck_4.png
+  - deck_5.png
+  - sprite.png

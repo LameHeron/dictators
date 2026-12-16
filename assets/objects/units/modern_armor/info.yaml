@@ -1,0 +1,12 @@
+# units: Modern Armor
+order: 152
+name: {en: Modern Armor, ru: Современный танк}
+glyph: MA
+domain: land
+cost: 110
+attack: 16
+defense: 10
+moves: 3
+requires_tech: combined_arms
+requires_resource: [oil, aluminum, microchips]
+obsoleted_by: unmanned_tank

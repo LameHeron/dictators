@@ -1,0 +1,6 @@
+# techs: Medicine
+order: 255
+name: {en: Medicine, ru: Медицина}
+era: medieval
+cost: 200
+requires: [philosophy, trade]

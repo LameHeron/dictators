@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "improvements.schema.json",
+  "title": "Tile improvements: one object (assets/objects/improvements/<id>/info.yaml)",
+  "description": "The object id is the folder name.",
+  "type": "object",
+  "required": [
+    "name",
+    "layer",
+    "build_turns",
+    "terrain",
+    "color"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "order": {
+      "type": "integer",
+      "description": "Sort key within the type (lower first)"
+    },
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "layer": {
+      "enum": [
+        "road",
+        "land",
+        "bridge",
+        "terraform",
+        "pipeline_oil",
+        "pipeline_gas",
+        "power",
+        "power_line",
+        "watch"
+      ]
+    },
+    "key": {
+      "type": "string",
+      "pattern": "^[A-Z]$"
+    },
+    "build_turns": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "requires_water": {
+      "type": "boolean"
+    },
+    "requires_tech": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "terrain": {
+      "$ref": "common.schema.json#/$defs/idList"
+    },
+    "bonus": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "common.schema.json#/$defs/yields"
+      }
+    },
+    "color": {
+      "$ref": "common.schema.json#/$defs/color"
+    },
+    "upgrades_from": {
+      "$ref": "common.schema.json#/$defs/id",
+      "description": "Improvement of the same layer this one replaces"
+    },
+    "move_cost": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Roads: move cost along the road in twelfths of a move point"
+    },
+    "max_road": {
+      "$ref": "common.schema.json#/$defs/id",
+      "description": "Bridges: the fastest road that crosses at full speed"
+    },
+    "requires_river": {
+      "type": "boolean",
+      "description": "Bridges: only on river cells"
+    },
+    "terraform": {
+      "enum": [
+        "clear_forest",
+        "plant_forest",
+        "drain_swamp",
+        "canal",
+        "divert",
+        "dam"
+      ],
+      "description": "layer terraform: what the work does to the tile when done (see core/living_map.gd)"
+    },
+    "buildable": {
+      "type": "boolean",
+      "description": "false: made by other means (terraform results), never offered to workers"
+    },
+    "plantation": {
+      "$ref": "common.schema.json#/$defs/id",
+      "description": "The crop (resource) this plantation grows"
+    },
+    "power": {
+      "type": "integer",
+      "description": "Energy the improvement gives the city that owns its tile"
+    },
+    "air_base": {
+      "type": "boolean",
+      "description": "Aircraft may land here"
+    },
+    "pipeline": {
+      "enum": [
+        "oil",
+        "gas"
+      ],
+      "description": "Pipelines: what the pipe carries (see core/pipelines.gd)"
+    },
+    "subsea": {
+      "type": "boolean",
+      "description": "Pipelines: laid on water by units with the lay_pipelines ability"
+    },
+    "requires_resource": {
+      "$ref": "common.schema.json#/$defs/idList",
+      "description": "Strategic resources the builder's civilization must hold"
+    },
+    "gold_cost": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Gold paid when the work starts"
+    },
+    "power_by_terrain": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "description": "Power plants: energy on these terrains instead of power"
+    },
+    "requires_land_neighbor": {
+      "type": "boolean",
+      "description": "Only next to land (tidal plants)"
+    },
+    "deep_extraction": {
+      "type": "boolean",
+      "description": "Extracts deep deposits (resources with deposit.needs_quarry); only on a tile with such a known deposit"
+    },
+    "vision": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "layer watch: tiles the post sees around it (see core/watch.gd)"
+    },
+    "signal_range": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "layer watch: how far the alarm goes to other posts and cities"
+    },
+    "defense_pct": {
+      "type": "integer",
+      "description": "Defense bonus in percent for land units on the tile"
+    }
+  }
+}

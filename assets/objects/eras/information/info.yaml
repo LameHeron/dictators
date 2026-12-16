@@ -1,0 +1,19 @@
+# eras: Information Era
+order: 80
+name: {en: Information Era, ru: Информационная эпоха}
+start_year: 2000
+color: "#5a8ae0"
+# Highlights listed on the new era screen.
+features:
+  - {en: "The Internet and social media connect the world.", ru: "Интернет и соцсети связывают мир."}
+  - {en: "Robots and drones on the battlefield.", ru: "Роботы и дроны на поле боя."}
+  - {en: "Renewable energy: solar, wind and tidal plants.", ru: "Возобновляемая энергия: солнечные, ветровые и приливные станции."}
+  - {en: "Satellites and the first steps toward Mars.", ru: "Спутники и первые шаги к Марсу."}
+# Moving parts of scene.png (scene pixels, speeds in pixels per second).
+scene_anim:
+  - {kind: twinkle, rect: [0, 0, 240, 30], count: 14, color: "#ffffff"}
+  - {kind: move, sprite: satellite, x: 64, y: 10, speed: 3}
+  - {kind: turbine, x: 38, y: 50, length: 9, speed: 1.6, color: "#f0f0f0"}
+  - {kind: turbine, x: 54, y: 50, length: 9, speed: 1.3, color: "#f0f0f0"}
+  - {kind: turbine, x: 204, y: 50, length: 9, speed: 1.8, color: "#f0f0f0"}
+  - {kind: blink, x: 94, y: 1, color: "#ff4040", period: 1.2}

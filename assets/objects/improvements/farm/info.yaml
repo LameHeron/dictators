@@ -1,0 +1,17 @@
+# improvements: Irrigation
+order: 20
+name: {en: Irrigation, ru: Орошение}
+layer: land
+key: I
+build_turns: 5
+requires_water: true
+terrain: [grassland, plains, desert, oasis, tundra, hills, steppe]
+bonus:
+  grassland: {food: 1}
+  plains: {food: 1}
+  steppe: {food: 1}
+  desert: {food: 1}
+  oasis: {food: 1}
+  tundra: {food: 1}
+  hills: {food: 1}
+color: '#6ad0ff'

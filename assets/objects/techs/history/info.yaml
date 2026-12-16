@@ -1,0 +1,8 @@
+# techs: History
+order: 195
+name: {en: History, ru: История}
+era: classical
+cost: 120
+requires: [philosophy, ceremonial_burial]
+effects:
+- {kind: yield_pct, yield: culture, value: 10}

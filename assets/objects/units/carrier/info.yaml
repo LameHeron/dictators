@@ -1,0 +1,13 @@
+# units: Carrier
+order: 205
+name: {en: Carrier, ru: Авианосец}
+glyph: Ca
+domain: sea
+cost: 160
+attack: 1
+defense: 10
+moves: 6
+abilities: [carrier]
+air_cargo: 4
+requires_tech: advanced_flight
+requires_resource: [oil]

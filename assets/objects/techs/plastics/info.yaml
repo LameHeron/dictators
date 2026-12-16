@@ -1,0 +1,6 @@
+# techs: Plastics
+order: 488
+name: {en: Plastics, ru: Пластмассы}
+era: modern
+cost: 950
+requires: [refining, vulcanization]

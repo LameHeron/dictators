@@ -1,0 +1,5 @@
+# City grows: short bell chime.
+volume: 0.4
+voices:
+  - instrument: bell
+    notes: [ { note: G5, ms: 120 }, { note: C6, ms: 300 } ]

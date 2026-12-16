@@ -1,0 +1,11 @@
+# resources: Olives
+order: 305
+name: {en: Olives, ru: Оливки}
+kind: luxury
+terrain: [plains, hills]
+bonus: {food: 1, gold: 2}
+frequency: 1
+color: '#6a8a3a'
+climate: {temp: [14, 22]}   # outside this the crop yields half
+plantation: {terrain: [plains, hills], turns: 10, tech: bronze_working}
+deposit: {renewable: true, depth: {min: 0, max: 0}}

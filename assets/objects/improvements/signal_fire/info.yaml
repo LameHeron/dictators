@@ -1,0 +1,9 @@
+# improvements: Signal Fire
+order: 90
+name: {en: Signal Fire, ru: Сигнальный костёр}
+layer: watch                  # its own layer: shares the tile with any farm, mine, plantation or road
+build_turns: 2
+vision: 2                     # sees this far (+1 on hills and mountains, see core/watch.gd)
+signal_range: 4               # passes the alarm to posts and warns cities this far away
+terrain: [grassland, plains, desert, oasis, tundra, forest, jungle, swamp, hills, mountains, arctic, steppe, taiga, palm_grove, canyon, basalt, snow_mountains]
+color: '#e8702a'

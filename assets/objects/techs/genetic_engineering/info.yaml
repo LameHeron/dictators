@@ -1,0 +1,6 @@
+# techs: Genetic Engineering
+order: 528
+name: {en: Genetic Engineering, ru: Генная инженерия}
+era: information
+cost: 2100
+requires: [sanitation, computers]

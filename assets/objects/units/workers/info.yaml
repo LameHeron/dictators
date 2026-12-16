@@ -1,0 +1,12 @@
+# units: Workers
+order: 20
+name: {en: Workers, ru: Рабочие}
+glyph: Wk
+domain: land
+cost: 20
+attack: 0
+defense: 0
+moves: 1
+abilities: [build_improvements]
+survey: {depth: 1, radius: 1}     # can survey for deposits down to depth 1
+obsoleted_by: engineers

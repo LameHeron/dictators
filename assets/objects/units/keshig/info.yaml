@@ -1,0 +1,14 @@
+# units: Keshig
+order: 425
+name: {en: Keshig, ru: Кешиги}
+glyph: Ks
+domain: land
+cost: 20
+attack: 3
+defense: 1
+moves: 3
+requires_tech: horseback_riding
+obsoleted_by: chariot
+unique_to: mongols
+replaces: horsemen
+requires_resource: [horses]

@@ -1,0 +1,5 @@
+# features: Delta
+order: 20
+name: {en: River delta, ru: Дельта реки}
+bonus: {food: 1}
+color: '#5ab0e8'

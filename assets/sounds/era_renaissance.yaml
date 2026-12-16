@@ -1,0 +1,9 @@
+# Renaissance era theme: a bright courtly dance, original, early-90s FM style.
+volume: 0.45
+voices:
+  - instrument: pluck
+    notes: [ { note: B5, ms: 220 }, { note: B5, ms: 220 }, { note: B5, ms: 220 }, { note: C6, ms: 220 }, { note: B5, ms: 220 }, { note: D6, ms: 220 }, { note: B5, ms: 220 }, { note: G5, ms: 440 }, { note: G5, ms: 220 }, { note: F#5, ms: 220 }, { note: G5, ms: 220 }, { note: F#5, ms: 220 }, { note: F#5, ms: 220 }, { note: F#5, ms: 220 }, { note: A5, ms: 220 }, { note: B5, ms: 440 }, { note: C6, ms: 220 }, { note: D6, ms: 220 }, { note: E6, ms: 220 }, { note: C6, ms: 220 }, { note: D6, ms: 220 }, { note: D6, ms: 220 }, { note: B5, ms: 220 }, { note: B5, ms: 440 }, { note: C6, ms: 220 }, { note: C6, ms: 220 }, { note: B5, ms: 220 }, { note: G5, ms: 220 }, { note: A5, ms: 220 }, { note: A5, ms: 220 }, { note: F#5, ms: 220 }, { note: E5, ms: 440 }, { note: G5, ms: 880 } ]
+  - instrument: brass
+    notes: [ { note: G4, ms: 880 }, { note: C5, ms: 880 }, { note: D5, ms: 880 }, { note: G4, ms: 880 }, { note: E5, ms: 880 }, { note: C5, ms: 880 }, { note: D5, ms: 880 }, { note: G4, ms: 880 }, { note: G4, ms: 880 } ]
+  - instrument: bass
+    notes: [ { note: G3, ms: 440 }, { note: D4, ms: 440 }, { note: C4, ms: 440 }, { note: G4, ms: 440 }, { note: D4, ms: 440 }, { note: A4, ms: 440 }, { note: G3, ms: 440 }, { note: D4, ms: 440 }, { note: E4, ms: 440 }, { note: B4, ms: 440 }, { note: C4, ms: 440 }, { note: G4, ms: 440 }, { note: D4, ms: 440 }, { note: A4, ms: 440 }, { note: G3, ms: 440 }, { note: D4, ms: 440 }, { note: G3, ms: 880 } ]

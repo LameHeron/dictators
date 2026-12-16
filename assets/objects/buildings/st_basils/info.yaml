@@ -1,0 +1,14 @@
+# buildings: St. Basils Cathedral
+order: 342
+name: {en: "St. Basils Cathedral", ru: "Собор Василия Блаженного"}
+district: city_center
+cost: 400
+upkeep: 0
+wonder: true
+tourism: 2
+tile: {terrain: [grassland, plains, tundra, steppe, taiga], zones: [temperate, subarctic]}   # where the wonder stands (own tile)
+sprite_kind: onion
+requires_tech: printing_press
+effects:
+- {kind: yield_flat, yield: faith, value: 3}
+- {kind: tile_yield, terrain: [tundra], yield: food, value: 1, scope: player}

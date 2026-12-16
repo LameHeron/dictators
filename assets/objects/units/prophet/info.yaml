@@ -1,0 +1,15 @@
+# units: Prophet
+order: 42
+name: {en: Prophet, ru: Пророк}
+glyph: Pr
+domain: land
+cost: 1
+faith_cost: 150
+buildable: false
+attack: 0
+defense: 2
+moves: 3
+requires_tech: philosophy
+abilities: [spread_religion, evangelize]
+charges: 4
+religious_strength: 30

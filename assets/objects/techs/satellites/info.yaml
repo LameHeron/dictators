@@ -1,0 +1,6 @@
+# techs: Satellites
+order: 520
+name: {en: Satellites, ru: Спутники}
+era: information
+cost: 1900
+requires: [space_flight, computers]

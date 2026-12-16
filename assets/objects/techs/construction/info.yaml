@@ -1,0 +1,6 @@
+# techs: Construction
+order: 210
+name: {en: Construction, ru: Строительство}
+era: classical
+cost: 90
+requires: [pottery, currency]

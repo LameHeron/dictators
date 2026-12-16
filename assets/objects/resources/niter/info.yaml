@@ -1,0 +1,14 @@
+# resources: Niter
+order: 115
+name: {en: Niter, ru: Селитра}
+kind: strategic
+terrain: [desert, plains, steppe, hills]
+bonus: {shields: 1, food: 1}
+frequency: 1
+color: '#e8e8d8'
+deposit:
+  renewable: false
+  depth: {min: 0, max: 1}
+  depth_weights: [60, 40]
+  amount: {min: 40, max: 250}
+  needs_quarry: 2                  # deep deposits need a deep quarry on the tile

@@ -1,0 +1,6 @@
+# techs: Monarchy
+order: 160
+name: {en: Monarchy, ru: Монархия}
+era: classical
+cost: 90
+requires: [ceremonial_burial, code_of_laws]

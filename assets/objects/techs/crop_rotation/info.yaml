@@ -1,0 +1,6 @@
+# techs: Crop Rotation
+order: 245
+name: {en: Crop Rotation, ru: Севооборот}
+era: medieval
+cost: 180
+requires: [feudalism, pottery]

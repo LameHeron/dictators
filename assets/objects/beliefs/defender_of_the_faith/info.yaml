@@ -1,0 +1,6 @@
+# beliefs: Defender of the Faith
+order: 330
+name: {en: Defender of the Faith, ru: Защитник веры}
+kind: enhancer
+effects:
+- {kind: unit_strength_pct, stat: defense, value: 10}

@@ -1,0 +1,6 @@
+# beliefs: Crusade
+order: 340
+name: {en: Crusade, ru: Крестовый поход}
+kind: enhancer
+effects:
+- {kind: unit_strength_pct, stat: attack, value: 10}

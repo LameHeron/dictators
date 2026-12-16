@@ -1,0 +1,13 @@
+# units: Nuclear Submarine
+order: 202
+name: {en: Nuclear Submarine, ru: "Атомная подводная лодка"}
+glyph: NS
+domain: sea
+cost: 180
+attack: 14
+defense: 8
+moves: 7
+abilities: [submerged, missile_carrier]
+air_cargo: 2
+requires_tech: nuclear_power
+requires_resource: [uranium]

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pedia.schema.json",
+  "title": "Infopedia concept articles",
+  "type": "object",
+  "required": ["pedia"],
+  "additionalProperties": false,
+  "properties": {
+    "pedia": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "concepts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "text"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "$ref": "common.schema.json#/$defs/id" },
+              "name": { "$ref": "common.schema.json#/$defs/localized" },
+              "text": { "$ref": "common.schema.json#/$defs/localized" },
+              "see": {
+                "type": "array",
+                "items": { "type": "string", "pattern": "^[a-z_]+/[a-z][a-z0-9_]*$" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

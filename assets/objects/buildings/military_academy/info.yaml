@@ -1,0 +1,11 @@
+# buildings: Military Academy
+order: 74
+name: {en: Military Academy, ru: Военная академия}
+district: encampment
+cost: 140
+upkeep: 3
+requires_tech: conscription
+requires_building: arsenal
+effects:
+- {kind: production_pct, target: unit, value: 15}
+- {kind: unit_strength_pct, stat: attack, value: 5, scope: player}

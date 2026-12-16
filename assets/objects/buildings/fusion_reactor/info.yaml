@@ -1,0 +1,14 @@
+# buildings: ITER Fusion Reactor
+order: 396
+name: {en: "ITER Fusion Reactor", ru: "Термоядерный реактор ИТЭР"}
+district: city_center
+cost: 1300
+upkeep: 0
+wonder: true
+tile: {terrain: [grassland, plains, steppe], zones: [temperate, subtropical]}   # where the wonder stands (own tile)
+sprite_kind: dome
+tourism: 3
+power: 30
+requires_tech: fusion_power
+effects:
+- {kind: yield_flat, yield: science, value: 12}

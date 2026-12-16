@@ -1,0 +1,11 @@
+# resources: Sugar
+order: 315
+name: {en: Sugar, ru: Сахарный тростник}
+kind: luxury
+terrain: [grassland, swamp]
+bonus: {food: 1, gold: 2}
+frequency: 1
+color: '#e0e0d0'
+climate: {temp: [20, 40]}   # outside this the crop yields half
+plantation: {terrain: [grassland, swamp], turns: 6, tech: navigation}
+deposit: {renewable: true, depth: {min: 0, max: 0}}

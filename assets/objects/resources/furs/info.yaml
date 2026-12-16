@@ -1,0 +1,9 @@
+# resources: Furs
+order: 90
+name: {en: Furs, ru: Меха}
+kind: luxury
+terrain: [tundra, taiga]
+bonus: {trade: 2}
+frequency: 1
+color: '#8a5a2a'
+deposit: {renewable: true, depth: {min: 0, max: 0}}

@@ -1,0 +1,11 @@
+# governments: Communism
+order: 60
+name: {en: Communism, ru: Коммунизм}
+requires_civic: class_struggle
+max_rate: 80
+policy_slots: {military: 2, economic: 3, diplomatic: 1}   # civic cards this government can hold
+effects:
+- {kind: corruption_reduction, value: 40}
+- {kind: production_pct, target: building, value: 15}
+- {kind: support, value: 10}
+- {kind: yield_pct, yield: gold, value: -10}

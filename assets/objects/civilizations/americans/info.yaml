@@ -1,0 +1,14 @@
+# civilizations: Americans
+order: 150
+name: {en: Americans, ru: Американцы}
+leader: {en: Lincoln, ru: Линкольн}
+color: '#60c0e0'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [code_of_laws]
+city_names: [Washington, New York, Boston, Philadelphia, Chicago, Atlanta, Seattle, San Francisco, Los Angeles, Denver, Houston, New Orleans]
+ability:
+  name: {en: 'Founding Fathers', ru: 'Отцы-основатели'}
+  description: {en: '+5 state support everywhere; +10% gold.', ru: '+5 господдержки везде; +10% золота.'}
+  effects:
+  - {kind: support, value: 5}
+  - {kind: yield_pct, yield: gold, value: 10}

@@ -1,0 +1,12 @@
+# districts: Residential Quarter
+order: 20
+name: {en: Residential Quarter, ru: Жилой квартал}
+glyph: Rs
+color: '#e0a070'
+cost: 40
+requires_tech: pottery
+terrain: [grassland, plains, desert, tundra, hills, steppe, palm_grove]
+yields: {food: 1}
+effects:
+- {kind: housing, value: 4}
+specialists: {entertainer: 0}

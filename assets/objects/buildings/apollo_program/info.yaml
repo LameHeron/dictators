@@ -1,0 +1,15 @@
+# buildings: Apollo Program
+order: 389
+name: {en: "Apollo Program", ru: "Программа «Аполлон»"}
+district: city_center
+cost: 800
+upkeep: 0
+wonder: true
+tile: {near_district: spaceport}   # where the wonder stands (own tile)
+sprite_kind: tower
+tourism: 3
+on_built: reveal_map
+requires_tech: space_flight
+requires_resource: [microchips]
+effects:
+- {kind: production_pct, target: building, value: 15, scope: player}

@@ -1,0 +1,9 @@
+# War declared: a low drum roll under an ominous minor brass call.
+volume: 0.6
+voices:
+  - instrument: brass
+    notes: [ { note: D4, ms: 220 }, { note: D4, ms: 110 }, { note: F4, ms: 220 }, { note: E4, ms: 220 }, { note: C#4, ms: 330 }, { note: D4, ms: 700 } ]
+  - instrument: bass
+    notes: [ { note: D2, ms: 550 }, { note: A1, ms: 440 }, { note: D2, ms: 810 } ]
+  - instrument: drum
+    notes: [ { note: C2, ms: 110 }, { note: C2, ms: 110 }, { note: C2, ms: 110 }, { note: C2, ms: 110 }, { note: C2, ms: 110 }, { note: C2, ms: 110 }, { note: G1, ms: 330 }, { note: G1, ms: 700 } ]

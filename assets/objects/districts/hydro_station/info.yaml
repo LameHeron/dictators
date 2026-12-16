@@ -1,0 +1,11 @@
+# districts: Hydroelectric Station
+order: 96
+name: {en: Hydroelectric Station, ru: ГЭС}
+glyph: Hy
+color: '#4a9ae0'
+cost: 120
+requires_tech: electricity
+river: true                  # only on a river tile
+terrain: [grassland, plains, desert, tundra, steppe, hills, forest, taiga, jungle, canyon]
+power: 10                    # clean energy for the city
+yields: {shields: 2}

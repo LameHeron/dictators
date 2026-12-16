@@ -1,0 +1,5 @@
+# soils: Clay
+order: 30
+name: {en: Clay, ru: Глина}
+fertility: 45
+color: "#a0603a"

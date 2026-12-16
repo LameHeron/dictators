@@ -1,0 +1,10 @@
+# buildings: Fusion Power Plant
+order: 117
+name: {en: Fusion Power Plant, ru: Термоядерная электростанция}
+district: industrial
+cost: 260
+upkeep: 3
+requires_tech: fusion_power
+power: 20
+effects:
+- {kind: yield_pct, yield: shields, value: 10}

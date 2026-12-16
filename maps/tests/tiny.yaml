@@ -1,0 +1,40 @@
+# Small 16x10 test map. Pointy-top hexes, odd rows shifted right by half a tile
+# (odd-r offset), so rows can be written like a plain grid.
+# Every row is a string of symbols decoded through the legend.
+name: Tiny test island
+width: 16
+height: 10
+grid: hex
+wrap_x: false
+legend:
+  "~": ocean
+  "g": grassland
+  "p": plains
+  "d": desert
+  "t": tundra
+  "a": arctic
+  "f": forest
+  "j": jungle
+  "s": swamp
+  "h": hills
+  "m": mountains
+rows:
+  - "~~~~~~~~~~~~~~~~"
+  - "~~~tttaa~~~~~~~~"
+  - "~~ttffhh~~~gg~~~"
+  - "~~gggpphmm~ggp~~"
+  - "~~gpppgghm~gpp~~"
+  - "~~ggfsgpdd~~f~~~"
+  - "~~~gjjggdd~~~~~~"
+  - "~~~~jjgg~~~~~~~~"
+  - "~~~~~~~~~~~~~~~~"
+  - "~~~~~~~~~~~~~~~~"
+resources:
+  - { x: 4, y: 4, id: wheat }
+  - { x: 8, y: 3, id: gold }
+  - { x: 1, y: 3, id: fish }
+rivers:
+  - [[7, 3], [7, 4], [7, 5], [7, 6], [7, 7], [7, 8]]
+starts:
+  - { x: 5, y: 4, civ: romans }
+  - { x: 12, y: 3, civ: greeks }

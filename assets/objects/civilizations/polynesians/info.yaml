@@ -1,0 +1,14 @@
+# civilizations: Polynesians
+order: 190
+name: {en: Polynesians, ru: Полинезийцы}
+leader: {en: Kupe, ru: Купе}
+color: '#e07050'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [map_making]
+city_names: [Hawaiki, Honolulu, Papeete, Apia, Nukualofa, Rarotonga, Rapa Nui, Hilo, Waitangi, Raiatea, Nuku Hiva, Rotorua]
+ability:
+  name: {en: 'Wayfinding', ru: 'Навигация по звёздам'}
+  description: {en: '+1 move for sea units; +1 food from ocean tiles.', ru: '+1 ход морским юнитам; +1 еды с океана.'}
+  effects:
+  - {kind: unit_moves, domain: sea, value: 1}
+  - {kind: tile_yield, terrain: [ocean, shallow_sea], yield: food, value: 1}

@@ -1,0 +1,14 @@
+# units: Panzer
+order: 630
+name: {en: Panzer, ru: Панцер}
+glyph: Pz
+domain: land
+cost: 80
+attack: 12
+defense: 6
+moves: 3
+requires_tech: automobile
+obsoleted_by: modern_armor
+requires_resource: [oil, rubber]
+unique_to: germans
+replaces: tank

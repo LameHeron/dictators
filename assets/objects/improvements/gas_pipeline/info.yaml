@@ -1,0 +1,9 @@
+# improvements: Gas pipeline
+order: 81
+name: {en: Gas pipeline, ru: Газопровод}
+layer: pipeline_gas
+pipeline: gas
+build_turns: 3
+requires_tech: combustion
+terrain: [grassland, plains, desert, oasis, tundra, forest, jungle, swamp, hills, mountains, arctic, steppe, taiga, palm_grove, canyon]
+color: '#d8c040'

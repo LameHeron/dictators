@@ -1,0 +1,11 @@
+# governments: Fascism
+order: 70
+name: {en: Fascism, ru: Фашизм}
+requires_civic: totalitarianism
+max_rate: 70
+policy_slots: {military: 3, economic: 2, diplomatic: 1}   # civic cards this government can hold
+effects:
+- {kind: unit_strength_pct, stat: attack, value: 15}
+- {kind: production_pct, target: unit, value: 25}
+- {kind: support, value: 10}
+- {kind: yield_pct, yield: science, value: -15}

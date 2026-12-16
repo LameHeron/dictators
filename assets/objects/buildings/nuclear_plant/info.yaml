@@ -1,0 +1,9 @@
+# buildings: Nuclear Power Plant
+order: 118
+name: {en: Nuclear Power Plant, ru: Атомная электростанция}
+district: industrial
+cost: 200
+upkeep: 3
+requires_tech: nuclear_power
+power: 12
+requires_resource: [uranium]

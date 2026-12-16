@@ -1,0 +1,14 @@
+# terrain: Arctic
+order: 60
+name: {en: Arctic, ru: Льды}
+domain: land
+yields: {food: 0, shields: 0, trade: 0}
+move_cost: 2
+defense: 0
+climate: {temp: [-45, -8], humidity: [0, 100]}   # envelope: deg C, humidity 0..100
+pattern: ice
+color: '#e8f0f4'
+flat: true                   # drawn as seamless ground (ground.png), no tile sprite
+blend_priority: 60            # higher spreads a ragged edge onto lower neighbors
+soil: permafrost
+drifts: [tundra]   # becomes one of these when the climate no longer fits

@@ -1,0 +1,7 @@
+# Unit destroyed: falling brass line.
+volume: 0.5
+voices:
+  - instrument: brass
+    notes: [ { note: E4, ms: 140 }, { note: C4, ms: 140 }, { note: A3, ms: 320 } ]
+  - instrument: bass
+    notes: [ { note: A2, ms: 600 } ]

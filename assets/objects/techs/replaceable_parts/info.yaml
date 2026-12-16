@@ -1,0 +1,6 @@
+# techs: Replaceable Parts
+order: 482
+name: {en: Replaceable Parts, ru: Взаимозаменяемые детали}
+era: modern
+cost: 850
+requires: [conscription, steel]

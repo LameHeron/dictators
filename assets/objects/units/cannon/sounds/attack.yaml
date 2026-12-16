@@ -1,0 +1,7 @@
+# Cannon attack: a sharp boom with a rumbling tail.
+volume: 0.6
+voices:
+  - instrument: drum
+    notes: [ { note: G1, ms: 140 }, { note: C1, ms: 320 } ]
+  - instrument: clash
+    notes: [ { note: C3, ms: 120 }, { rest: 200 } ]

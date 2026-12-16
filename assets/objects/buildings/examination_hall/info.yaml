@@ -1,0 +1,11 @@
+# buildings: Examination Hall
+order: 603
+name: {en: Examination Hall, ru: Экзаменационный зал}
+district: city_center
+cost: 60
+upkeep: 1
+requires_tech: writing
+unique_to: chinese
+effects:
+- {kind: yield_flat, yield: science, value: 2}
+- {kind: support, value: 5}

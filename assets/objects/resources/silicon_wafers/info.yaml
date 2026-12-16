@@ -1,0 +1,5 @@
+# resources: Silicon Wafers
+order: 130
+name: {en: Silicon Wafers, ru: Кремниевые пластины}
+kind: manufactured               # not on the map: made by buildings with produces_resource (core/industry.gd)
+color: '#9aa8c8'

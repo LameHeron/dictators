@@ -1,0 +1,6 @@
+# techs: Gunpowder
+order: 320
+name: {en: Gunpowder, ru: Порох}
+era: medieval
+cost: 240
+requires: [invention, iron_working]

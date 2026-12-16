@@ -1,0 +1,11 @@
+# buildings: Watermill
+order: 32
+name: {en: Watermill, ru: Водяная мельница}
+district: city_center
+cost: 50
+upkeep: 1
+requires_tech: the_wheel
+requires_river: true
+effects:
+- {kind: yield_flat, yield: food, value: 2}
+- {kind: yield_flat, yield: shields, value: 1}

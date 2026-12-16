@@ -1,0 +1,7 @@
+# beliefs: Minaret
+order: 220
+name: {en: Minaret, ru: Минарет}
+kind: worship
+effects:
+- {kind: yield_flat, yield: faith, value: 2}
+- {kind: religion_pressure, value: 1}

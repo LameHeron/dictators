@@ -1,0 +1,11 @@
+# buildings: Marae
+order: 618
+name: {en: Marae, ru: Мараэ}
+district: city_center
+cost: 45
+upkeep: 1
+requires_tech: ceremonial_burial
+unique_to: polynesians
+effects:
+- {kind: yield_flat, yield: culture, value: 2}
+- {kind: yield_flat, yield: faith, value: 2}

@@ -1,0 +1,11 @@
+# districts: Encampment
+order: 80
+name: {en: Encampment, ru: Военный лагерь}
+glyph: En
+color: '#c04040'
+cost: 50
+requires_tech: warrior_code
+terrain: [grassland, plains, desert, tundra, hills, steppe, palm_grove]
+yields: {shields: 1}
+effects:
+- {kind: production_pct, target: unit, value: 25}

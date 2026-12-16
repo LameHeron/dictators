@@ -1,0 +1,6 @@
+# techs: Semiconductors
+order: 500
+name: {en: Semiconductors, ru: Полупроводники}
+era: atomic
+cost: 1150
+requires: [electronics, refining]

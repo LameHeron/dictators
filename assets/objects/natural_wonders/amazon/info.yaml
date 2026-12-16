@@ -1,0 +1,10 @@
+# natural_wonders: Amazon Rainforest
+order: 130
+name: {en: Amazon Rainforest, ru: Леса Амазонии}
+color: '#1a7a30'
+size: 3
+terrain: [jungle]
+yields: {food: 2, science: 1}
+neighbor_yields: {science: 1}
+discover: {science: 30}   # for the first to see it
+sprite_kind: rainforest

@@ -1,0 +1,6 @@
+# beliefs: Tithe
+order: 10
+name: {en: Tithe, ru: Десятина}
+kind: founder
+effects:
+- {kind: yield_per_follower, yield: gold, value: 1}

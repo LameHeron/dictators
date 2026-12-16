@@ -1,0 +1,11 @@
+# buildings: University
+order: 90
+name: {en: University, ru: Университет}
+district: campus
+cost: 120
+upkeep: 2
+requires_tech: university
+requires_building: library
+specialists: {scientist: 1}
+effects:
+- {kind: yield_pct, yield: science, value: 50}

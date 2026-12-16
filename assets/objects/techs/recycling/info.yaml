@@ -1,0 +1,6 @@
+# techs: Recycling
+order: 518
+name: {en: Recycling, ru: Переработка}
+era: atomic
+cost: 1450
+requires: [mass_production, democracy]

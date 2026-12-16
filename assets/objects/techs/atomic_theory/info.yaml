@@ -1,0 +1,6 @@
+# techs: Atomic Theory
+order: 475
+name: {en: Atomic Theory, ru: Атомная теория}
+era: modern
+cost: 800
+requires: [theory_of_gravity, physics, chemistry]

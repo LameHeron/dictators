@@ -1,0 +1,14 @@
+# units: Cossacks
+order: 440
+name: {en: Cossacks, ru: Казаки}
+glyph: Co
+domain: land
+cost: 60
+attack: 8
+defense: 3
+moves: 3
+requires_tech: conscription
+unique_to: russians
+replaces: cavalry
+requires_resource: [horses]
+obsoleted_by: tank

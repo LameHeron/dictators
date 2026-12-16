@@ -1,0 +1,11 @@
+# units: Settlers
+order: 10
+name: {en: Settlers, ru: Поселенцы}
+glyph: Se
+domain: land
+cost: 30
+attack: 0
+defense: 1
+moves: 1
+abilities: [found_city, build_improvements]
+pop_cost: 1

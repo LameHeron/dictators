@@ -1,0 +1,13 @@
+# resources: Gems
+order: 80
+name: {en: Gems, ru: Самоцветы}
+kind: luxury
+terrain: [jungle, volcano]
+bonus: {trade: 4}
+frequency: 1
+color: '#d040d0'
+deposit:
+  renewable: false
+  depth: {min: 0, max: 1}
+  depth_weights: [60, 40]
+  amount: {min: 20, max: 150}

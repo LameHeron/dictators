@@ -1,0 +1,11 @@
+# buildings: Mission
+order: 614
+name: {en: Mission, ru: Миссия}
+district: city_center
+cost: 60
+upkeep: 1
+requires_tech: navigation
+unique_to: spanish
+effects:
+- {kind: yield_flat, yield: faith, value: 2}
+- {kind: yield_flat, yield: science, value: 2}

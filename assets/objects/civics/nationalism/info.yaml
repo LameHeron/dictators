@@ -1,0 +1,14 @@
+# civics: Nationalism
+order: 130
+name: {en: Nationalism, ru: Национализм}
+era: industrial
+cost: 260
+requires: [humanism, naval_tradition]
+effects:
+- {kind: support, value: 10}
+- {kind: unit_strength_pct, stat: defense, value: 15}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: military
+  name: {en: "Levée en Masse", ru: "Всеобщее ополчение"}
+  effects:
+  - {kind: production_pct, target: unit, value: 50}

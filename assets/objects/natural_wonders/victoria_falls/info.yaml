@@ -1,0 +1,12 @@
+# natural_wonders: Victoria Falls
+order: 60
+name: {en: Victoria Falls, ru: Водопад Виктория}
+color: '#8ad0ff'
+size: 1
+terrain: [jungle, grassland, plains, hills]
+river: true
+latitude: [0.0, 0.45]
+yields: {shields: 3, culture: 1}
+yields_tech: {tech: electricity, yields: {shields: 2}}
+discover: {gold: 40}   # for the first to see it
+sprite_kind: falls

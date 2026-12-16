@@ -1,0 +1,14 @@
+# civics: Ideology
+order: 150
+name: {en: Ideology, ru: Идеология}
+era: modern
+cost: 650
+requires: [nationalism, urbanization]
+effects:
+- {kind: policy_slot, slot: diplomatic, value: 1}
+- {kind: support, value: 5}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: diplomatic
+  name: {en: "Propaganda", ru: "Пропаганда"}
+  effects:
+  - {kind: support, value: 10}

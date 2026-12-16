@@ -1,0 +1,11 @@
+# resources: Silk
+order: 345
+name: {en: Silk, ru: Шёлк}
+kind: luxury
+terrain: [grassland, forest]
+bonus: {gold: 3}
+frequency: 1
+color: '#f0b0d0'
+climate: {temp: [12, 24]}   # outside this the crop yields half
+plantation: {terrain: [grassland, forest], turns: 10, tech: trade}
+deposit: {renewable: true, depth: {min: 0, max: 0}}

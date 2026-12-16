@@ -1,0 +1,14 @@
+# buildings: Large Hadron Collider
+order: 391
+name: {en: "Large Hadron Collider", ru: "Большой адронный коллайдер"}
+district: city_center
+cost: 950
+upkeep: 0
+wonder: true
+tile: {near_district: campus, terrain: [grassland, plains, hills]}   # where the wonder stands (own tile)
+sprite_kind: dome
+tourism: 2
+requires_tech: lasers
+requires_resource: [microchips]
+effects:
+- {kind: yield_flat, yield: science, value: 10}

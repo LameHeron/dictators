@@ -1,0 +1,6 @@
+# beliefs: World Church
+order: 20
+name: {en: World Church, ru: Вселенская церковь}
+kind: founder
+effects:
+- {kind: yield_per_follower, yield: culture, value: 1}

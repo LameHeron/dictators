@@ -1,0 +1,11 @@
+# Written by tools/gen_era_art.py. Files listed here are regenerated;
+# remove a name to keep a hand-drawn replacement.
+generator: tools/gen_era_art.py
+files:
+  - scene.png
+  - scene_car_blue.png
+  - scene_car_green.png
+  - scene_car_red.png
+  - scene_cloud.png
+  - scene_cloud_big.png
+  - scene_plane.png

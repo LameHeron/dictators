@@ -1,0 +1,14 @@
+# units: Engineers
+order: 22
+name: {en: Engineers, ru: Инженеры}
+glyph: En
+domain: land
+cost: 40
+attack: 0
+defense: 2
+moves: 2
+abilities: [build_improvements]
+work_rate: 2
+survey: {depth: 1, radius: 1}     # like workers: only shallow deposits
+requires_tech: steel
+obsoleted_by: robot_engineer

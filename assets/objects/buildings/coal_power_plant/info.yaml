@@ -1,0 +1,9 @@
+# buildings: Coal Power Plant
+order: 115
+name: {en: Coal Power Plant, ru: Угольная электростанция}
+district: industrial
+cost: 120
+upkeep: 3
+requires_tech: electricity
+requires_resource: [coal]
+power: 6

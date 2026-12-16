@@ -1,0 +1,597 @@
+# Curated real-world data for tools/gen_earth.py (the Earth maps in maps/earth/).
+#
+# Relief, coastlines, lakes, rivers and climate come from open geodata (see
+# tools/gen_earth.py); this file holds what cannot be measured from a raster:
+# straits and isthmuses that must survive the coarse hex grid, real places of
+# natural wonders, volcanoes, oases, wetlands, deltas, resource deposits and the
+# places where historical states formed (start positions).
+#
+# Every coordinate is [lat, lon] in degrees (north and east positive).
+
+name: Earth
+lon0: -168            # longitude of the western map edge (the seam runs through the Bering Strait)
+
+# Map sizes. width x height in hexes; island_km2: islands at least this large
+# always keep a land tile; rivers: largest Natural Earth scalerank drawn;
+# start_distance: minimum hexes between start positions; resource_scale
+# multiplies the per-region deposit counts below (given for the medium map).
+sizes:
+  medium:     { width: 100, height: 60,  island_km2: 6000, rivers: 4, start_distance: 3, resource_scale: 1.0 }
+  large:      { width: 140, height: 84,  island_km2: 2500, rivers: 5, start_distance: 4, resource_scale: 2.0 }
+  very_large: { width: 200, height: 120, island_km2: 1000, rivers: 6, start_distance: 5, resource_scale: 4.0 }
+
+# Narrow seas: the cells along each line become water, so seas stay connected
+# (and Britain, Sicily or Sri Lanka stay islands) on a coarse grid.
+straits:
+  gibraltar:        [[36.0, -10.0], [36.0, -5.6], [36.4, -1.5]]
+  bosporus:         [[40.2, 26.2], [40.7, 28.0], [41.2, 29.1], [41.6, 29.6]]
+  kerch:            [[44.4, 36.2], [45.3, 36.5], [46.0, 36.8]]
+  red_sea:          [[29.6, 32.55], [28.0, 33.6], [26.0, 35.3], [23.0, 37.2], [20.0, 38.8], [17.0, 40.6], [14.5, 42.0], [12.6, 43.4], [12.0, 45.0]]
+  gulf_of_california: [[31.2, -114.6], [29.0, -112.8], [27.0, -111.0], [24.5, -108.8], [23.0, -108.0]]
+  aland:            [[57.5, 19.0], [59.0, 19.3], [60.5, 19.6], [62.0, 20.3]]
+  persian_gulf:     [[29.8, 48.6], [28.0, 50.3], [26.5, 52.5], [26.2, 55.0]]
+  dover:            [[49.6, -1.5], [50.6, 0.5], [51.1, 1.5], [51.8, 2.4]]
+  north_channel:    [[54.6, -5.2], [55.3, -5.8], [56.0, -6.6]]
+  st_georges:       [[52.0, -6.0], [52.6, -5.3], [53.3, -4.9]]
+  danish_straits:   [[57.9, 8.0], [57.7, 10.8], [56.5, 11.8], [55.6, 12.7], [54.9, 13.8]]
+  messina:          [[38.0, 15.4], [38.3, 15.65]]
+  bonifacio:        [[41.35, 9.2]]
+  otranto:          [[40.4, 18.9], [40.2, 19.3]]
+  bab_el_mandeb:    [[13.4, 42.5], [12.6, 43.4], [12.0, 44.0]]
+  hormuz:           [[26.6, 56.0], [26.2, 56.8], [25.6, 57.2]]
+  palk:             [[9.3, 79.4], [9.8, 79.9]]
+  malacca:          [[6.0, 98.5], [4.0, 99.8], [2.5, 101.4], [1.3, 103.6]]
+  sunda:            [[-5.9, 105.7], [-6.2, 105.9]]
+  bali:             [[-8.4, 114.4]]
+  torres:           [[-10.0, 141.5], [-10.3, 142.4], [-10.6, 143.2]]
+  bass:             [[-39.5, 145.0], [-40.0, 146.5]]
+  cook:             [[-41.0, 174.4], [-41.4, 174.6]]
+  taiwan:           [[24.5, 119.8], [23.3, 119.6]]
+  korea:            [[34.0, 128.6], [34.6, 129.4]]
+  tsugaru:          [[41.5, 140.4], [41.6, 141.0]]
+  kanmon:           [[33.8, 130.8], [33.5, 132.0]]
+  la_perouse:       [[45.7, 141.7], [45.6, 142.2]]
+  tatar:            [[50.5, 140.6], [51.5, 141.4], [52.3, 141.5]]
+  bering:           [[64.5, -169.4], [65.8, -169.0], [66.8, -169.0]]
+  hudson:           [[62.0, -72.0], [61.0, -67.0]]
+  belle_isle:       [[51.5, -56.6], [51.8, -56.0]]
+  florida:          [[24.2, -81.0], [23.6, -80.0]]
+  yucatan:          [[21.6, -86.2]]
+  magellan:         [[-53.0, -70.0], [-52.6, -69.0]]
+  oresund_kattegat: [[57.2, 11.3]]
+
+# Water bodies that stay lakes although they are cut off from the ocean (other
+# cut-off seas within two tiles of the ocean get a channel, e.g. the Gulf of Bothnia).
+lakes:
+  caspian:  [42.0, 50.5]
+  aral:     [45.0, 60.0]
+  dead_sea: [31.5, 35.5]
+  balkhash: [46.5, 74.5]
+
+# Isthmuses and the spines of long islands and peninsulas: the cells along each
+# line become land, so the shape survives the coarse grid.
+land_bridges:
+  honshu:        [[34.0, 131.5], [34.8, 135.5], [35.6, 138.5], [37.5, 140.2], [40.5, 140.9]]
+  great_britain: [[50.8, -3.5], [52.5, -1.5], [54.5, -2.5], [57.0, -4.0]]
+  italy:         [[45.3, 10.0], [43.5, 11.5], [41.8, 13.5], [40.6, 15.8], [39.0, 16.4]]
+  cuba:          [[22.4, -83.5], [22.5, -80.0], [21.0, -76.5]]
+  java:          [[-6.8, 106.5], [-7.3, 110.5], [-7.8, 113.5]]
+  sumatra:       [[4.5, 96.8], [1.0, 100.0], [-2.5, 103.0], [-4.5, 104.5]]
+  new_zealand:   [[-36.5, 174.5], [-39.0, 175.8], [-42.5, 172.5], [-45.0, 169.5]]
+  florida:       [[30.0, -82.5], [27.5, -81.3]]
+  korea:         [[38.5, 126.8], [36.0, 127.8]]
+  baja:          [[31.0, -115.8], [28.5, -113.5], [25.5, -111.5]]
+  panama:  [[9.0, -79.4], [8.7, -80.6], [8.9, -82.0], [9.6, -83.4], [10.6, -84.6], [11.9, -86.0]]
+  suez:    [[31.0, 32.3], [30.0, 32.5]]
+  corinth: [[37.95, 22.95]]
+  kra:     [[10.5, 99.0], [8.5, 99.5], [6.8, 100.4]]
+  sinai:   [[29.5, 33.8]]
+
+# Natural wonders at their real places. The first point is the wonder itself,
+# the following ones extend chains (size > 1 in the wonder's info.yaml).
+natural_wonders:
+  everest:            [[27.99, 86.93], [28.6, 84.0]]
+  fuji:               [[35.36, 138.73]]
+  kilimanjaro:        [[-3.07, 37.35]]
+  grand_canyon:       [[36.1, -112.1], [36.4, -112.9], [36.0, -111.3]]
+  great_barrier_reef: [[-18.3, 147.7], [-16.0, 146.0], [-21.0, 151.0]]
+  amazon:             [[-3.5, -62.0], [-4.0, -66.0], [-2.5, -58.0]]
+  baikal:             [[53.5, 108.2], [52.0, 105.9]]
+  dead_sea:           [[31.5, 35.5]]
+  siwa_oasis:         [[29.2, 25.5]]
+  uluru:              [[-25.35, 131.04]]
+  valley_of_geysers:  [[54.43, 160.14]]
+  victoria_falls:     [[-17.92, 25.86]]
+  mariana_trench:     [[11.35, 142.2], [13.5, 145.0], [9.0, 140.0]]
+
+# Active volcanoes (freq: chance of an eruption per turn in percent, power 1..3).
+volcanoes:
+  - { name: Etna,              at: [37.75, 14.99],   freq: 3, power: 2 }
+  - { name: Vesuvius,          at: [40.82, 14.43],   freq: 2, power: 3 }
+  - { name: Hekla,             at: [63.98, -19.67],  freq: 2, power: 2 }
+  - { name: Thera,             at: [36.40, 25.40],   freq: 1, power: 3 }
+  - { name: Ararat,            at: [39.70, 44.30],   freq: 1, power: 1 }
+  - { name: Damavand,          at: [35.95, 52.11],   freq: 1, power: 1 }
+  - { name: Krakatoa,          at: [-6.10, 105.42],  freq: 2, power: 3 }
+  - { name: Tambora,           at: [-8.25, 118.0],   freq: 1, power: 3 }
+  - { name: Merapi,            at: [-7.54, 110.45],  freq: 3, power: 2 }
+  - { name: Pinatubo,          at: [15.13, 120.35],  freq: 1, power: 3 }
+  - { name: Mayon,             at: [13.26, 123.69],  freq: 3, power: 2 }
+  - { name: Klyuchevskaya,     at: [56.06, 160.64],  freq: 3, power: 2 }
+  - { name: Kilauea,           at: [19.42, -155.29], freq: 4, power: 1 }
+  - { name: Mount St. Helens,  at: [46.20, -122.18], freq: 1, power: 2 }
+  - { name: Popocatepetl,      at: [19.02, -98.62],  freq: 2, power: 2 }
+  - { name: Cotopaxi,          at: [-0.68, -78.44],  freq: 2, power: 2 }
+  - { name: Villarrica,        at: [-39.42, -71.93], freq: 2, power: 1 }
+  - { name: Nyiragongo,        at: [-1.52, 29.25],   freq: 2, power: 2 }
+  - { name: Erta Ale,          at: [13.60, 40.67],   freq: 2, power: 1 }
+  - { name: Mount Cameroon,    at: [4.20, 9.17],     freq: 1, power: 1 }
+  - { name: Erebus,            at: [-77.53, 167.17], freq: 1, power: 1 }
+  - { name: Taal,              at: [14.00, 120.99],  freq: 1, power: 2 }
+  - { name: Ruapehu,           at: [-39.28, 175.57], freq: 2, power: 1 }
+  - { name: Sakurajima,        at: [31.58, 130.66],  freq: 3, power: 1 }
+  - { name: Katla,             at: [63.63, -19.05],  freq: 1, power: 2 }
+
+oases:
+  - { name: Kharga,    at: [25.45, 30.55] }
+  - { name: Dakhla,    at: [25.50, 29.00] }
+  - { name: Kufra,     at: [24.20, 23.30] }
+  - { name: Ghadames,  at: [30.13, 9.50] }
+  - { name: Tafilalt,  at: [31.30, -4.30] }
+  - { name: Tozeur,    at: [33.92, 8.13] }
+  - { name: Bilma,     at: [18.69, 12.92] }
+  - { name: Al-Ahsa,   at: [25.40, 49.60] }
+  - { name: Tayma,     at: [27.63, 38.55] }
+  - { name: Palmyra,   at: [34.55, 38.27] }
+  - { name: Turpan,    at: [42.95, 89.18] }
+  - { name: Dunhuang,  at: [40.14, 94.66] }
+  - { name: Kashgar,   at: [39.47, 75.99] }
+  - { name: Merv,      at: [37.66, 62.19] }
+  - { name: Ica,       at: [-14.09, -75.76] }
+  - { name: Alice Springs, at: [-23.70, 133.88] }
+
+canyons:
+  - { name: Fish River Canyon, at: [-27.6, 17.6] }
+  - { name: Copper Canyon,     at: [27.5, -107.8] }
+  - { name: Charyn Canyon,     at: [43.35, 79.08] }
+
+# Big wetlands: land cells within km of the point become swamp (not hills or mountains).
+swamps:
+  - { name: Sudd,                 at: [7.5, 30.5],    km: 250 }
+  - { name: Pantanal,             at: [-17.5, -57.0], km: 250 }
+  - { name: Okavango,             at: [-19.3, 22.8],  km: 120 }
+  - { name: Congo swamps,         at: [0.5, 17.5],    km: 250 }
+  - { name: Vasyugan Swamp,       at: [57.0, 78.0],   km: 300 }
+  - { name: Pripet Marshes,       at: [52.0, 27.0],   km: 180 }
+  - { name: Everglades,           at: [25.9, -80.9],  km: 100 }
+  - { name: Mesopotamian Marshes, at: [31.0, 47.0],   km: 100 }
+  - { name: Sundarbans,           at: [21.9, 89.2],   km: 100 }
+  - { name: Hudson Bay Lowlands,  at: [53.5, -84.0],  km: 250 }
+  - { name: Inner Niger Delta,    at: [14.8, -4.5],   km: 120 }
+  - { name: Llanos de Moxos,      at: [-14.0, -65.0], km: 200 }
+  - { name: Mackenzie Delta,      at: [68.5, -134.5], km: 120 }
+  - { name: Western Siberian Plain north, at: [63.0, 72.0], km: 250 }
+
+# Big river mouths that fan out into a delta.
+deltas:
+  - { name: Nile,        at: [31.4, 31.0] }
+  - { name: Ganges,      at: [22.0, 90.0] }
+  - { name: Mekong,      at: [9.8, 106.4] }
+  - { name: Mississippi, at: [29.2, -89.4] }
+  - { name: Niger,       at: [4.8, 6.0] }
+  - { name: Danube,      at: [45.2, 29.6] }
+  - { name: Volga,       at: [46.0, 48.5] }
+  - { name: Indus,       at: [24.0, 67.5] }
+  - { name: Yellow River, at: [37.7, 119.1] }
+  - { name: Yangtze,     at: [31.4, 121.6] }
+  - { name: Irrawaddy,   at: [16.0, 95.0] }
+  - { name: Lena,        at: [72.7, 127.0] }
+  - { name: Rhine,       at: [51.9, 4.2] }
+  - { name: Po,          at: [44.95, 12.4] }
+  - { name: Orinoco,     at: [8.6, -61.5] }
+  - { name: Amazon,      at: [-0.5, -50.0] }
+  - { name: Pearl River, at: [22.3, 113.6] }
+  - { name: Tigris-Euphrates, at: [30.0, 48.5] }
+
+# Start positions: where each civilization's state historically formed. The
+# first place is used when it keeps start_distance from the others; on smaller
+# maps a crowded civilization moves to its next historical center.
+civilizations:
+  egyptians:  [[29.85, 31.25, Memphis], [25.70, 32.65, Thebes]]
+  greeks:     [[37.98, 23.73, Athens], [37.07, 22.43, Sparta], [40.64, 22.94, Thessaloniki]]
+  chinese:    [[34.62, 112.45, Luoyang], [34.27, 108.90, Xi'an], [36.10, 114.35, Anyang]]
+  indians:    [[25.60, 85.10, Pataliputra], [28.61, 77.21, Delhi], [30.63, 72.87, Harappa]]
+  romans:     [[41.90, 12.50, Rome], [43.77, 11.25, Florence]]
+  mongols:    [[47.20, 102.80, Karakorum], [47.92, 106.92, Ulaanbaatar]]
+  japanese:   [[34.68, 135.80, Nara], [35.01, 135.77, Kyoto], [35.68, 139.69, Edo]]
+  arabs:      [[24.47, 39.61, Medina], [21.42, 39.83, Mecca], [33.51, 36.29, Damascus]]
+  aztecs:     [[19.43, -99.13, Tenochtitlan], [19.69, -98.84, Teotihuacan]]
+  english:    [[51.51, -0.13, London], [51.06, -1.31, Winchester], [53.96, -1.08, York]]
+  french:     [[48.86, 2.35, Paris], [47.39, 0.69, Tours], [45.76, 4.83, Lyon]]
+  spanish:    [[39.86, -4.02, Toledo], [42.34, -3.70, Burgos], [40.42, -3.70, Madrid], [37.39, -5.98, Seville]]
+  germans:    [[52.13, 11.62, Magdeburg], [50.78, 6.08, Aachen], [52.52, 13.40, Berlin], [48.14, 11.58, Munich]]
+  russians:   [[55.75, 37.62, Moscow], [58.52, 31.27, Novgorod], [56.13, 40.41, Vladimir], [50.45, 30.52, Kiev]]
+  zulus:      [[-28.30, 31.42, Ulundi], [-29.60, 30.38, Pietermaritzburg]]
+  americans:  [[39.95, -75.17, Philadelphia], [37.21, -76.78, Jamestown], [42.36, -71.06, Boston]]
+  brazilians: [[-22.91, -43.17, Rio de Janeiro], [-12.97, -38.50, Salvador], [-23.55, -46.63, Sao Paulo]]
+  incas:      [[-13.53, -71.97, Cusco], [-12.05, -77.04, Lima], [-0.18, -78.47, Quito]]
+  polynesians: [[-17.53, -149.57, Tahiti], [19.70, -155.08, Hawaii], [-36.85, 174.76, Auckland], [-13.83, -171.76, Samoa]]
+
+# Deposits and crops at their real places: n tiles (medium map; scaled by the
+# size's resource_scale) on fitting terrain within km of the point.
+resources:
+  oil:
+    - { name: Persian Gulf,       at: [27.0, 49.5],   km: 700, n: 3 }
+    - { name: Mesopotamia,        at: [35.5, 44.0],   km: 400, n: 1 }
+    - { name: Baku,               at: [40.4, 49.9],   km: 300, n: 1 }
+    - { name: West Siberia,       at: [61.0, 74.0],   km: 700, n: 2 }
+    - { name: Volga-Ural,         at: [54.5, 53.0],   km: 400, n: 1 }
+    - { name: Texas and Oklahoma, at: [32.0, -100.0], km: 600, n: 2 }
+    - { name: Gulf Coast,         at: [29.8, -93.0],  km: 400, n: 1 }
+    - { name: Alaska North Slope, at: [70.2, -149.0], km: 400, n: 1 }
+    - { name: Alberta,            at: [57.0, -112.0], km: 500, n: 1 }
+    - { name: Maracaibo,          at: [9.8, -71.5],   km: 400, n: 1 }
+    - { name: Libya,              at: [28.5, 19.5],   km: 500, n: 1 }
+    - { name: Algeria,            at: [31.5, 6.0],    km: 500, n: 1 }
+    - { name: Niger Delta,        at: [5.0, 6.5],     km: 300, n: 1 }
+    - { name: Angola,             at: [-7.0, 13.0],   km: 300, n: 1 }
+    - { name: Sumatra,            at: [1.0, 101.5],   km: 400, n: 1 }
+    - { name: Daqing,             at: [46.6, 125.0],  km: 400, n: 1 }
+    - { name: Mexico,             at: [19.0, -94.0],  km: 400, n: 1 }
+    - { name: North Sea,          at: [57.5, 2.0],    km: 400, n: 1 }
+  coal:
+    - { name: Appalachia,   at: [38.5, -81.0],  km: 400, n: 2 }
+    - { name: Powder River, at: [44.0, -105.5], km: 400, n: 1 }
+    - { name: Britain,      at: [53.5, -1.5],   km: 300, n: 1 }
+    - { name: Ruhr,         at: [51.5, 7.2],    km: 250, n: 1 }
+    - { name: Silesia,      at: [50.3, 18.8],   km: 250, n: 1 }
+    - { name: Donbas,       at: [48.0, 38.0],   km: 300, n: 1 }
+    - { name: Kuzbass,      at: [54.0, 87.0],   km: 400, n: 1 }
+    - { name: Shanxi,       at: [37.5, 112.5],  km: 400, n: 2 }
+    - { name: Jharia,       at: [23.8, 86.4],   km: 300, n: 1 }
+    - { name: Bowen Basin,  at: [-22.0, 148.0], km: 400, n: 1 }
+    - { name: Hunter Valley, at: [-32.5, 151.0], km: 250, n: 1 }
+    - { name: Highveld,     at: [-26.0, 29.0],  km: 300, n: 1 }
+    - { name: Karaganda,    at: [49.8, 73.1],   km: 300, n: 1 }
+    - { name: Yakutia,      at: [56.7, 124.7],  km: 400, n: 1 }
+  iron:
+    - { name: Pilbara,      at: [-22.5, 118.0], km: 400, n: 2 }
+    - { name: Minas Gerais, at: [-20.0, -44.0], km: 400, n: 1 }
+    - { name: Carajas,      at: [-6.0, -50.3],  km: 400, n: 1 }
+    - { name: Kiruna,       at: [67.85, 20.2],  km: 300, n: 1 }
+    - { name: Lorraine,     at: [49.2, 6.0],    km: 250, n: 1 }
+    - { name: Kryvyi Rih,   at: [47.9, 33.4],   km: 300, n: 1 }
+    - { name: Kursk,        at: [51.5, 37.0],   km: 300, n: 1 }
+    - { name: Magnitogorsk, at: [53.4, 59.0],   km: 300, n: 1 }
+    - { name: Mesabi,       at: [47.5, -92.5],  km: 300, n: 1 }
+    - { name: Labrador,     at: [53.0, -66.9],  km: 400, n: 1 }
+    - { name: Anshan,       at: [41.1, 123.0],  km: 300, n: 1 }
+    - { name: Hamersley north India, at: [22.0, 85.5], km: 300, n: 1 }
+    - { name: Hittite Anatolia, at: [39.5, 37.0], km: 400, n: 1 }
+    - { name: Noricum,      at: [47.5, 14.5],   km: 250, n: 1 }
+    - { name: Meroe,        at: [16.9, 33.7],   km: 300, n: 1 }
+  copper:
+    - { name: Atacama,         at: [-23.0, -69.0],  km: 400, n: 2 }
+    - { name: Central Africa Copperbelt, at: [-12.5, 27.5], km: 400, n: 1 }
+    - { name: Arizona,         at: [33.0, -111.0],  km: 300, n: 1 }
+    - { name: Bingham Utah,    at: [40.5, -112.1],  km: 300, n: 1 }
+    - { name: Cyprus,          at: [35.0, 33.0],    km: 150, n: 1 }
+    - { name: Timna Sinai,     at: [29.8, 35.0],    km: 200, n: 1 }
+    - { name: Urals,           at: [57.0, 60.0],    km: 400, n: 1 }
+    - { name: Peru,            at: [-15.0, -73.0],  km: 400, n: 1 }
+    - { name: Montana Butte,   at: [46.0, -112.5],  km: 300, n: 1 }
+    - { name: Norilsk,         at: [69.3, 88.2],    km: 300, n: 1 }
+    - { name: Rio Tinto,       at: [37.7, -6.6],    km: 200, n: 1 }
+    - { name: Oman Magan,      at: [24.0, 56.5],    km: 250, n: 1 }
+    - { name: Mongolia Oyu Tolgoi, at: [43.0, 106.9], km: 300, n: 1 }
+    - { name: Lake Superior,   at: [47.0, -88.5],   km: 250, n: 1 }
+  gold:
+    - { name: Witwatersrand,   at: [-26.2, 28.0],   km: 400, n: 1 }
+    - { name: Nubia,           at: [21.0, 34.0],    km: 400, n: 1 }
+    - { name: California,      at: [38.5, -120.5],  km: 300, n: 1 }
+    - { name: Klondike,        at: [64.0, -139.4],  km: 400, n: 1 }
+    - { name: Victoria Ballarat, at: [-37.5, 143.8], km: 300, n: 1 }
+    - { name: Kalgoorlie,      at: [-30.7, 121.5],  km: 300, n: 1 }
+    - { name: Kolyma,          at: [62.5, 150.0],   km: 500, n: 1 }
+    - { name: Gold Coast,      at: [6.5, -2.0],     km: 300, n: 1 }
+    - { name: Mali Bambuk,     at: [13.0, -11.0],   km: 300, n: 1 }
+    - { name: Lydia Pactolus,  at: [38.5, 28.0],    km: 250, n: 1 }
+    - { name: Andes Potosi,    at: [-19.6, -65.7],  km: 400, n: 1 }
+    - { name: Transylvania,    at: [46.2, 23.0],    km: 200, n: 1 }
+    - { name: Minas Gerais,    at: [-20.4, -43.5],  km: 300, n: 1 }
+  aluminum:
+    - { name: Guinea,    at: [11.0, -13.5],  km: 300, n: 1 }
+    - { name: Jamaica,   at: [18.1, -77.3],  km: 150, n: 1 }
+    - { name: Weipa,     at: [-12.7, 141.9], km: 300, n: 1 }
+    - { name: Para,      at: [-2.5, -52.0],  km: 400, n: 1 }
+    - { name: Suriname,  at: [5.0, -55.5],   km: 250, n: 1 }
+    - { name: Darling Range, at: [-32.5, 116.2], km: 250, n: 1 }
+    - { name: Urals bauxite, at: [59.6, 60.2], km: 300, n: 1 }
+    - { name: Odisha,    at: [19.0, 83.0],   km: 300, n: 1 }
+  uranium:
+    - { name: Athabasca,   at: [57.5, -106.0], km: 400, n: 1 }
+    - { name: Kazakhstan,  at: [44.0, 68.0],   km: 500, n: 1 }
+    - { name: Olympic Dam, at: [-30.4, 136.9], km: 300, n: 1 }
+    - { name: Arlit,       at: [18.7, 7.3],    km: 300, n: 1 }
+    - { name: Namibia,     at: [-22.5, 15.0],  km: 300, n: 1 }
+    - { name: Shinkolobwe, at: [-11.0, 26.6],  km: 300, n: 1 }
+    - { name: Colorado Plateau, at: [37.5, -109.5], km: 300, n: 1 }
+    - { name: Ore Mountains, at: [50.4, 12.9], km: 200, n: 1 }
+    - { name: Krasnokamensk, at: [50.1, 118.0], km: 300, n: 1 }
+  quartz:                          # high-purity quartz and silica sand (silicon wafers, core/industry.gd)
+    - { name: Spruce Pine,   at: [35.9, -82.1],  km: 400, n: 1 }
+    - { name: Ouachita Mountains, at: [34.5, -93.5], km: 300, n: 1 }
+    - { name: Minas Gerais,  at: [-18.5, -44.0], km: 500, n: 2 }
+    - { name: Kyshtym,       at: [55.7, 60.5],   km: 300, n: 1 }
+    - { name: Donghai,       at: [34.5, 118.8],  km: 300, n: 1 }
+    - { name: Nordland,      at: [67.5, 15.5],   km: 300, n: 1 }
+    - { name: Madagascar,    at: [-19.5, 47.0],  km: 400, n: 1 }
+    - { name: Western Australia silica, at: [-31.0, 116.5], km: 400, n: 1 }
+    - { name: Rajasthan,     at: [26.0, 74.0],   km: 400, n: 1 }
+    - { name: Egyptian desert, at: [27.0, 31.5], km: 400, n: 1 }
+    - { name: Saxony,        at: [50.8, 13.0],   km: 300, n: 1 }
+  niter:
+    - { name: Atacama saltpeter, at: [-21.0, -69.7], km: 300, n: 2 }
+    - { name: Bihar,        at: [25.8, 85.5],   km: 300, n: 1 }
+    - { name: Bengal,       at: [24.0, 88.0],   km: 300, n: 1 }
+    - { name: Sichuan,      at: [30.5, 104.0],  km: 300, n: 1 }
+    - { name: Nile valley,  at: [27.0, 31.0],   km: 300, n: 1 }
+    - { name: Kentucky caves, at: [37.2, -86.1], km: 300, n: 1 }
+  horses:
+    - { name: Pontic steppe,   at: [47.5, 38.0],  km: 500, n: 2 }
+    - { name: Kazakh steppe,   at: [49.0, 64.0],  km: 600, n: 2 }
+    - { name: Mongolian steppe, at: [46.5, 104.0], km: 600, n: 2 }
+    - { name: Arabia Najd,     at: [25.0, 44.0],  km: 400, n: 1 }
+    - { name: Andalusia,       at: [37.5, -5.0],  km: 250, n: 1 }
+    - { name: Ferghana,        at: [40.6, 71.5],  km: 250, n: 1 }
+    - { name: Anatolia Cappadocia, at: [38.7, 34.8], km: 300, n: 1 }
+    - { name: Pannonia,        at: [47.0, 19.5],  km: 250, n: 1 }
+    - { name: Great Plains mustangs, at: [41.0, -101.0], km: 600, n: 1 }
+    - { name: Pampas,          at: [-36.0, -61.0], km: 500, n: 1 }
+    - { name: Nisaean plain,   at: [34.5, 48.0],  km: 300, n: 1 }
+    - { name: Sahel,           at: [13.5, 3.0],   km: 600, n: 1 }
+  wheat:
+    - { name: Fertile Crescent,  at: [36.5, 39.5],   km: 400, n: 2 }
+    - { name: Nile valley,       at: [27.5, 31.0],   km: 300, n: 1 }
+    - { name: Ukraine,           at: [49.0, 33.0],   km: 400, n: 2 }
+    - { name: Great Plains,      at: [39.0, -98.0],  km: 600, n: 2 }
+    - { name: Canadian Prairies, at: [51.5, -106.0], km: 500, n: 1 }
+    - { name: Punjab,            at: [30.5, 75.0],   km: 300, n: 1 }
+    - { name: North China Plain, at: [36.0, 116.0],  km: 400, n: 2 }
+    - { name: Paris Basin,       at: [48.5, 2.5],    km: 250, n: 1 }
+    - { name: Pampas,            at: [-34.0, -62.0], km: 400, n: 1 }
+    - { name: Murray-Darling,    at: [-34.5, 146.0], km: 400, n: 1 }
+    - { name: Sicily,            at: [37.5, 14.0],   km: 150, n: 1 }
+    - { name: Anatolia,          at: [38.5, 33.0],   km: 300, n: 1 }
+    - { name: Volga region,      at: [52.0, 46.0],   km: 400, n: 1 }
+    - { name: Mesopotamia,       at: [33.0, 44.5],   km: 300, n: 1 }
+  sheep:
+    - { name: England,       at: [52.5, -1.5],    km: 300, n: 1 }
+    - { name: Castile Mesta, at: [40.0, -4.5],    km: 300, n: 1 }
+    - { name: Australia,     at: [-33.0, 146.0],  km: 600, n: 2 }
+    - { name: New Zealand,   at: [-44.0, 170.5],  km: 400, n: 1 }
+    - { name: Patagonia,     at: [-46.0, -69.0],  km: 500, n: 1 }
+    - { name: Anatolia,      at: [39.0, 35.0],    km: 400, n: 1 }
+    - { name: Mongolia,      at: [46.0, 100.0],   km: 600, n: 1 }
+    - { name: Andes alpaca,  at: [-15.0, -70.5],  km: 400, n: 1 }
+    - { name: Zagros,        at: [34.0, 47.5],    km: 300, n: 1 }
+    - { name: Karoo,         at: [-32.0, 23.0],   km: 400, n: 1 }
+    - { name: Scotland,      at: [57.0, -4.0],    km: 200, n: 1 }
+  fish:
+    - { name: Grand Banks,       at: [46.0, -51.0],   km: 500, n: 2 }
+    - { name: North Sea,         at: [56.0, 3.0],     km: 400, n: 2 }
+    - { name: Norway,            at: [66.0, 11.0],    km: 400, n: 1 }
+    - { name: Humboldt Current,  at: [-12.0, -78.0],  km: 600, n: 2 }
+    - { name: Benguela,          at: [-24.0, 13.5],   km: 500, n: 1 }
+    - { name: Bering Sea,        at: [57.0, -170.0],  km: 600, n: 2 }
+    - { name: Sea of Okhotsk,    at: [55.0, 148.0],   km: 600, n: 1 }
+    - { name: Japan,             at: [38.0, 142.0],   km: 400, n: 1 }
+    - { name: Iceland,           at: [64.0, -22.0],   km: 300, n: 1 }
+    - { name: Gulf of Maine,     at: [43.0, -68.0],   km: 300, n: 1 }
+    - { name: Canary Current,    at: [24.0, -17.0],   km: 400, n: 1 }
+    - { name: Bay of Biscay,     at: [45.5, -3.0],    km: 300, n: 1 }
+    - { name: South China Sea,   at: [15.0, 112.0],   km: 600, n: 1 }
+    - { name: Gulf of Thailand,  at: [10.0, 102.0],   km: 300, n: 1 }
+    - { name: Pacific Northwest, at: [50.0, -128.0],  km: 400, n: 1 }
+    - { name: Caspian sturgeon,  at: [44.0, 50.0],    km: 400, n: 1 }
+  game:
+    - { name: Siberian taiga,  at: [60.0, 100.0],  km: 1200, n: 2 }
+    - { name: Canadian forest, at: [55.0, -95.0],  km: 1200, n: 2 }
+    - { name: Serengeti,       at: [-2.5, 35.0],   km: 400, n: 1 }
+    - { name: Eastern woodlands, at: [40.0, -82.0], km: 600, n: 1 }
+  furs:
+    - { name: Siberia,     at: [60.0, 110.0],  km: 1200, n: 3 }
+    - { name: Canada,      at: [56.0, -100.0], km: 1200, n: 2 }
+    - { name: Novgorod lands, at: [62.0, 40.0], km: 600, n: 1 }
+    - { name: Alaska,      at: [64.0, -152.0], km: 500, n: 1 }
+    - { name: Scandinavia, at: [65.0, 20.0],   km: 400, n: 1 }
+  salt:
+    - { name: Taoudenni,    at: [22.7, -4.0],   km: 400, n: 1 }
+    - { name: Wieliczka,    at: [50.0, 20.0],   km: 250, n: 1 }
+    - { name: Hallstatt,    at: [47.6, 13.6],   km: 250, n: 1 }
+    - { name: Danakil,      at: [14.2, 40.3],   km: 300, n: 1 }
+    - { name: Uyuni,        at: [-20.1, -67.5], km: 300, n: 1 }
+    - { name: Cheshire,     at: [53.2, -2.5],   km: 200, n: 1 }
+    - { name: Sichuan Zigong, at: [29.4, 104.8], km: 300, n: 1 }
+    - { name: Baskunchak,   at: [48.2, 46.9],   km: 300, n: 1 }
+    - { name: Great Salt Lake, at: [41.0, -113.0], km: 300, n: 1 }
+    - { name: Lake Eyre,    at: [-28.5, 137.0], km: 300, n: 1 }
+  marble:
+    - { name: Carrara,  at: [44.08, 10.1],  km: 200, n: 1 }
+    - { name: Attica Pentelicus, at: [38.1, 23.9], km: 200, n: 1 }
+    - { name: Proconnesus, at: [40.6, 27.6], km: 200, n: 1 }
+    - { name: Makrana,  at: [27.04, 74.7],  km: 250, n: 1 }
+    - { name: Vermont,  at: [43.6, -73.0],  km: 250, n: 1 }
+    - { name: Macael Andalusia, at: [37.3, -2.3], km: 200, n: 1 }
+    - { name: Egypt alabaster, at: [27.6, 31.0], km: 250, n: 1 }
+  stone:
+    - { name: Aswan granite, at: [24.1, 32.9],   km: 250, n: 1 }
+    - { name: Giza,          at: [29.98, 31.13], km: 150, n: 1 }
+    - { name: Cuzco,         at: [-13.5, -72.0], km: 300, n: 1 }
+    - { name: Petra,         at: [30.33, 35.44], km: 200, n: 1 }
+    - { name: Great Zimbabwe, at: [-20.27, 30.93], km: 250, n: 1 }
+    - { name: Angkor laterite, at: [13.4, 103.9], km: 250, n: 1 }
+    - { name: Rocky Mountains granite, at: [39.0, -105.5], km: 400, n: 1 }
+    - { name: Yorkshire,     at: [54.0, -1.7],   km: 200, n: 1 }
+    - { name: Dekkan basalt, at: [19.0, 75.0],   km: 400, n: 1 }
+  gems:
+    - { name: Mogok rubies,      at: [22.9, 96.5],   km: 300, n: 1 }
+    - { name: Sri Lanka sapphires, at: [6.7, 80.4],  km: 200, n: 1 }
+    - { name: Golconda diamonds, at: [16.5, 80.3],   km: 400, n: 1 }
+    - { name: Minas Gerais,      at: [-17.0, -43.0], km: 500, n: 1 }
+    - { name: Colombian emeralds, at: [5.6, -73.8],  km: 300, n: 1 }
+    - { name: Kimberley,         at: [-28.7, 24.8],  km: 400, n: 1 }
+    - { name: Congo diamonds,    at: [-6.5, 23.5],   km: 400, n: 1 }
+    - { name: Borneo,            at: [-1.5, 114.0],  km: 500, n: 1 }
+    - { name: Sierra Leone,      at: [8.5, -11.0],   km: 300, n: 1 }
+  diamonds:                        # kimberlite pipes and alluvial fields
+    - { name: Kimberley,         at: [-28.7, 24.8],  km: 400, n: 1 }
+    - { name: Jwaneng Botswana,  at: [-24.6, 24.7],  km: 400, n: 1 }
+    - { name: Mirny Yakutia,     at: [62.5, 114.0],  km: 500, n: 1 }
+    - { name: Arkhangelsk,       at: [65.0, 44.0],   km: 300, n: 1 }
+    - { name: Kasai Congo,       at: [-6.1, 23.6],   km: 400, n: 1 }
+    - { name: Catoca Angola,     at: [-9.4, 20.3],   km: 300, n: 1 }
+    - { name: Argyle Kimberley,  at: [-16.7, 128.4], km: 300, n: 1 }
+    - { name: Northwest Territories, at: [64.7, -110.6], km: 400, n: 1 }
+  lithium:                         # brine salt flats and hard-rock spodumene
+    - { name: Salar de Atacama,  at: [-23.5, -68.2], km: 300, n: 1 }
+    - { name: Salar de Uyuni,    at: [-20.2, -67.5], km: 300, n: 1 }
+    - { name: Hombre Muerto,     at: [-25.4, -67.0], km: 300, n: 1 }
+    - { name: Greenbushes,       at: [-33.9, 116.1], km: 300, n: 1 }
+    - { name: Pilbara lithium,   at: [-21.0, 118.5], km: 400, n: 1 }
+    - { name: Qinghai salt lakes, at: [37.0, 95.0],  km: 400, n: 1 }
+    - { name: Nevada Clayton Valley, at: [37.8, -117.6], km: 300, n: 1 }
+    - { name: Bikita Zimbabwe,   at: [-20.1, 31.6],  km: 300, n: 1 }
+  pearls:                          # pearl oyster beds
+    - { name: Persian Gulf Bahrain, at: [26.2, 50.6], km: 300, n: 1 }
+    - { name: Gulf of Mannar,    at: [8.8, 79.0],    km: 300, n: 1 }
+    - { name: Red Sea,           at: [20.0, 39.0],   km: 400, n: 1 }
+    - { name: Broome,            at: [-18.0, 122.0], km: 300, n: 1 }
+    - { name: Ago Bay Japan,     at: [34.3, 136.8],  km: 300, n: 1 }
+    - { name: Tuamotu,           at: [-17.0, -144.0], km: 500, n: 1 }
+    - { name: Gulf of California, at: [24.5, -110.5], km: 300, n: 1 }
+    - { name: Venezuela Margarita, at: [11.0, -64.0], km: 300, n: 1 }
+  silk:
+    - { name: Yangtze delta,  at: [30.5, 120.0],  km: 300, n: 2 }
+    - { name: Sichuan,        at: [30.6, 104.0],  km: 300, n: 1 }
+    - { name: Bengal,         at: [24.0, 88.5],   km: 300, n: 1 }
+    - { name: Bursa,          at: [40.2, 29.1],   km: 200, n: 1 }
+    - { name: Lyon,           at: [45.8, 4.8],    km: 200, n: 1 }
+    - { name: Japan,          at: [36.0, 138.0],  km: 300, n: 1 }
+    - { name: Ferghana,       at: [40.5, 71.8],   km: 250, n: 1 }
+    - { name: Lombardy,       at: [45.6, 9.5],    km: 200, n: 1 }
+  spices:
+    - { name: Moluccas,   at: [-1.0, 127.5],  km: 400, n: 2 }
+    - { name: Malabar,    at: [10.5, 76.0],   km: 300, n: 2 }
+    - { name: Ceylon,     at: [7.5, 80.7],    km: 200, n: 1 }
+    - { name: Zanzibar,   at: [-6.0, 39.3],   km: 250, n: 1 }
+    - { name: Java,       at: [-7.5, 110.0],  km: 400, n: 1 }
+    - { name: Banda,      at: [-4.5, 129.9],  km: 300, n: 1 }
+    - { name: Madagascar vanilla, at: [-14.5, 49.5], km: 300, n: 1 }
+    - { name: Grenada,    at: [12.1, -61.7],  km: 300, n: 1 }
+    - { name: Sumatra pepper, at: [4.0, 96.5], km: 300, n: 1 }
+  tea:
+    - { name: Yunnan,      at: [23.5, 100.5],  km: 300, n: 1 }
+    - { name: Fujian,      at: [26.0, 118.0],  km: 300, n: 1 }
+    - { name: Zhejiang,    at: [29.5, 119.5],  km: 250, n: 1 }
+    - { name: Assam,       at: [26.5, 94.0],   km: 300, n: 1 }
+    - { name: Darjeeling,  at: [27.0, 88.3],   km: 200, n: 1 }
+    - { name: Ceylon,      at: [7.0, 80.8],    km: 200, n: 1 }
+    - { name: Uji Japan,   at: [34.9, 135.8],  km: 200, n: 1 }
+    - { name: Kenya highlands, at: [-0.4, 35.3], km: 300, n: 1 }
+  coffee:
+    - { name: Ethiopia Kaffa, at: [7.3, 36.2],   km: 300, n: 1 }
+    - { name: Yemen Mocha,    at: [14.5, 44.0],  km: 300, n: 1 }
+    - { name: Brazil Sao Paulo, at: [-21.5, -47.0], km: 400, n: 2 }
+    - { name: Colombia,       at: [5.0, -75.5],  km: 300, n: 1 }
+    - { name: Java,           at: [-7.2, 110.5], km: 300, n: 1 }
+    - { name: Central America, at: [14.5, -90.0], km: 400, n: 1 }
+    - { name: Kenya,          at: [-0.5, 37.0],  km: 300, n: 1 }
+    - { name: Vietnam highlands, at: [12.7, 108.0], km: 300, n: 1 }
+  sugar:
+    - { name: Caribbean,   at: [18.5, -72.0],  km: 600, n: 2 }
+    - { name: Pernambuco,  at: [-8.0, -35.5],  km: 400, n: 1 }
+    - { name: Bengal,      at: [23.5, 88.0],   km: 300, n: 1 }
+    - { name: Java,        at: [-7.0, 112.0],  km: 300, n: 1 }
+    - { name: Louisiana,   at: [30.0, -91.5],  km: 250, n: 1 }
+    - { name: Queensland,  at: [-20.0, 148.0], km: 400, n: 1 }
+    - { name: Mauritius and Natal, at: [-29.0, 31.0], km: 300, n: 1 }
+    - { name: Guangdong,   at: [22.5, 112.0],  km: 300, n: 1 }
+    - { name: Fiji,        at: [-17.7, 178.0], km: 300, n: 1 }
+  cotton:
+    - { name: Nile,        at: [30.0, 31.0],   km: 300, n: 1 }
+    - { name: Gujarat and Indus, at: [23.5, 71.0], km: 400, n: 2 }
+    - { name: American South, at: [33.0, -89.0], km: 500, n: 2 }
+    - { name: Uzbekistan,  at: [40.5, 66.0],   km: 400, n: 1 }
+    - { name: Deccan,      at: [19.5, 77.0],   km: 400, n: 1 }
+    - { name: Xinjiang,    at: [41.0, 82.0],   km: 400, n: 1 }
+    - { name: Peru coast,  at: [-8.0, -79.0],  km: 300, n: 1 }
+    - { name: Sudan Gezira, at: [14.4, 33.0],  km: 300, n: 1 }
+  tobacco:
+    - { name: Virginia,  at: [37.5, -78.5],  km: 300, n: 2 }
+    - { name: Cuba,      at: [22.4, -83.7],  km: 300, n: 1 }
+    - { name: Kentucky,  at: [37.8, -85.0],  km: 300, n: 1 }
+    - { name: Macedonia and Thrace, at: [41.2, 24.5], km: 250, n: 1 }
+    - { name: Sumatra Deli, at: [3.6, 98.7], km: 250, n: 1 }
+    - { name: Brazil Bahia, at: [-12.5, -39.0], km: 300, n: 1 }
+    - { name: Zimbabwe,  at: [-17.8, 31.0],  km: 300, n: 1 }
+  bananas:
+    - { name: New Guinea,     at: [-6.0, 145.0],  km: 400, n: 1 }
+    - { name: Malaya,         at: [4.0, 102.0],   km: 300, n: 1 }
+    - { name: Central America, at: [15.5, -87.5], km: 400, n: 2 }
+    - { name: Ecuador,        at: [-2.0, -79.8],  km: 300, n: 1 }
+    - { name: Uganda,         at: [0.5, 32.5],    km: 300, n: 1 }
+    - { name: Philippines,    at: [8.0, 125.0],   km: 400, n: 1 }
+    - { name: Caribbean,      at: [18.0, -77.0],  km: 400, n: 1 }
+    - { name: South India,    at: [10.0, 77.5],   km: 300, n: 1 }
+  olives:
+    - { name: Andalusia, at: [37.6, -4.5],   km: 250, n: 1 }
+    - { name: Apulia,    at: [41.0, 16.5],   km: 200, n: 1 }
+    - { name: Attica,    at: [38.0, 23.0],   km: 250, n: 1 }
+    - { name: Crete,     at: [35.2, 24.9],   km: 150, n: 1 }
+    - { name: Levant,    at: [32.5, 35.3],   km: 250, n: 1 }
+    - { name: Tunisia,   at: [35.5, 10.5],   km: 250, n: 1 }
+    - { name: Provence,  at: [43.8, 5.5],    km: 200, n: 1 }
+    - { name: Ionia,     at: [38.3, 27.5],   km: 200, n: 1 }
+    - { name: Morocco,   at: [32.0, -7.0],   km: 250, n: 1 }
+  grapes:
+    - { name: Bordeaux,  at: [44.8, -0.5],   km: 200, n: 1 }
+    - { name: Burgundy and Champagne, at: [48.0, 4.5], km: 250, n: 1 }
+    - { name: Tuscany,   at: [43.4, 11.2],   km: 200, n: 1 }
+    - { name: Rioja,     at: [42.5, -2.5],   km: 200, n: 1 }
+    - { name: Rhine and Mosel, at: [50.0, 7.5], km: 200, n: 1 }
+    - { name: Georgia,   at: [41.8, 45.0],   km: 250, n: 1 }
+    - { name: Shiraz,    at: [29.6, 52.5],   km: 300, n: 1 }
+    - { name: California, at: [38.4, -122.4], km: 250, n: 1 }
+    - { name: Cape Winelands, at: [-33.8, 19.0], km: 250, n: 1 }
+    - { name: Mendoza,   at: [-33.0, -68.5], km: 300, n: 1 }
+    - { name: Barossa,   at: [-34.5, 139.0], km: 250, n: 1 }
+    - { name: Douro,     at: [41.2, -7.5],   km: 200, n: 1 }
+    - { name: Tokaj,     at: [48.1, 21.4],   km: 200, n: 1 }
+    - { name: Crimea,    at: [44.7, 34.3],   km: 200, n: 1 }
+  rubber:
+    - { name: Amazon,  at: [-4.0, -62.0],   km: 900, n: 2 }
+    - { name: Congo,   at: [0.0, 22.0],     km: 700, n: 1 }
+    - { name: Malaya,  at: [3.5, 101.8],    km: 300, n: 1 }
+    - { name: Sumatra, at: [0.0, 102.0],    km: 400, n: 1 }
+    - { name: Liberia, at: [6.5, -9.5],     km: 300, n: 1 }
+    - { name: Indochina, at: [11.5, 106.5], km: 300, n: 1 }
+    - { name: Ceylon,  at: [6.8, 80.2],     km: 150, n: 1 }
+
+# Common deposits and wildlife spread everywhere they fit, at this chance per
+# fitting tile (deterministic per place, so every size agrees). Regions lists
+# limit a resource to some continents: [lat_min, lat_max, lon_min, lon_max].
+fill:
+  fish:  { terrain: [shallow_sea], near_land: true, chance: 0.07 }
+  game:  { terrain: [forest, taiga, tundra], chance: 0.04 }
+  wheat: { terrain: [grassland, plains, steppe], temp: [4, 22], humidity: [35, 75], chance: 0.025 }
+  sheep: { terrain: [hills], temp: [-2, 22], chance: 0.04 }
+  stone: { terrain: [hills, plains, desert], chance: 0.012 }
+  iron:  { terrain: [hills, mountains], chance: 0.03 }
+  copper: { terrain: [hills, mountains], chance: 0.02 }
+  coal:  { terrain: [hills, taiga], temp: [-10, 18], chance: 0.012 }
+  horses:
+    terrain: [steppe, plains]
+    humidity: [10, 55]
+    chance: 0.03
+    regions: [[10, 60, -20, 135]]   # the Old World steppes, where horses were tamed

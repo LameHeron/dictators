@@ -1,0 +1,12 @@
+# units: Transport
+order: 185
+name: {en: Transport, ru: Транспорт}
+glyph: Tp
+domain: sea
+cost: 50
+attack: 0
+defense: 3
+moves: 5
+cargo: 8
+requires_tech: industrialization
+requires_resource: [coal]

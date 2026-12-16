@@ -1,0 +1,5 @@
+# resources: Microchips
+order: 131
+name: {en: Microchips, ru: Микрочипы}
+kind: manufactured
+color: '#3a9a5a'

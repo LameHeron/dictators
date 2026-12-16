@@ -1,0 +1,6 @@
+# techs: Mining
+order: 236
+name: {en: Mining, ru: Горное дело}
+era: classical
+cost: 110
+requires: [iron_working, geology]

@@ -1,0 +1,14 @@
+# units: Minas Geraes
+order: 196
+name: {en: "Minas Geraes", ru: "Минас-Жерайс"}
+glyph: Mg
+domain: sea
+cost: 120
+attack: 13
+defense: 13
+moves: 4
+requires_resource: [iron, coal]
+requires_tech: steel
+obsoleted_by: missile_cruiser
+unique_to: brazilians
+replaces: battleship

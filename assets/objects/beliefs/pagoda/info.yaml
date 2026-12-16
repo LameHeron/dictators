@@ -1,0 +1,7 @@
+# beliefs: Pagoda
+order: 200
+name: {en: Pagoda, ru: Пагода}
+kind: worship
+effects:
+- {kind: content, value: 1}
+- {kind: yield_flat, yield: faith, value: 1}

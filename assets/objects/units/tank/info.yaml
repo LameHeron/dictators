@@ -1,0 +1,12 @@
+# units: Tank
+order: 150
+name: {en: Tank, ru: Танк}
+glyph: Tk
+domain: land
+cost: 80
+attack: 10
+defense: 5
+moves: 3
+requires_tech: automobile
+requires_resource: [oil, rubber]
+obsoleted_by: modern_armor

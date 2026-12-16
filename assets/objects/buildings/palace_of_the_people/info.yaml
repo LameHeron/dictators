@@ -1,0 +1,14 @@
+# buildings: Palace of the People
+order: 255
+name: {en: Palace of the People, ru: Дворец народа}
+district: city_center
+cost: 600
+upkeep: 12
+tourism: 2
+requires_tech: mass_production
+megaproject: {sites: [capital]}
+effects:
+- {kind: yield_flat, yield: culture, value: 6}
+- {kind: content, value: 3}
+- {kind: support, value: 10}
+- {kind: support, value: 3, scope: player}

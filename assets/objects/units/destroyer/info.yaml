@@ -1,0 +1,12 @@
+# units: Destroyer
+order: 190
+name: {en: Destroyer, ru: Эсминец}
+glyph: De
+domain: sea
+cost: 60
+attack: 4
+defense: 4
+moves: 8
+requires_tech: combustion
+requires_resource: [oil]
+obsoleted_by: missile_cruiser

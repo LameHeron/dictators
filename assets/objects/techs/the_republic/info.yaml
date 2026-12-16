@@ -1,0 +1,6 @@
+# techs: The Republic
+order: 250
+name: {en: The Republic, ru: Республика}
+era: medieval
+cost: 160
+requires: [code_of_laws, literacy]

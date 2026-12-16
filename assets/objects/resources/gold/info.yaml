@@ -1,0 +1,15 @@
+# resources: Gold
+order: 70
+name: {en: Gold, ru: Золото}
+kind: luxury
+terrain: [mountains, canyon]
+bonus: {trade: 6}
+frequency: 1
+color: '#ffd700'
+deposit:
+  renewable: false
+  depth: {min: 0, max: 3}
+  depth_weights: [25, 35, 25, 15]
+  amount: {min: 20, max: 200}
+  extract_tech: {"1": bronze_working, "2": mining, "3": seismology}
+  needs_quarry: 2                  # deep deposits need a deep quarry on the tile

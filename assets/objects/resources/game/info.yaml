@@ -1,0 +1,9 @@
+# resources: Game
+order: 30
+name: {en: Game, ru: Дичь}
+kind: bonus
+terrain: [forest, tundra, taiga]
+bonus: {food: 2}
+frequency: 2
+color: '#c47a3a'
+deposit: {renewable: true, depth: {min: 0, max: 0}}

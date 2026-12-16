@@ -1,0 +1,12 @@
+# governments: Democracy
+order: 50
+name: {en: Democracy, ru: Демократия}
+requires_tech: democracy
+max_rate: 90
+policy_slots: {military: 1, economic: 2, diplomatic: 2, wildcard: 1}   # civic cards this government can hold
+effects:
+- {kind: tile_yield, yield: trade, value: 1, min: 1}
+- {kind: corruption_pct, value: 0}
+- {kind: free_upkeep, value: 0}
+- {kind: war_unhappiness, value: 2}
+- {kind: yield_pct, yield: gold, value: 10}

@@ -1,0 +1,16 @@
+# eras: Ancient Era
+order: 10
+name: {en: Ancient Era, ru: Древний мир}
+start_year: -4000
+color: "#c9a45c"
+# Highlights listed on the new era screen.
+features:
+  - {en: "Cities lay out their first districts: campus, holy site, encampment, harbor.", ru: "Города закладывают первые районы: кампус, святилище, лагерь, гавань."}
+  - {en: "The first wonders of the world: the Pyramids, Stonehenge, the Colossus.", ru: "Первые чудеса света: пирамиды, Стоунхендж, Колосс."}
+  - {en: "Bronze and iron arm the first armies: phalanxes, archers, chariots.", ru: "Бронза и железо вооружают первые армии: фаланги, лучников, колесницы."}
+  - {en: "Shrines and temples gather faith for a pantheon.", ru: "Святилища и храмы копят веру для пантеона."}
+# Moving parts of scene.png (scene pixels, speeds in pixels per second).
+scene_anim:
+  - {kind: glint, rect: [0, 89, 240, 7], count: 10, color: "#a8d0f8"}
+  - {kind: move, sprite: boat, x: 44, y: 79, speed: 3, bob: 1}
+  - {kind: move, sprite: cloud, x: 64, y: 10, speed: 1.5}

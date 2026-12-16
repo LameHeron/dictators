@@ -1,0 +1,14 @@
+# buildings: Microchip Fab
+order: 120
+name: {en: Microchip Fab, ru: Фабрика микрочипов}
+district: industrial
+cost: 240
+upkeep: 5
+requires_tech: integrated_circuits
+requires_building: factory
+requires_resource: [silicon_wafers]
+power: -4
+produces_resource: microchips
+specialists: {engineer: 1}
+effects:
+- {kind: yield_pct, yield: science, value: 5}

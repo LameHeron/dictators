@@ -1,0 +1,14 @@
+# improvements: Road
+order: 10
+name: {en: Dirt road, ru: Грунтовая дорога}
+layer: road
+key: R
+build_turns: 2
+terrain: [grassland, plains, desert, oasis, tundra, forest, jungle, swamp, hills, mountains, arctic, steppe, taiga, palm_grove, canyon, volcano]
+bonus:
+  grassland: {trade: 1}
+  plains: {trade: 1}
+  steppe: {trade: 1}
+  desert: {trade: 1}
+move_cost: 4                     # twelfths of a move point (1/3)
+color: '#8a6a3a'

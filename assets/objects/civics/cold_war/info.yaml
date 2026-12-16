@@ -1,0 +1,13 @@
+# civics: Cold War
+order: 170
+name: {en: Cold War, ru: Холодная война}
+era: atomic
+cost: 950
+requires: [mobilization, suffrage]
+effects:
+- {kind: unit_strength_pct, stat: defense, value: 10}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: military
+  name: {en: "Military Research", ru: "Военные исследования"}
+  effects:
+  - {kind: yield_pct, yield: science, value: 10}

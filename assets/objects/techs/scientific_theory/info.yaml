@@ -1,0 +1,8 @@
+# techs: Scientific Theory
+order: 342
+name: {en: Scientific Theory, ru: Научная теория}
+era: renaissance
+cost: 330
+requires: [theory_of_gravity, printing_press]
+effects:
+- {kind: yield_pct, yield: science, value: 10}

@@ -1,0 +1,16 @@
+# units: P-51 Mustang
+order: 650
+name: {en: P-51 Mustang, ru: P-51 «Мустанг»}
+glyph: Mu
+domain: air
+cost: 60
+attack: 6
+defense: 4
+moves: 12
+fuel: 1
+abilities: [intercept]
+requires_tech: flight
+obsoleted_by: jet_fighter
+requires_resource: [oil, rubber]
+unique_to: americans
+replaces: fighter

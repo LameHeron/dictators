@@ -1,0 +1,6 @@
+# techs: Nanotechnology
+order: 542
+name: {en: Nanotechnology, ru: Нанотехнологии}
+era: future
+cost: 3000
+requires: [robotics, superconductors]

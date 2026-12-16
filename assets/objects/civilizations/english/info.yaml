@@ -1,0 +1,14 @@
+# civilizations: English
+order: 80
+name: {en: English, ru: Англичане}
+leader: {en: Elizabeth, ru: Елизавета}
+color: '#ff70c0'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [pottery]
+city_names: [London, Coventry, Birmingham, Dover, Nottingham, York, Liverpool, Brighton, Oxford, Reading, Exeter,
+  Cambridge]
+ability:
+  name: {en: 'Workshop of the World', ru: 'Мастерская мира'}
+  description: {en: 'Ships +1 move.', ru: 'Корабли +1 ход.'}
+  effects:
+  - {kind: unit_moves, domain: sea, value: 1}

@@ -1,0 +1,11 @@
+# buildings: Bank
+order: 130
+name: {en: Bank, ru: Банк}
+district: commercial
+cost: 100
+upkeep: 2
+requires_tech: banking
+requires_building: marketplace
+specialists: {merchant: 1}
+effects:
+- {kind: yield_pct, yield: gold, value: 30}

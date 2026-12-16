@@ -1,0 +1,16 @@
+# resources: Lithium
+order: 121
+name: {en: Lithium, ru: Литий}
+kind: strategic
+terrain: [desert, mountains, hills, steppe]
+bonus: {shields: 1, gold: 1}
+frequency: 1
+color: '#c8f0e0'
+requires_tech: electronics        # batteries matter once electronics are known
+deposit:
+  renewable: false
+  depth: {min: 0, max: 3}
+  depth_weights: [25, 35, 25, 15]
+  extract_tech: {"3": seismology}   # very deep deposits need Seismology
+  amount: {min: 80, max: 400}
+  needs_quarry: 2                  # deep deposits need a deep quarry on the tile

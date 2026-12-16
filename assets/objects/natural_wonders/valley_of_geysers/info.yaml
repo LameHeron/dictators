@@ -1,0 +1,10 @@
+# natural_wonders: Valley of Geysers
+order: 110
+name: {en: Valley of Geysers, ru: Долина гейзеров}
+color: '#a0d0e0'
+size: 1
+terrain: [tundra, taiga, hills]
+near_terrain: [volcano, snow_mountains, mountains]
+yields: {science: 2, gold: 1}
+discover: {science: 30}   # for the first to see it
+sprite_kind: geysers

@@ -1,0 +1,11 @@
+# improvements: Divert river
+order: 64
+name: {en: Divert river, ru: Отвести русло}
+layer: terraform
+terraform: divert
+key: V
+build_turns: 10
+requires_tech: industrialization
+requires_river: true
+terrain: [grassland, plains, desert, tundra, steppe, hills, forest, jungle, taiga, swamp, oasis]
+color: '#2a6ac0'

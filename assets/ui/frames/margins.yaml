@@ -1,0 +1,16 @@
+# 9-slice margins in pixels of the saved PNGs (written by tools/gen_ui.py)
+bar_bg: 4
+button: 6
+button_disabled: 6
+button_hover: 6
+button_pressed: 6
+button_primary: 6
+button_primary_hover: 6
+button_primary_pressed: 6
+card: 6
+card_hover: 6
+card_selected: 6
+dialog: 12
+gold: 14
+panel: 6
+ribbon: 10

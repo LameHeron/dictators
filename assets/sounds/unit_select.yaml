@@ -1,0 +1,5 @@
+# Unit selected: two quick plucked notes.
+volume: 0.45
+voices:
+  - instrument: pluck
+    notes: [ { note: E5, ms: 60 }, { note: A5, ms: 120 } ]

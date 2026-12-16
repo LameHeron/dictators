@@ -1,0 +1,14 @@
+# buildings: Panama Canal
+order: 384
+name: {en: "Panama Canal", ru: "Панамский канал"}
+district: city_center
+cost: 600
+upkeep: 0
+wonder: true
+tile: {coastal: true, terrain: [jungle, grassland, swamp, plains], zones: [tropical]}   # where the wonder stands (own tile)
+sprite_kind: wall
+tourism: 2
+requires_tech: replaceable_parts
+effects:
+- {kind: unit_moves, domain: sea, value: 2, scope: player}
+- {kind: yield_flat, yield: gold, value: 6}

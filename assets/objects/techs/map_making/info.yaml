@@ -1,0 +1,6 @@
+# techs: Map Making
+order: 100
+name: {en: Map Making, ru: Картография}
+era: ancient
+cost: 50
+requires: [alphabet]

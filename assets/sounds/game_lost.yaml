@@ -1,0 +1,7 @@
+# Defeat: slow minor descent.
+volume: 0.5
+voices:
+  - instrument: organ
+    notes: [ { note: A4, ms: 400 }, { note: G4, ms: 400 }, { note: F4, ms: 400 }, { note: E4, ms: 1000 } ]
+  - instrument: bass
+    notes: [ { note: A2, ms: 800 }, { note: D2, ms: 400 }, { note: E2, ms: 1000 } ]

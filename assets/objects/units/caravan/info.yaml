@@ -1,0 +1,11 @@
+# units: Caravan
+order: 30
+name: {en: Caravan, ru: Караван}
+glyph: Ca
+domain: land
+cost: 40
+attack: 0
+defense: 1
+moves: 1
+abilities: [trade_route]
+requires_tech: trade

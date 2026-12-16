@@ -1,0 +1,9 @@
+# Medieval era theme: a modal chant on the organ, original, early-90s FM style.
+volume: 0.45
+voices:
+  - instrument: organ
+    notes: [ { note: E5, ms: 340 }, { note: F5, ms: 340 }, { note: E5, ms: 340 }, { note: C5, ms: 340 }, { note: B4, ms: 340 }, { note: C5, ms: 340 }, { note: E5, ms: 340 }, { note: E5, ms: 680 }, { note: D5, ms: 340 }, { note: F5, ms: 340 }, { note: D5, ms: 340 }, { note: E5, ms: 340 }, { note: E5, ms: 340 }, { note: G5, ms: 340 }, { note: G5, ms: 340 }, { note: A5, ms: 680 }, { note: B5, ms: 340 }, { note: C6, ms: 340 }, { note: B5, ms: 340 }, { note: A5, ms: 340 }, { note: F5, ms: 340 }, { note: G5, ms: 340 }, { note: F5, ms: 340 }, { note: F5, ms: 680 }, { note: G5, ms: 340 }, { note: B5, ms: 340 }, { note: D6, ms: 340 }, { note: C6, ms: 340 }, { note: B5, ms: 340 }, { note: D6, ms: 340 }, { note: F6, ms: 340 }, { note: D6, ms: 680 }, { note: D5, ms: 1360 } ]
+  - instrument: organ
+    notes: [ { note: D4, ms: 1360 }, { note: G4, ms: 1360 }, { note: A4, ms: 1360 }, { note: D4, ms: 1360 }, { note: B4, ms: 1360 }, { note: G4, ms: 1360 }, { note: A4, ms: 1360 }, { note: D4, ms: 1360 }, { note: D4, ms: 1360 } ]
+  - instrument: bass
+    notes: [ { note: D3, ms: 680 }, { note: A3, ms: 680 }, { note: G3, ms: 680 }, { note: D4, ms: 680 }, { note: A3, ms: 680 }, { note: E4, ms: 680 }, { note: D3, ms: 680 }, { note: A3, ms: 680 }, { note: B3, ms: 680 }, { note: F4, ms: 680 }, { note: G3, ms: 680 }, { note: D4, ms: 680 }, { note: A3, ms: 680 }, { note: E4, ms: 680 }, { note: D3, ms: 680 }, { note: A3, ms: 680 }, { note: D3, ms: 1360 } ]

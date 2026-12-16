@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "great_people.schema.json",
+  "title": "Great people: one object",
+  "type": "object",
+  "required": [
+    "name",
+    "type",
+    "era"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "order": {
+      "type": "integer"
+    },
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "type": {
+      "enum": [
+        "scientist",
+        "engineer",
+        "general",
+        "prophet",
+        "artist"
+      ]
+    },
+    "era": {
+      "$ref": "common.schema.json#/$defs/id"
+    }
+  }
+}

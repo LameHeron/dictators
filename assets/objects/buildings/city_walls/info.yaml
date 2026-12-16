@@ -1,0 +1,9 @@
+# buildings: City Walls
+order: 40
+name: {en: City Walls, ru: Городские стены}
+district: city_center
+cost: 60
+upkeep: 0
+requires_tech: masonry
+effects:
+- {kind: city_defense_pct, value: 100}

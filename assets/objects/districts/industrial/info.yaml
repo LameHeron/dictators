@@ -1,0 +1,14 @@
+# districts: Industrial Zone
+order: 40
+name: {en: Industrial Zone, ru: Промышленная зона}
+glyph: In
+color: '#ff9040'
+cost: 60
+requires_tech: bronze_working
+terrain: [grassland, plains, desert, tundra, hills, steppe, palm_grove]
+yields: {shields: 2}
+adjacency:
+- {match: terrain, id: hills, yield: shields, amount: 1, per: 2}
+- {match: resource, id: coal, yield: shields, amount: 2}
+- {match: any_district, yield: shields, amount: 1, per: 2}
+specialists: {engineer: 1}

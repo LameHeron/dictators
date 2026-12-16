@@ -1,0 +1,14 @@
+# terrain: Volcano
+order: 125
+name: {en: Volcano, ru: Вулкан}
+domain: land
+yields: {food: 0, shields: 2, trade: 0}
+move_cost: 3
+defense: 100
+elevation: 2
+pattern: mountains
+color: '#5a3a30'
+neighbor_bonus: {food: 1}    # ash makes the land around it fertile
+blend_priority: 56            # higher spreads a ragged edge onto lower neighbors
+features: {kind: decal, sprites: 1}   # drawn over the seamless ground (feature_<i>.png)
+soil: volcanic

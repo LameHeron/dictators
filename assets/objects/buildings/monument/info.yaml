@@ -1,0 +1,9 @@
+# buildings: Monument
+order: 20
+name: {en: Monument, ru: Монумент}
+district: city_center
+cost: 30
+upkeep: 0
+effects:
+- {kind: support, value: 5}
+- {kind: yield_flat, yield: culture, value: 2}

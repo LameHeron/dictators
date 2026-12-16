@@ -1,0 +1,14 @@
+# buildings: Taj Mahal
+order: 341
+name: {en: "Taj Mahal", ru: "Тадж-Махал"}
+district: city_center
+cost: 450
+upkeep: 0
+wonder: true
+tourism: 2
+tile: {river: true, terrain: [grassland, plains, desert, steppe], zones: [subtropical, tropical]}   # where the wonder stands (own tile)
+sprite_kind: dome
+requires_tech: economics
+effects:
+- {kind: content, value: 1, scope: player}
+- {kind: yield_flat, yield: culture, value: 3}

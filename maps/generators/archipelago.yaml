@@ -1,0 +1,26 @@
+# Map generator preset: many small islands.
+name: { en: Archipelago, ru: Архипелаг }
+width: 100
+height: 60
+wrap_x: true
+land_ratio: 0.24
+continents: 14
+noise_frequency: 0.07
+noise_octaves: 3
+mountain_ratio: 0.05
+hill_ratio: 0.12
+forest_ratio: 0.2
+rivers_per_1000: 2
+lakes_per_1000: 1         # lakes in low inland basins
+river_lake_chance: 0.5     # a river stuck in a basin ends in a lake
+streams_per_river_cell: 0.12  # mountain streams joining rivers
+delta_min_river: 6         # river cells upstream of a mouth needed for a delta
+delta_chance: 0.6          # big mouths on an open coast fan out into a delta
+oasis_chance: 0.05         # dry desert tiles that become oases
+snow_peak_ratio: 0.25      # the highest mountains are snow peaks (impassable)
+volcano_chance: 0.08       # other mountains that are volcanoes
+canyons_per_1000: 1.5      # gorges in dry lands near hills
+palm_chance: 0.35          # warm coastal grassland/plains that are palm groves
+deep_distance: 4           # tiles from land where the deep ocean begins
+resource_density: 0.1
+polar_rows: 1

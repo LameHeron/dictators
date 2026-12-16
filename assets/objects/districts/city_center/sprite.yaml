@@ -1,0 +1,9 @@
+# Written by tools/gen_sprites.py. Files listed here are regenerated;
+# remove a name to keep a hand-drawn replacement.
+generator: tools/gen_sprites.py
+files:
+  - city_1.png
+  - city_2.png
+  - city_3.png
+  - sprite.png
+  - walls.png

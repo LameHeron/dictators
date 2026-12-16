@@ -1,0 +1,6 @@
+# techs: The Wheel
+order: 80
+name: {en: The Wheel, ru: Колесо}
+era: ancient
+cost: 50
+requires: [horseback_riding]

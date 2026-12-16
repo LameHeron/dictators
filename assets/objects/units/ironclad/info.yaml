@@ -1,0 +1,12 @@
+# units: Ironclad
+order: 200
+name: {en: Ironclad, ru: Броненосец}
+glyph: Ic
+domain: sea
+cost: 60
+attack: 6
+defense: 4
+moves: 4
+requires_tech: steam_engine
+requires_resource: [iron, coal]
+obsoleted_by: destroyer

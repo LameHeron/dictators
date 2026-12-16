@@ -1,0 +1,10 @@
+# natural_wonders: Great Barrier Reef
+order: 70
+name: {en: Great Barrier Reef, ru: Большой Барьерный риф}
+color: '#40d0c0'
+size: 3
+terrain: [shallow_sea]
+latitude: [0.1, 0.5]
+yields: {food: 3, science: 2}
+discover: {science: 30}   # for the first to see it
+sprite_kind: reef

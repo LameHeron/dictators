@@ -1,0 +1,14 @@
+# civilizations: Indians
+order: 100
+name: {en: Indians, ru: Индийцы}
+leader: {en: Ashoka, ru: Ашока}
+color: '#ff8a2a'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [ceremonial_burial]
+city_names: [Delhi, Varanasi, Pataliputra, Agra, Madurai, Bombay, Calcutta, Ujjain, Kanchi, Mysore, Lahore, Hampi]
+ability:
+  name: {en: 'Dharma', ru: 'Дхарма'}
+  description: {en: '+1 content citizen in every city; +10% faith.', ru: '+1 довольный житель в каждом городе; +10% веры.'}
+  effects:
+  - {kind: content, value: 1}
+  - {kind: yield_pct, yield: faith, value: 10}

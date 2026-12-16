@@ -1,0 +1,5 @@
+# soils: Chernozem
+order: 10
+name: {en: Chernozem, ru: Чернозём}
+fertility: 85
+color: "#2c2218"

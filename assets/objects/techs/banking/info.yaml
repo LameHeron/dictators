@@ -1,0 +1,6 @@
+# techs: Banking
+order: 260
+name: {en: Banking, ru: Банковское дело}
+era: medieval
+cost: 200
+requires: [trade, the_republic]

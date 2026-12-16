@@ -1,0 +1,15 @@
+# improvements: Solar Plant
+order: 74
+name: {en: Solar Plant, ru: Солнечная электростанция (поле)}
+layer: power                  # stands among fields: a farm or mine may share the tile
+build_turns: 5
+requires_tech: renewable_energy
+requires_resource: [silicon_wafers]
+power: 3                      # energy for the owner's cities (see core/power_grid.gd)
+power_by_terrain: {desert: 5, steppe: 4}   # sunnier land gives more
+terrain: [desert, plains, steppe, grassland, tundra, hills]
+bonus:                        # panels shade a little of the harvest
+  plains: {food: -1}
+  grassland: {food: -1}
+  steppe: {food: -1}
+color: '#3050a0'

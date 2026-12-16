@@ -1,0 +1,244 @@
+# Infopedia concept articles: how the game works, in words.
+# Every object of assets/objects gets its own page automatically; these are the
+# pages about rules. "see" links other pages as "<type>/<id>" (concepts/<id> too).
+pedia:
+  concepts:
+    - id: controls
+      name: { en: Getting started, ru: Первые шаги }
+      text:
+        en: |
+          Left click selects a unit or opens a city; right click moves the unit or sets a route. Hex moves from the keyboard: Q E A D Z C or the numpad.
+          Space skips a unit, F fortifies, S sentries, B founds a city, R / I / M build a road, irrigation or a mine, U upgrades, W automates workers, N goes to the next unit.
+          The round button at the bottom right goes to what still needs you and ends the turn when nothing is left (Enter). Keys 1–6 switch the map modes. F1 opens this Infopedia; Esc closes any window.
+        ru: |
+          Левая кнопка мыши выбирает юнит или открывает город, правая — ведёт юнит или задаёт маршрут. Ходы по гексам с клавиатуры: Q E A D Z C или цифровой блок.
+          Пробел — пропустить юнит, F — укрепиться, S — дозор, B — основать город, R / I / M — дорога, орошение или шахта, U — улучшить юнит, W — авторабота рабочих, N — следующий юнит.
+          Круглая кнопка внизу справа ведёт к тому, что ждёт решения, а когда всё сделано — завершает ход (Enter). Клавиши 1–6 переключают режимы карты. F1 открывает Инфопедию, Esc закрывает любое окно.
+      see: [concepts/cities, units/settlers, units/workers]
+
+    - id: cities
+      name: { en: Cities and growth, ru: Города и рост }
+      text:
+        en: |
+          Settlers found a city at least 3 tiles from any other. The city works tiles up to 3 tiles away; each citizen eats 2 food, and the surplus fills the food box until the city grows.
+          Without housing buildings a city stops at 6 citizens. Borders widen with the city's culture. Shields build units, districts and buildings; gold can buy what is under way (twice the price if nothing was built yet).
+          Cold zones need more food to grow; tropical cities of size 8+ suffer disease until Medicine.
+        ru: |
+          Поселенцы основывают город не ближе 3 клеток от другого. Город обрабатывает клетки на расстоянии до 3; каждый житель съедает 2 еды, излишек копится в амбаре, пока город не вырастет.
+          Без жилых зданий город останавливается на 6 жителях. Границы расширяются с культурой города. Щиты строят юниты, районы и здания; золотом можно докупить начатое (вдвое дороже, если ещё ничего не построено).
+          В холодных зонах для роста нужно больше еды, тропические города от 8 жителей страдают от болезней до открытия медицины.
+      see: [concepts/districts, concepts/support, buildings/granary, buildings/aqueduct, units/settlers]
+
+    - id: districts
+      name: { en: Districts and specialists, ru: Районы и специалисты }
+      text:
+        en: |
+          A city grows over neighbouring tiles with districts: campus, industrial zone, commercial hub, holy site, theater, encampment, harbor, residential quarter and more. Each district stands on its own tile, gets adjacency bonuses from what is around it and holds the buildings of its kind.
+          Districts and their buildings open specialist slots: a citizen put there gives the specialist's yields instead of working a tile, and adds great people points of its kind.
+          Wonders of the world also take a tile of their own, which must fit their terrain and climate.
+        ru: |
+          Город разрастается на соседние клетки районами: научный, промышленный, торговый, святилище, театральный, военный лагерь, гавань, жилой квартал и другие. Каждый район стоит на своей клетке, получает бонусы соседства от окружения и вмещает здания своего вида.
+          Районы и их здания открывают места для специалистов: житель на таком месте даёт доход специалиста вместо работы на клетке и приносит очки великих людей своего вида.
+          Чудеса света тоже занимают отдельную клетку, подходящую им по местности и климату.
+      see: [districts/campus, districts/industrial, specialists/scientist, concepts/great_people]
+
+    - id: science
+      name: { en: Science and eras, ru: Наука и эпохи }
+      text:
+        en: |
+          Trade from tiles is split into science, luxury and tax by the rates of your government. Science researches technologies; each opens units, buildings, districts, improvements and further technologies.
+          A technology is up to 30% cheaper when civilizations you know already have it. Later eras cost more. History runs through nine eras; you enter an era with its first technology, and the top bar shows where you are.
+        ru: |
+          Торговля клеток делится на науку, роскошь и налоги по ставкам вашего правления. Наука изучает технологии; каждая открывает юниты, здания, районы, улучшения и следующие технологии.
+          Технология дешевле до 30%, если она уже есть у знакомых цивилизаций. Поздние эпохи дороже. История идёт через девять эпох; вы входите в эпоху с первой её технологией, верхняя панель показывает, где вы сейчас.
+      see: [concepts/civics, eras/ancient, techs/writing, buildings/library, districts/campus]
+
+    - id: civics
+      name: { en: Civics and government, ru: Цивики и правление }
+      text:
+        en: |
+          Culture researches civics, the second tree. Civics give lasting effects and open governments.
+          A government sets the highest tax, science or luxury rate, corruption, support of units and other effects. Changing it brings a short anarchy.
+        ru: |
+          Культура изучает цивики — второе дерево развития. Цивики дают постоянные эффекты и открывают формы правления.
+          Правление задаёт наибольшую ставку налогов, науки или роскоши, коррупцию, содержание юнитов и другие эффекты. Смена правления ведёт к короткой анархии.
+      see: [governments/despotism, governments/monarchy, governments/democracy, concepts/science]
+
+    - id: support
+      name: { en: Happiness and state support, ru: Счастье и поддержка государства }
+      text:
+        en: |
+          Four citizens of a city are content; every further one is unhappy, and a big empire makes one more unhappy for every 8 cities. Luxury (2 per content citizen), luxury resources, temples and other buildings help. A city with more unhappy than happy citizens falls into disorder.
+          Every city also has state support from 0 to 100, pulled by the culture and religion reaching it, its happiness, the state religion, the distance to the capital and the garrison. Below 60 it loses 10% of shields, science and gold, below 30 it loses 25% and stops growing, and after 5 turns below 10 it defects to the strongest foreign influence. Loyal cities (80+) give +1 culture.
+        ru: |
+          Четверо жителей города довольны, остальные недовольны, а большая империя добавляет ещё одного недовольного на каждые 8 городов. Помогают роскошь (2 на одного довольного), ресурсы роскоши, храмы и другие здания. Город, где недовольных больше, чем счастливых, охватывают беспорядки.
+          У каждого города есть поддержка государства от 0 до 100: её тянут культура и религия, доходящие до города, его счастье, государственная религия, расстояние до столицы и гарнизон. Ниже 60 город теряет 10% щитов, науки и золота, ниже 30 — 25% и перестаёт расти, а после 5 ходов ниже 10 переходит к самому сильному чужому влиянию. Верные города (80+) дают +1 культуры.
+      see: [buildings/temple, buildings/monument, resources/gems, concepts/religion]
+
+    - id: combat
+      name: { en: Combat, ru: Сражения }
+      text:
+        en: |
+          A unit attacks with its attack against the defender's defense, changed by terrain, rivers (+25%), fortifying (+50%), veterans (+50%), walls and other effects. Hovering the target shows the chance to win.
+          The loser is destroyed; outside a city every unit on the losing tile dies with it. A winner may become a veteran. Units upgrade along their line to the best unit you can field (U) on your own land for gold.
+          Many units need strategic resources: no iron, no legions; no horses, no cavalry.
+        ru: |
+          Юнит атакует своей атакой против защиты обороняющегося с поправками на местность, реки (+25%), укрепление (+50%), ветеранство (+50%), стены и другие эффекты. Наведите курсор на цель, чтобы увидеть шанс победы.
+          Проигравший погибает; вне города вместе с ним гибнут все юниты на его клетке. Победитель может стать ветераном. Юниты улучшаются по своей линии до лучшего доступного вам (U) на своей земле за золото.
+          Многим юнитам нужны стратегические ресурсы: без железа нет легионов, без лошадей — конницы.
+      see: [units/warriors, units/legion, buildings/city_walls, resources/iron, resources/horses]
+
+    - id: movement
+      name: { en: Movement and terrain, ru: Передвижение и местность }
+      text:
+        en: |
+          Each terrain costs move points to enter and gives a defense bonus. Roads cut the cost to a third; crossing a river without a bridge costs an extra point. Units on hills and mountains see further.
+          Ships carry land units; aircraft fly over any terrain but must end their turn in a city, on an airfield or on a carrier. In peace military units need open borders to enter foreign land.
+        ru: |
+          Каждая местность стоит очков хода и даёт бонус к защите. Дорога снижает стоимость втрое; переход реки без моста стоит лишнее очко. С холмов и гор юниты видят дальше.
+          Корабли перевозят сухопутные юниты; самолёты летают над любой местностью, но заканчивают ход в городе, на аэродроме или авианосце. В мирное время военным юнитам нужны открытые границы, чтобы войти на чужую землю.
+      see: [terrain/hills, improvements/road, terrain/mountains, concepts/combat]
+
+    - id: resources
+      name: { en: Resources and trade, ru: Ресурсы и торговля }
+      text:
+        en: |
+          Resources are bonus, strategic or luxury. You hold one when a tile of your land has it, discovered and extractable; deposits lie at the surface, shallow (workers) or deep (geologists) and run out as they are worked.
+          Every luxury kind gives each city +1 content citizen, up to 4. Workers plant crops on plantations where terrain and climate fit, if they have a seedling.
+          Caravans and trade ships open trade routes: both cities earn gold every turn, and a route abroad shares luxuries. Strategic resources and luxuries can be traded in deals.
+        ru: |
+          Ресурсы бывают бонусными, стратегическими и роскошью. Ресурс ваш, если он есть на клетке вашей земли, разведан и доступен для добычи; залежи лежат на поверхности, неглубоко (рабочие) или глубоко (геологи) и истощаются при работе.
+          Каждый вид роскоши даёт каждому городу +1 довольного жителя, до 4. Рабочие сажают культуры на плантациях, где подходят местность и климат и есть саженец.
+          Караваны и торговые корабли открывают торговые пути: оба города получают золото каждый ход, а путь за границу делится роскошью. Стратегическими ресурсами и роскошью можно торговать в сделках.
+      see: [units/caravan, resources/iron, resources/oil, improvements/mine, concepts/microchips, concepts/diplomacy]
+
+    - id: microchips
+      name: { en: Microchips and manufactured resources, ru: Микрочипы и производимые ресурсы }
+      text:
+        en: |
+          Some resources are never found on the map: factories make them. Semiconductors reveal quartz deposits and allow the Silicon Wafer Plant, which turns quartz into silicon wafers. Integrated Circuits allow the Microchip Fab, which turns wafers into microchips. No wafers, no chips.
+          A plant works while you hold all its inputs, from your own land, your own plants, deals or pipelines; a city with enough energy makes twice as many units. The trade screen shows how much you make.
+          Microchips are a strategic resource like iron or oil: modern armor, drones, robots, ballistic missiles and ICBMs, stealth bombers, the Internet, the space race and other late wonders cannot be built without them. Wafers also go into solar panels. Both can be traded in deals.
+        ru: |
+          Некоторых ресурсов нет на карте: их делают заводы. Полупроводники открывают месторождения кварца и Завод кремниевых пластин, который превращает кварц в кремниевые пластины. Интегральные схемы открывают Фабрику микрочипов, которая делает из пластин микрочипы. Нет пластин — нет чипов.
+          Завод работает, пока у вас есть всё его сырьё: со своей земли, со своих заводов, по сделкам или по трубопроводам; город с достаточной энергией делает вдвое больше. Сколько вы производите, видно на экране торговли.
+          Микрочипы — стратегический ресурс, как железо или нефть: без них нельзя строить современные танки, дроны, роботов, баллистические ракеты и МБР, малозаметные бомбардировщики, Интернет, космическую программу и другие поздние чудеса. Пластины также нужны солнечным панелям. Обоими ресурсами можно торговать в сделках.
+      see: [resources/quartz, resources/silicon_wafers, resources/microchips, buildings/wafer_plant, buildings/chip_fab, techs/integrated_circuits]
+
+    - id: megaprojects
+      name: { en: Megaprojects and demolition, ru: Мегапроекты и снос зданий }
+      text:
+        en: |
+          A megaproject is a monumental building in the center of a city that matters: the capital, a science city (a campus with two or more buildings) or a culture city (a theater district with two or more buildings). Each one is built once per civilization, and a city holds at most two.
+          Megaprojects bring no gold, science or production. They raise culture, make citizens content and add state support, so the city stays loyal; the biggest ones steady every city of the country. In return they cost heavy gold upkeep every turn.
+          When the treasury runs dry, click a building in the city's list of districts and buildings to demolish it: the upkeep stops and a fifth of its cost comes back. Wonders and the palace cannot be torn down, and a building that another one needs goes last. Tearing down a megaproject costs the city 10 state support.
+        ru: |
+          Мегапроект — монументальное здание в центре значимого города: столицы, научного города (научный квартал с двумя и более зданиями) или культурного города (театральный район с двумя и более зданиями). Каждый строится один раз на цивилизацию, а в одном городе их не больше двух.
+          Мегапроекты не приносят золота, науки или производства. Они поднимают культуру, делают жителей довольными и добавляют господдержку, так что город остаётся лояльным; самые большие укрепляют все города страны. Зато каждый ход они требуют дорогого содержания.
+          Когда казна пустеет, щёлкните по зданию в списке районов и зданий города, чтобы снести его: содержание прекратится, вернётся пятая часть стоимости. Чудеса света и дворец не сносят, а здание, без которого не работает другое, сносится последним. Снос мегапроекта стоит городу 10 господдержки.
+      see: [buildings/triumphal_arch, buildings/academy_of_sciences, buildings/grand_opera, buildings/motherland_monument, buildings/palace_of_science, buildings/palace_of_the_people]
+
+    - id: geology
+      name: { en: Depths and geologists, ru: Недра и геологи }
+      text:
+        en: |
+          Deposits lie at four depths: on the surface (anyone sees them), shallow, deep and very deep. Workers, engineers and robot engineers only probe the shallow ground around them. A geologist (Geology) surveys every depth two tiles around it and, once built, goes surveying on its own: your land first, then unclaimed land.
+          Deep deposits of metals need Mining and a deep quarry; very deep ones need Seismology. The Kola Superdeep Borehole reveals every deposit on your land.
+        ru: |
+          Залежи лежат на четырёх глубинах: на поверхности (видны всем), неглубоко, глубоко и сверхглубоко. Рабочие, инженеры и роботы-инженеры прощупывают только неглубокие недра вокруг себя. Геолог (Геология) разведывает все глубины на две клетки вокруг и после постройки сам отправляется на разведку: сначала своей земли, потом ничейной.
+          Глубокие залежи металлов требуют Горного дела и глубокого карьера, сверхглубокие — Сейсмологии. Кольская сверхглубокая скважина раскрывает все залежи на вашей земле.
+      see: [units/geologist, units/workers, techs/geology, techs/seismology, improvements/deep_quarry, buildings/kola_borehole]
+
+    - id: climate
+      name: { en: Climate and the living map, ru: Климат и живая карта }
+      text:
+        en: |
+          Every tile has a temperature and humidity from latitude, relief, the sea and rivers. Zones: polar (cities need 50% more food), subarctic (20% more), temperate, subtropical and tropical.
+          The land lives: every terrain has a climate envelope and may drift into a neighbouring terrain when the climate leaves it (desert, steppe, plains, grassland, forest). Soils have fertility that farming wears out and rest restores.
+          Cities, industry, mines and felled forests warm the land; forests cool and moisten it. Emissions slowly warm the planet, and at +1 °C the sea starts to rise.
+        ru: |
+          У каждой клетки есть температура и влажность — от широты, рельефа, моря и рек. Зоны: полярная (городам нужно на 50% больше еды), субарктика (на 20%), умеренная, субтропики и тропики.
+          Земля живёт: у каждой местности свой климатический диапазон, и если климат выходит из него, клетка постепенно становится соседней местностью (пустыня, степь, равнина, луга, лес). У почв есть плодородие: земледелие его истощает, отдых восстанавливает.
+          Города, промышленность, шахты и вырубки нагревают землю, леса охлаждают и увлажняют. Выбросы медленно греют планету, и при +1 °C море начинает подниматься.
+      see: [soils/chernozem, terrain/forest, terrain/desert, buildings/flood_barrier, natural_wonders/everest]
+
+    - id: religion
+      name: { en: Religion, ru: Религия }
+      text:
+        en: |
+          Faith comes from holy sites, shrines, temples and priests. With 40 faith, or a great prophet, a civilization founds a religion and picks beliefs: founder beliefs for itself and follower beliefs for every city that follows it.
+          Religions spread from city to city within 6 tiles, strongest from the holy city. Faith can also buy buildings.
+        ru: |
+          Вера приходит от святилищ, алтарей, храмов и священников. Накопив 40 веры или с великим пророком, цивилизация основывает религию и выбирает верования: основателя — для себя и последователей — для каждого города этой веры.
+          Религии распространяются от города к городу в радиусе 6 клеток, сильнее всего — от святого города. За веру можно покупать здания.
+      see: [districts/holy_site, buildings/temple, beliefs/tithe, concepts/great_people, concepts/dogmas]
+
+    - id: dogmas
+      name: { en: Dogmas and religious units, ru: Догматы и религиозные юниты }
+      text:
+        en: |
+          A religion has six dogma slots that open one by one: founder and follower at its founding, then worship, enhancer, follower and enhancer. A slot opens with enough follower cities and faith, or at once when a prophet evangelizes. Each dogma can belong to one religion only: once a religion takes it, it is gone for all others, so the race for the best dogmas starts early.
+          Worship dogmas help every city of the faith; enhancer dogmas help the founder: stronger missionaries, wider spread, more uses for religious units, stronger armies.
+          Faith buys missionaries (spread your state religion to a city they stand in or next to), inquisitors (remove other religions from your cities and halve foreign pressure while they stay) and prophets (spread the religion you founded with double strength or open a dogma slot).
+        ru: |
+          У религии шесть слотов догматов, они открываются по очереди: основателя и последователей — при основании, затем культа, усиления, последователей и усиления. Слот открывается, когда хватает городов-последователей и веры, или сразу, если пророк проповедует догмат. Каждый догмат принадлежит только одной религии: заняв его, религия отнимает его у всех остальных, поэтому гонка за лучшими догматами начинается рано.
+          Догматы культа помогают каждому городу веры, догматы усиления — основателю: сильнее проповедники, шире распространение, больше применений у религиозных юнитов, сильнее армии.
+          За веру покупаются проповедники (несут государственную религию в город, в котором или рядом с которым стоят), инквизиторы (изгоняют чужие религии из ваших городов и вдвое ослабляют чужое давление, пока стоят там) и пророки (распространяют основанную вами религию с двойной силой или открывают слот догмата).
+      see: [units/missionary, units/inquisitor, units/prophet, beliefs/pagoda, beliefs/missionary_zeal, concepts/religion]
+
+    - id: policies
+      name: { en: Policy cards and taxation, ru: Карточки политик и налоги }
+      text:
+        en: |
+          A form of government is a set of policy slots: military, economic, diplomatic and wildcard. Every civic you adopt unlocks a policy card; put it into a slot of its kind or into a wildcard slot. Despotism has two slots, democracy six; Political Philosophy, Civil Service and Ideology add one more each.
+          Cards change for free right after a new civic or a change of government; otherwise each card put in costs gold. A revolution keeps only the cards the new government has room for.
+          Taxation sets how hard the treasury squeezes the people, on top of the science, luxury and tax split: from minimal (less gold, more content citizens and support) to extortionate (much more gold, unrest and falling support).
+        ru: |
+          Форма правления — это набор слотов политик: военные, экономические, дипломатические и универсальные. Каждый принятый цивик открывает карточку политики; её кладут в слот своего вида или в универсальный. У деспотии два слота, у демократии шесть; Политическая философия, Государственная служба и Идеология добавляют ещё по одному.
+          Карточки меняются бесплатно сразу после нового цивика или смены правления, в остальное время каждая новая карточка стоит золота. После революции остаются только карточки, для которых у нового правления есть место.
+          Налогообложение задаёт, насколько казна выжимает народ, поверх раздела торговли на науку, роскошь и налоги: от минимального (меньше золота, больше довольных и поддержки) до грабительского (много золота, волнения и падение поддержки).
+      see: [governments/despotism, governments/democracy, civics/political_philosophy, concepts/support]
+
+    - id: deep_deposits
+      name: { en: Deep deposits and quarries, ru: Глубокие залежи и карьеры }
+      text:
+        en: |
+          Deposits lie at the surface, shallow or deep. Workers find shallow ones; geologists find the deep ones and can survey on their own. Deep coal, iron, copper, gold, aluminum, niter, uranium, lithium and diamonds give nothing until a deep quarry is dug on the tile (Geology).
+          An industrial warehouse in a city counts every strategic deposit on its land twice, so there is more to trade. Scouts and ships can explore automatically until nothing is left to discover nearby.
+        ru: |
+          Залежи лежат на поверхности, неглубоко или глубоко. Неглубокие находят рабочие, глубокие — геологи, которые умеют вести разведку сами. Глубокие уголь, железо, медь, золото, бокситы, селитра, уран, литий и алмазы ничего не дают, пока на клетке не вырыт карьер (Геология).
+          Промышленный склад в городе считает каждую стратегическую залежь на его земле дважды — больше запасов на продажу. Разведчики и корабли умеют исследовать мир сами, пока поблизости есть что открывать.
+      see: [improvements/deep_quarry, units/geologist, buildings/industrial_warehouse, resources/lithium, resources/diamonds]
+
+    - id: great_people
+      name: { en: Great people, ru: Великие люди }
+      text:
+        en: |
+          Specialists and districts add great people points of their kind every turn; generals also earn from won battles. When the points are enough, the next great person of an era you reached is born in the capital.
+          A scientist makes a breakthrough, an engineer rushes production, an artist creates a great work, a prophet founds or spreads a religion, a general gives nearby units +25% strength.
+        ru: |
+          Специалисты и районы каждый ход приносят очки великих людей своего вида; полководцам — ещё и выигранные сражения. Когда очков достаточно, в столице рождается следующий великий человек из уже достигнутой эпохи.
+          Учёный совершает прорыв, инженер ускоряет производство, творец создаёт великое произведение, пророк основывает или распространяет религию, полководец даёт соседним юнитам +25% силы.
+      see: [specialists/scientist, specialists/engineer, concepts/districts]
+
+    - id: diplomacy
+      name: { en: Diplomacy, ru: Дипломатия }
+      text:
+        en: |
+          Every civilization has an attitude toward each other one, made of visible reasons: war, shared borders, trade, religion and government, treaties, fear of armies and what it remembers.
+          Deals trade gold, technologies, resources for 30 turns, cities, open borders, alliances and peace; the table shows at once whether the other side agrees. Allies join each other's wars. The World Congress meets every 20 turns.
+        ru: |
+          У каждой цивилизации есть отношение к каждой другой, сложенное из видимых причин: война, общая граница, торговля, религия и правление, договоры, страх перед армией и память о прошлом.
+          В сделках обмениваются золотом, технологиями, ресурсами на 30 ходов, городами, открытыми границами, союзами и миром; стол сделки сразу показывает, согласится ли другая сторона. Союзники вступают в войны друг друга. Всемирный конгресс собирается каждые 20 ходов.
+      see: [concepts/victory, concepts/resources]
+
+    - id: victory
+      name: { en: Victory, ru: Победа }
+      text:
+        en: |
+          Conquest: be the last civilization standing. Science: build Satellite Launch, Moon Landing and the Mars colony in a spaceport. Culture: from the Atomic Era your tourism exceeds every rival's culture. Religion: most cities of every civilization follow your religion. Diplomacy: 10 points in the World Congress.
+          Culture, religion and diplomacy count from turn 150. If no one wins, the highest score at the last turn does.
+        ru: |
+          Завоевание: остаться последней цивилизацией. Наука: построить в космодроме запуск спутника, высадку на Луну и колонию на Марсе. Культура: с атомной эпохи ваш туризм больше культуры каждого соперника. Религия: большинство городов каждой цивилизации исповедуют вашу религию. Дипломатия: 10 очков во Всемирном конгрессе.
+          Культурная, религиозная и дипломатическая победы засчитываются с 150-го хода. Если никто не победил, побеждает больший счёт на последнем ходу.
+      see: [buildings/satellite_launch, buildings/moon_landing, districts/spaceport, concepts/diplomacy]

@@ -1,0 +1,14 @@
+# buildings: Steel Mill
+order: 112
+name: {en: Steel Mill, ru: Сталелитейный завод}
+district: industrial
+cost: 150
+upkeep: 3
+requires_tech: steel
+requires_building: factory
+requires_resource: [iron, coal]
+power: -2
+effects:
+- {kind: yield_pct, yield: shields, value: 15}
+effects_powered:
+- {kind: yield_pct, yield: shields, value: 20}

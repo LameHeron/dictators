@@ -1,0 +1,11 @@
+# units: Trade Ship
+order: 178
+name: {en: Trade Ship, ru: Торговое судно}
+glyph: TS
+domain: sea
+cost: 50
+attack: 0
+defense: 1
+moves: 4
+abilities: [trade_route]
+requires_tech: navigation

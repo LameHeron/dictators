@@ -1,0 +1,9 @@
+# buildings: Oil Power Plant
+order: 116
+name: {en: Oil Power Plant, ru: Мазутная электростанция}
+district: industrial
+cost: 130
+upkeep: 3
+requires_tech: refining
+requires_resource: [oil]
+power: 8

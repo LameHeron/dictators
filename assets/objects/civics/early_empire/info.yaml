@@ -1,0 +1,14 @@
+# civics: Early Empire
+order: 30
+name: {en: Early Empire, ru: Ранняя империя}
+era: ancient
+cost: 45
+requires: [oral_tradition]
+effects:
+- {kind: support, value: 5}
+- {kind: content, value: 1, capital_only: true}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: economic
+  name: {en: "Land Surveyors", ru: "Землемеры"}
+  effects:
+  - {kind: yield_pct, yield: gold, value: 10}

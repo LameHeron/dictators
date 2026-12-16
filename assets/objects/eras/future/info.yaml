@@ -1,0 +1,16 @@
+# eras: Near Future
+order: 90
+name: {en: Near Future, ru: Ближнее будущее}
+start_year: 2050
+color: "#b05ae0"
+# Highlights listed on the new era screen.
+features:
+  - {en: "Fusion power and superconductors.", ru: "Термоядерная энергия и сверхпроводники."}
+  - {en: "Arcologies: whole cities in a single building.", ru: "Аркологии: целые города в одном здании."}
+  - {en: "Climate engineering: carbon capture and flood barriers.", ru: "Климатическая инженерия: улавливание углерода и дамбы от наводнений."}
+  - {en: "The space elevator and a post-scarcity society.", ru: "Космический лифт и общество изобилия."}
+# Moving parts of scene.png (scene pixels, speeds in pixels per second).
+scene_anim:
+  - {kind: twinkle, rect: [0, 0, 240, 64], count: 30, color: "#ffffff"}
+  - {kind: lift, sprite: lift_car, x: 140, y: [8, 28], speed: 4}
+  - {kind: blink, x: 144, y: 3, color: "#80f0ff", period: 1.6}

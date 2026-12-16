@@ -1,0 +1,14 @@
+# terrain: Oasis
+order: 45
+name: {en: Oasis, ru: Оазис}
+domain: land
+yields: {food: 3, shields: 1, trade: 1}
+move_cost: 1
+defense: 0
+climate: {temp: [15, 45], humidity: [20, 80]}   # envelope: deg C, humidity 0..100
+pattern: sand
+color: '#c8c060'
+fresh_water: true            # a spring in the desert: irrigation around it
+blend_priority: 15            # higher spreads a ragged edge onto lower neighbors
+features: {kind: decal, sprites: 1}   # drawn over the seamless ground (feature_<i>.png)
+soil: loam

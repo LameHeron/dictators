@@ -1,0 +1,12 @@
+# buildings: Lavra
+order: 613
+name: {en: Lavra, ru: Лавра}
+district: holy_site
+cost: 70
+upkeep: 1
+requires_tech: monotheism
+unique_to: russians
+specialists: {priest: 1}
+effects:
+- {kind: yield_flat, yield: faith, value: 3}
+- {kind: yield_flat, yield: culture, value: 1}

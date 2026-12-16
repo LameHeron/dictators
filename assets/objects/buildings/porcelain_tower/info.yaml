@@ -1,0 +1,14 @@
+# buildings: Porcelain Tower
+order: 343
+name: {en: "Porcelain Tower", ru: "Фарфоровая башня"}
+district: city_center
+cost: 420
+upkeep: 0
+wonder: true
+tourism: 2
+tile: {fresh_water: true, terrain: [grassland, plains, hills], zones: [temperate, subtropical]}   # where the wonder stands (own tile)
+sprite_kind: pagoda
+requires_tech: chemistry
+effects:
+- {kind: yield_pct, yield: science, value: 25}
+- {kind: yield_flat, yield: science, value: 2}

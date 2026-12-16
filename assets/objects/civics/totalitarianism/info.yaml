@@ -1,0 +1,14 @@
+# civics: Totalitarianism
+order: 156
+name: {en: Totalitarianism, ru: Тоталитаризм}
+era: modern
+cost: 700
+requires: [ideology]
+effects:
+- {kind: unit_strength_pct, stat: attack, value: 10}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: military
+  name: {en: "Martial Law", ru: "Военное положение"}
+  effects:
+  - {kind: unit_strength_pct, stat: attack, value: 10}
+  - {kind: support, value: 5}

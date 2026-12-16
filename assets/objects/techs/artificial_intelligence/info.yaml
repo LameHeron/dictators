@@ -1,0 +1,6 @@
+# techs: Artificial Intelligence
+order: 536
+name: {en: Artificial Intelligence, ru: Искусственный интеллект}
+era: information
+cost: 2600
+requires: [the_internet, robotics]

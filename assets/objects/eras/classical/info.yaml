@@ -1,0 +1,16 @@
+# eras: Classical Era
+order: 20
+name: {en: Classical Era, ru: Античность}
+start_year: -1000
+color: "#d8c08a"
+# Highlights listed on the new era screen.
+features:
+  - {en: "Monarchy: the first true government.", ru: "Монархия: первая настоящая форма правления."}
+  - {en: "Stone roads, bridges and canals reshape the map.", ru: "Каменные дороги, мосты и каналы меняют карту."}
+  - {en: "Theater districts and the Great Library spread culture.", ru: "Театральные районы и Великая библиотека несут культуру."}
+  - {en: "Geologists survey the land; deep quarries reach hidden deposits.", ru: "Геологи изучают землю, глубокие карьеры добираются до скрытых залежей."}
+# Moving parts of scene.png (scene pixels, speeds in pixels per second).
+scene_anim:
+  - {kind: glint, rect: [154, 64, 86, 32], count: 10, color: "#a8d0f8"}
+  - {kind: move, sprite: trireme, x: 172, y: 61, speed: 2, range: [164, 184], pingpong: true, bob: 1}
+  - {kind: move, sprite: cloud, x: 134, y: 10, speed: 2}

@@ -1,0 +1,5 @@
+# Unit moves: soft low thump.
+volume: 0.4
+voices:
+  - instrument: drum
+    notes: [ { note: C2, ms: 90 } ]

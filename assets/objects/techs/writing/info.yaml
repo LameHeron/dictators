@@ -1,0 +1,6 @@
+# techs: Writing
+order: 110
+name: {en: Writing, ru: Письменность}
+era: ancient
+cost: 50
+requires: [alphabet]

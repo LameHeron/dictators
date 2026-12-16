@@ -1,0 +1,11 @@
+# buildings: Tlachtli
+order: 602
+name: {en: Tlachtli, ru: Тлачтли}
+district: city_center
+cost: 40
+upkeep: 1
+requires_tech: ceremonial_burial
+unique_to: aztecs
+effects:
+- {kind: content, value: 2}
+- {kind: yield_flat, yield: faith, value: 2}

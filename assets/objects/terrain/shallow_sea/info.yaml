@@ -1,0 +1,12 @@
+# terrain: Shallow sea
+order: 12
+name: {en: Shallow sea, ru: Мелководье}
+domain: water
+yields: {food: 2, shields: 0, trade: 2}
+move_cost: 1
+defense: 0
+climate: {temp: [-2, 32]}   # envelope: deg C, humidity 0..100
+pattern: water
+color: '#2f72c8'
+flat: true                   # drawn as seamless ground (ground.png), no tile sprite
+blend_priority: 3            # higher spreads a ragged edge onto lower neighbors

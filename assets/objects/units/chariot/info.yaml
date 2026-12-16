@@ -1,0 +1,13 @@
+# units: Chariot
+order: 70
+name: {en: Chariot, ru: Колесница}
+glyph: Ch
+domain: land
+cost: 30
+attack: 3
+defense: 1
+moves: 2
+requires_tech: the_wheel
+obsoleted_by: knights
+heavy: true                  # stops after fording a river
+requires_resource: [horses]

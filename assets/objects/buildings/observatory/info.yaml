@@ -1,0 +1,10 @@
+# buildings: Observatory
+order: 126
+name: {en: Observatory, ru: Обсерватория}
+district: campus
+cost: 110
+upkeep: 2
+requires_tech: theory_of_gravity
+requires_building: library
+effects:
+- {kind: yield_pct, yield: science, value: 25}

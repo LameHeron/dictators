@@ -1,0 +1,6 @@
+# techs: Invention
+order: 310
+name: {en: Invention, ru: Изобретательство}
+era: medieval
+cost: 200
+requires: [literacy, bridge_building]

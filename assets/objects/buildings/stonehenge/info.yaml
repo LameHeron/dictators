@@ -1,0 +1,14 @@
+# buildings: Stonehenge
+order: 181
+name: {en: "Stonehenge", ru: "Стоунхендж"}
+district: city_center
+cost: 140
+upkeep: 0
+wonder: true
+tourism: 2
+tile: {terrain: [grassland, plains, steppe, hills], zones: [temperate, subarctic]}   # where the wonder stands (own tile)
+sprite_kind: stones
+requires_tech: ceremonial_burial
+effects:
+- {kind: yield_flat, yield: faith, value: 4}
+- {kind: yield_flat, yield: culture, value: 1}

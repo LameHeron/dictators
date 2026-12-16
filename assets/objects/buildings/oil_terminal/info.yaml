@@ -1,0 +1,8 @@
+# buildings: Oil Terminal
+order: 172
+name: {en: Oil Terminal, ru: Нефтяной терминал}
+district: harbor
+cost: 100
+upkeep: 2
+requires_tech: refining
+pipeline_terminal: oil           # ships oil by tanker to and from every other oil terminal

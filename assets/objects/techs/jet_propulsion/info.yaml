@@ -1,0 +1,6 @@
+# techs: Jet Propulsion
+order: 507
+name: {en: Jet Propulsion, ru: Реактивное движение}
+era: atomic
+cost: 1400
+requires: [advanced_flight, rocketry]

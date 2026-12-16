@@ -1,0 +1,15 @@
+# units: Inquisitor
+order: 41
+name: {en: Inquisitor, ru: Инквизитор}
+glyph: In
+domain: land
+cost: 1
+faith_cost: 80
+buildable: false
+attack: 0
+defense: 1
+moves: 2
+requires_tech: monotheism
+abilities: [remove_heresy]
+charges: 2
+religious_strength: 0

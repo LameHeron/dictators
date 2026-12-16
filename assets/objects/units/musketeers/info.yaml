@@ -1,0 +1,12 @@
+# units: Musketeers
+order: 120
+name: {en: Musketeers, ru: Мушкетёры}
+glyph: Mu
+domain: land
+cost: 40
+attack: 3
+defense: 3
+moves: 1
+requires_tech: gunpowder
+obsoleted_by: riflemen
+requires_resource: [niter]

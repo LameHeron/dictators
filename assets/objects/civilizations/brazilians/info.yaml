@@ -1,0 +1,14 @@
+# civilizations: Brazilians
+order: 170
+name: {en: Brazilians, ru: Бразильцы}
+leader: {en: Pedro II, ru: Педру II}
+color: '#2ad0a0'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [pottery]
+city_names: [Rio de Janeiro, Sao Paulo, Salvador, Recife, Belo Horizonte, Brasilia, Fortaleza, Manaus, Curitiba, Porto Alegre, Belem, Ouro Preto]
+ability:
+  name: {en: 'Amazonia', ru: 'Амазония'}
+  description: {en: '+1 food from jungle tiles; +10% culture.', ru: '+1 еды с джунглей; +10% культуры.'}
+  effects:
+  - {kind: tile_yield, terrain: [jungle], yield: food, value: 1}
+  - {kind: yield_pct, yield: culture, value: 10}

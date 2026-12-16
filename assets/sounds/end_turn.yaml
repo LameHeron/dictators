@@ -1,0 +1,5 @@
+# End of turn: two descending plucks.
+volume: 0.4
+voices:
+  - instrument: pluck
+    notes: [ { note: A4, ms: 90 }, { note: E4, ms: 180 } ]

@@ -1,0 +1,14 @@
+# civilizations: Arabs
+order: 110
+name: {en: Arabs, ru: Арабы}
+leader: {en: Saladin, ru: Саладин}
+color: '#40a060'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [alphabet]
+city_names: [Mecca, Medina, Damascus, Baghdad, Cairo, Basra, Kufa, Aleppo, Jerusalem, Mosul, Fes, Cordoba]
+ability:
+  name: {en: 'House of Wisdom', ru: 'Дом мудрости'}
+  description: {en: '+10% science, +10% faith.', ru: '+10% науки, +10% веры.'}
+  effects:
+  - {kind: yield_pct, yield: science, value: 10}
+  - {kind: yield_pct, yield: faith, value: 10}

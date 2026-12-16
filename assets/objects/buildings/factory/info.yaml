@@ -1,0 +1,15 @@
+# buildings: Factory
+order: 110
+name: {en: Factory, ru: Фабрика}
+district: industrial
+cost: 140
+upkeep: 3
+requires_tech: industrialization
+requires_resource: [coal]
+requires_building: workshop
+specialists: {engineer: 1}
+power: -2                     # needs energy for the powered bonus
+effects:
+- {kind: yield_pct, yield: shields, value: 50}
+effects_powered:
+- {kind: yield_pct, yield: shields, value: 25}

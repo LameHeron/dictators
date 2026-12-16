@@ -1,0 +1,16 @@
+# resources: Oil
+order: 100
+name: {en: Oil, ru: Нефть}
+kind: strategic
+terrain: [desert, arctic, swamp, tundra, steppe, plains]
+bonus: {shields: 3}
+frequency: 2
+color: '#101010'
+requires_tech: refining
+pipeline: oil                    # carried by oil pipelines and oil terminals (see core/pipelines.gd)
+deposit:
+  renewable: false
+  depth: {min: 1, max: 3}
+  depth_weights: [0, 40, 35, 25]
+  extract_tech: {"3": seismology}   # very deep deposits need Seismology
+  amount: {min: 60, max: 400}

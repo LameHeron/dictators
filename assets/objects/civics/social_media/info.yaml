@@ -1,0 +1,13 @@
+# civics: Social Media
+order: 194
+name: {en: Social Media, ru: Социальные сети}
+era: information
+cost: 1400
+requires: [globalization]
+effects:
+- {kind: yield_pct, yield: culture, value: 15}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: diplomatic
+  name: {en: "Online Communities", ru: "Сетевые сообщества"}
+  effects:
+  - {kind: support, value: 10}

@@ -1,0 +1,13 @@
+# buildings: Himeji Castle
+order: 263
+name: {en: "Himeji Castle", ru: "Замок Химэдзи"}
+district: city_center
+cost: 300
+upkeep: 0
+wonder: true
+tourism: 2
+tile: {terrain: [hills], zones: [temperate, subtropical]}   # where the wonder stands (own tile)
+sprite_kind: castle
+requires_tech: feudalism
+effects:
+- {kind: unit_strength_pct, stat: defense, value: 15, scope: player}

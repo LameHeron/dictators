@@ -1,0 +1,13 @@
+# civics: Globalization
+order: 190
+name: {en: Globalization, ru: Глобализация}
+era: information
+cost: 1250
+requires: [cultural_heritage, rapid_deployment]
+effects:
+- {kind: yield_pct, yield: gold, value: 15}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: economic
+  name: {en: "Market Economy", ru: "Рыночная экономика"}
+  effects:
+  - {kind: yield_pct, yield: gold, value: 20}

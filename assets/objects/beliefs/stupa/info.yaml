@@ -1,0 +1,7 @@
+# beliefs: Stupa
+order: 230
+name: {en: Stupa, ru: Ступа}
+kind: worship
+effects:
+- {kind: housing, value: 1}
+- {kind: content, value: 1}

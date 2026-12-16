@@ -1,0 +1,10 @@
+# natural_wonders: Lake Baikal
+order: 50
+name: {en: Lake Baikal, ru: Байкал}
+color: '#1a5ac0'
+size: 2
+terrain: [lake]
+near_terrain: [taiga, forest, tundra]
+yields: {food: 3, faith: 1}
+discover: {faith: 30}   # for the first to see it
+sprite_kind: lake

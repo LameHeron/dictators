@@ -1,0 +1,14 @@
+# terrain: Lake
+order: 15
+name: {en: Lake, ru: Озеро}
+domain: water
+yields: {food: 2, shields: 0, trade: 2}
+move_cost: 1
+defense: 0
+climate: {temp: [-5, 30]}   # envelope: deg C, humidity 0..100
+pattern: water
+color: '#3f8fd8'
+fresh_water: true            # irrigation next to it, like a river
+flat: true                   # drawn as seamless ground (ground.png), no tile sprite
+blend_priority: 3            # higher spreads a ragged edge onto lower neighbors
+microclimate: {near_temp: -0.3, near_humidity: 5}   # deg C and humidity on itself / on neighbors

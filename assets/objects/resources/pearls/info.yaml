@@ -1,0 +1,9 @@
+# resources: Pearls
+order: 165
+name: {en: Pearls, ru: Жемчуг}
+kind: luxury
+terrain: [shallow_sea, ocean]
+bonus: {food: 1, trade: 3}
+frequency: 1
+color: '#f4eee0'
+deposit: {renewable: true, depth: {min: 0, max: 0}}

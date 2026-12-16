@@ -1,0 +1,14 @@
+# buildings: Trans-Siberian Railway
+order: 383
+name: {en: "Trans-Siberian Railway", ru: "Транссибирская магистраль"}
+district: city_center
+cost: 520
+upkeep: 0
+wonder: true
+tile: {terrain: [tundra, taiga, plains, steppe], zones: [subarctic, temperate]}   # where the wonder stands (own tile)
+sprite_kind: wall
+tourism: 1
+requires_tech: railroad
+effects:
+- {kind: tile_yield, terrain: [tundra, taiga], yield: shields, value: 1, scope: player}
+- {kind: unit_moves, domain: land, value: 1, scope: player}

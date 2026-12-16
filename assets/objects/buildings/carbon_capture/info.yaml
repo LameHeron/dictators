@@ -1,0 +1,8 @@
+# buildings: Carbon Capture Plant
+order: 119
+name: {en: Carbon Capture Plant, ru: Улавливание углерода}
+district: industrial
+cost: 180
+upkeep: 2
+requires_tech: climate_engineering
+emissions_pct: -30

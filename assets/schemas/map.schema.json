@@ -1,0 +1,300 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "map.schema.json",
+  "title": "Map (maps/scenarios, maps/tests)",
+  "type": "object",
+  "required": [
+    "name",
+    "width",
+    "height",
+    "legend",
+    "rows"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "grid": {
+      "enum": [
+        "hex"
+      ]
+    },
+    "width": {
+      "type": "integer",
+      "minimum": 4
+    },
+    "height": {
+      "type": "integer",
+      "minimum": 4
+    },
+    "wrap_x": {
+      "type": "boolean"
+    },
+    "legend": {
+      "type": "object",
+      "minProperties": 1,
+      "patternProperties": {
+        "^.$": {
+          "$ref": "common.schema.json#/$defs/id"
+        }
+      },
+      "additionalProperties": false
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "resources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "x",
+          "y",
+          "id"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "x": {
+            "type": "integer"
+          },
+          "y": {
+            "type": "integer"
+          },
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "depth": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "amount": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "improvements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "x",
+          "y",
+          "id"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "x": {
+            "type": "integer"
+          },
+          "y": {
+            "type": "integer"
+          },
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        }
+      }
+    },
+    "rivers": {
+      "description": "River paths, each a list of [x, y] cells flowing to the last one",
+      "type": "array",
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "items": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "starts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "x",
+          "y"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "x": {
+            "type": "integer"
+          },
+          "y": {
+            "type": "integer"
+          },
+          "civ": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        }
+      }
+    },
+    "cities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "x",
+          "y",
+          "civ"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "x": {
+            "type": "integer"
+          },
+          "y": {
+            "type": "integer"
+          },
+          "civ": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "name": {
+            "type": "string"
+          },
+          "size": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    },
+    "units": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "x",
+          "y",
+          "civ",
+          "id"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "x": {
+            "type": "integer"
+          },
+          "y": {
+            "type": "integer"
+          },
+          "civ": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        }
+      }
+    },
+    "deltas": {
+      "type": "array",
+      "description": "River mouth cells [x, y] that fan out into a delta",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        },
+        "minItems": 2,
+        "maxItems": 2
+      }
+    },
+    "temperature": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "description": "Base temperature per cell in deg C, row by row (optional; derived from latitude and terrain when missing)"
+    },
+    "humidity": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "description": "Base humidity 0..100 per cell, row by row (optional)"
+    },
+    "soil": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Soil id per cell, row by row (optional; derived when missing)"
+    },
+    "fertility": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "description": "Fertility 0..100 per cell (optional)"
+    },
+    "volcanoes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "x",
+          "y"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "x": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "y": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "freq": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100,
+            "description": "Chance of an eruption per turn, percent"
+          },
+          "power": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          }
+        }
+      },
+      "description": "Volcanoes and underwater volcanoes with their character (optional)"
+    },
+    "natural_wonders": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "x",
+          "y",
+          "id"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "x": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "y": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        }
+      },
+      "description": "Natural wonder tiles (optional)"
+    }
+  }
+}

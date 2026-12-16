@@ -1,0 +1,6 @@
+# techs: Nuclear Fission
+order: 505
+name: {en: Nuclear Fission, ru: Деление ядра}
+era: atomic
+cost: 1300
+requires: [atomic_theory, mass_production]

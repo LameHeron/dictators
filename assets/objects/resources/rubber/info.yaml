@@ -1,0 +1,10 @@
+# resources: Rubber
+order: 116
+name: {en: Rubber, ru: Каучук}
+kind: strategic
+terrain: [jungle, forest]
+bonus: {gold: 1, shields: 1}
+frequency: 1
+color: '#3a3a30'
+requires_tech: vulcanization
+deposit: {renewable: true, depth: {min: 0, max: 0}}

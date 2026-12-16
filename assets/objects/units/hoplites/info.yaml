@@ -1,0 +1,13 @@
+# units: Hoplites
+order: 410
+name: {en: Hoplites, ru: Гоплиты}
+glyph: Hp
+domain: land
+cost: 20
+attack: 1
+defense: 3
+moves: 1
+requires_tech: bronze_working
+obsoleted_by: pikemen
+unique_to: greeks
+replaces: phalanx

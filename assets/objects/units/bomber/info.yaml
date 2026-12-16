@@ -1,0 +1,13 @@
+# units: Bomber
+order: 215
+name: {en: Bomber, ru: Бомбардировщик}
+glyph: Bo
+domain: air
+cost: 100
+attack: 12
+defense: 1
+moves: 8
+fuel: 2
+requires_tech: advanced_flight
+requires_resource: [oil, rubber]
+obsoleted_by: stealth_bomber

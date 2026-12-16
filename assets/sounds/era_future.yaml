@@ -1,0 +1,9 @@
+# Future era theme: a slow lydian space theme, original, early-90s FM style.
+volume: 0.45
+voices:
+  - instrument: bell
+    notes: [ { note: A4, ms: 320 }, { note: C5, ms: 320 }, { note: D5, ms: 320 }, { note: D5, ms: 320 }, { note: D5, ms: 320 }, { note: C5, ms: 320 }, { note: E5, ms: 320 }, { note: C5, ms: 640 }, { note: D5, ms: 320 }, { note: E5, ms: 320 }, { note: E5, ms: 320 }, { note: D5, ms: 320 }, { note: F#5, ms: 320 }, { note: F#5, ms: 320 }, { note: E5, ms: 320 }, { note: F#5, ms: 640 }, { note: E5, ms: 320 }, { note: D5, ms: 320 }, { note: D5, ms: 320 }, { note: F#5, ms: 320 }, { note: G5, ms: 320 }, { note: G5, ms: 320 }, { note: B5, ms: 320 }, { note: C6, ms: 640 }, { note: D6, ms: 320 }, { note: E6, ms: 320 }, { note: E6, ms: 320 }, { note: E6, ms: 320 }, { note: E6, ms: 320 }, { note: E6, ms: 320 }, { note: E6, ms: 320 }, { note: E6, ms: 640 }, { note: C5, ms: 1280 } ]
+  - instrument: organ
+    notes: [ { note: C4, ms: 1280 }, { note: F#4, ms: 1280 }, { note: G4, ms: 1280 }, { note: C4, ms: 1280 }, { note: A4, ms: 1280 }, { note: F#4, ms: 1280 }, { note: G4, ms: 1280 }, { note: C4, ms: 1280 }, { note: C4, ms: 1280 } ]
+  - instrument: bass
+    notes: [ { note: C3, ms: 640 }, { note: G3, ms: 640 }, { note: F#3, ms: 640 }, { note: C4, ms: 640 }, { note: G3, ms: 640 }, { note: D4, ms: 640 }, { note: C3, ms: 640 }, { note: G3, ms: 640 }, { note: A3, ms: 640 }, { note: E4, ms: 640 }, { note: F#3, ms: 640 }, { note: C4, ms: 640 }, { note: G3, ms: 640 }, { note: D4, ms: 640 }, { note: C3, ms: 640 }, { note: G3, ms: 640 }, { note: C3, ms: 1280 } ]

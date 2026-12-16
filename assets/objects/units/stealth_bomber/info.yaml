@@ -1,0 +1,13 @@
+# units: Stealth Bomber
+order: 217
+name: {en: Stealth Bomber, ru: Бомбардировщик-невидимка}
+glyph: SB
+domain: air
+cost: 160
+attack: 20
+defense: 4
+moves: 14
+abilities: [stealth]
+fuel: 2
+requires_tech: stealth
+requires_resource: [oil, aluminum, microchips]

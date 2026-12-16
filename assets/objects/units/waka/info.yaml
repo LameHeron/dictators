@@ -1,0 +1,14 @@
+# units: Waka
+order: 171
+name: {en: "Waka", ru: "Вака"}
+glyph: Wa
+domain: sea
+cost: 35
+attack: 1
+defense: 2
+moves: 4
+cargo: 3
+requires_tech: map_making
+obsoleted_by: caravel
+unique_to: polynesians
+replaces: trireme

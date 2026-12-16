@@ -1,0 +1,14 @@
+# civics: Digital Democracy
+order: 210
+name: {en: Digital Democracy, ru: Цифровая демократия}
+era: future
+cost: 1700
+requires: [social_media]
+effects:
+- {kind: support, value: 10}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: wildcard
+  name: {en: "E-Government", ru: "Электронное правительство"}
+  effects:
+  - {kind: corruption_reduction, value: 20}
+  - {kind: content, value: 1}

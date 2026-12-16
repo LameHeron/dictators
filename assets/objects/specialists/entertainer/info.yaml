@@ -1,0 +1,7 @@
+# specialists: Entertainer
+order: 10
+name: {en: Entertainer, ru: Артист эстрады}
+yields: {luxury: 2}
+always_available: true
+glyph: E
+color: '#ff80c0'

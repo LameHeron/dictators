@@ -1,0 +1,14 @@
+# civilizations: Spanish
+order: 140
+name: {en: Spanish, ru: Испанцы}
+leader: {en: Isabella, ru: Изабелла}
+color: '#e0c060'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [map_making]
+city_names: [Madrid, Seville, Toledo, Barcelona, Valencia, Granada, Zaragoza, Salamanca, Burgos, Leon, Malaga, Cadiz]
+ability:
+  name: {en: 'Treasure Fleets', ru: 'Золотые флоты'}
+  description: {en: '+15% gold; ships +1 move.', ru: '+15% золота; корабли +1 ход.'}
+  effects:
+  - {kind: yield_pct, yield: gold, value: 15}
+  - {kind: unit_moves, domain: sea, value: 1}

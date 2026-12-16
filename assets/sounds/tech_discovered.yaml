@@ -1,0 +1,9 @@
+# Technology discovered: bright two-voice fanfare.
+volume: 0.5
+voices:
+  - instrument: brass
+    notes: [ { note: G4, ms: 110 }, { note: C5, ms: 110 }, { note: E5, ms: 110 }, { rest: 30 }, { note: D5, ms: 110 }, { note: G5, ms: 420 } ]
+  - instrument: organ
+    notes: [ { note: E4, ms: 330 }, { rest: 30 }, { note: B4, ms: 530 } ]
+  - instrument: bass
+    notes: [ { note: C3, ms: 330 }, { rest: 30 }, { note: G2, ms: 530 } ]

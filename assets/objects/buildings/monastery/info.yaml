@@ -1,0 +1,12 @@
+# buildings: Monastery
+order: 145
+name: {en: Monastery, ru: Монастырь}
+district: holy_site
+cost: 70
+upkeep: 1
+requires_tech: feudalism
+requires_building: shrine
+specialists: {priest: 1}
+effects:
+- {kind: yield_flat, yield: faith, value: 2}
+- {kind: yield_flat, yield: science, value: 1}

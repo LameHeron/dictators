@@ -1,0 +1,11 @@
+# buildings: Dojo
+order: 610
+name: {en: Dojo, ru: Додзё}
+district: encampment
+cost: 60
+upkeep: 1
+requires_tech: feudalism
+unique_to: japanese
+effects:
+- {kind: veteran_units, value: 1}
+- {kind: yield_flat, yield: culture, value: 1}

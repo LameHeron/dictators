@@ -1,0 +1,5 @@
+# soils: Loam
+order: 20
+name: {en: Loam, ru: Суглинок}
+fertility: 65
+color: "#7a5a3a"

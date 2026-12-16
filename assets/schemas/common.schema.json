@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "common.schema.json",
+  "title": "Shared definitions",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "localized": {
+      "type": "object",
+      "required": [
+        "en",
+        "ru"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ru": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "color": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "yield_name": {
+      "enum": [
+        "food",
+        "shields",
+        "trade",
+        "science",
+        "gold",
+        "culture",
+        "faith",
+        "luxury"
+      ]
+    },
+    "yields": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "food": {
+          "type": "integer"
+        },
+        "shields": {
+          "type": "integer"
+        },
+        "trade": {
+          "type": "integer"
+        },
+        "science": {
+          "type": "integer"
+        },
+        "gold": {
+          "type": "integer"
+        },
+        "culture": {
+          "type": "integer"
+        },
+        "faith": {
+          "type": "integer"
+        },
+        "luxury": {
+          "type": "integer"
+        }
+      }
+    },
+    "idList": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/id"
+      },
+      "uniqueItems": true
+    },
+    "slots": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "effect": {
+      "type": "object",
+      "required": [
+        "kind",
+        "value"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "yield_flat",
+            "yield_pct",
+            "tile_yield",
+            "tile_penalty",
+            "unit_strength_pct",
+            "housing",
+            "content",
+            "free_upkeep",
+            "corruption_pct",
+            "corruption_reduction",
+            "production_pct",
+            "specialist_yield",
+            "war_unhappiness",
+            "religion_pressure",
+            "city_defense_pct",
+            "veteran_units",
+            "unit_moves",
+            "yield_per_follower",
+            "support",
+            "policy_slot",
+            "missionary_strength_pct",
+            "spread_radius",
+            "religious_charges"
+          ]
+        },
+        "value": {
+          "type": "integer"
+        },
+        "yield": {
+          "$ref": "#/$defs/yield_name"
+        },
+        "terrain": {
+          "$ref": "#/$defs/idList"
+        },
+        "min": {
+          "type": "integer"
+        },
+        "threshold": {
+          "type": "integer"
+        },
+        "stat": {
+          "enum": [
+            "attack",
+            "defense"
+          ]
+        },
+        "domain": {
+          "enum": [
+            "land",
+            "sea"
+          ]
+        },
+        "target": {
+          "enum": [
+            "unit",
+            "building",
+            "district",
+            "wonder",
+            "any"
+          ]
+        },
+        "specialist": {
+          "$ref": "#/$defs/id"
+        },
+        "scope": {
+          "enum": [
+            "city",
+            "player"
+          ]
+        },
+        "capital_only": {
+          "type": "boolean"
+        },
+        "slot": {
+          "enum": [
+            "military",
+            "economic",
+            "diplomatic",
+            "wildcard"
+          ]
+        }
+      }
+    },
+    "effects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/effect"
+      }
+    }
+  }
+}

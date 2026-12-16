@@ -1,0 +1,6 @@
+# techs: Electronics
+order: 470
+name: {en: Electronics, ru: Электроника}
+era: industrial
+cost: 650
+requires: [electricity, the_corporation]

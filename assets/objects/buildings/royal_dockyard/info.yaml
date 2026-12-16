@@ -1,0 +1,11 @@
+# buildings: Royal Dockyard
+order: 605
+name: {en: Royal Dockyard, ru: Королевская верфь}
+district: harbor
+cost: 80
+upkeep: 1
+requires_tech: navigation
+unique_to: english
+effects:
+- {kind: veteran_units, value: 1}
+- {kind: yield_flat, yield: gold, value: 2}

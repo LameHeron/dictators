@@ -1,0 +1,7 @@
+# beliefs: Lay Ministry
+order: 50
+name: {en: Lay Ministry, ru: Служение мирян}
+kind: founder
+effects:
+- {kind: yield_per_follower, yield: culture, value: 1}
+- {kind: yield_per_follower, yield: faith, value: 1}

@@ -1,0 +1,6 @@
+# techs: Economics
+order: 390
+name: {en: Economics, ru: Экономика}
+era: renaissance
+cost: 320
+requires: [banking, university]

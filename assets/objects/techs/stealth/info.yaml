@@ -1,0 +1,6 @@
+# techs: Stealth
+order: 532
+name: {en: Stealth, ru: Технологии стелс}
+era: information
+cost: 2300
+requires: [robotics, jet_propulsion]

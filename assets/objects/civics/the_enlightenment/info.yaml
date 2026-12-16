@@ -1,0 +1,13 @@
+# civics: The Enlightenment
+order: 116
+name: {en: The Enlightenment, ru: Просвещение}
+era: renaissance
+cost: 450
+requires: [humanism]
+effects:
+- {kind: yield_pct, yield: science, value: 10}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: diplomatic
+  name: {en: "Free Inquiry", ru: "Свободомыслие"}
+  effects:
+  - {kind: specialist_yield, specialist: scientist, yield: science, value: 2}

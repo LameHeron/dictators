@@ -1,0 +1,9 @@
+# Wonder completed: slow majestic progression.
+volume: 0.55
+voices:
+  - instrument: brass
+    notes: [ { note: C5, ms: 300 }, { note: D5, ms: 300 }, { note: E5, ms: 300 }, { note: G5, ms: 300 }, { note: C6, ms: 800 } ]
+  - instrument: organ
+    notes: [ { note: E4, ms: 600 }, { note: B4, ms: 600 }, { note: E5, ms: 800 } ]
+  - instrument: bass
+    notes: [ { note: C3, ms: 600 }, { note: G2, ms: 600 }, { note: C3, ms: 800 } ]

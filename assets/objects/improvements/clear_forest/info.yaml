@@ -1,0 +1,10 @@
+# improvements: Clear forest
+order: 60
+name: {en: Clear forest, ru: Вырубить лес}
+layer: terraform
+terraform: clear_forest
+key: X
+build_turns: 3
+requires_tech: bronze_working
+terrain: [forest, jungle, taiga, palm_grove]
+color: '#8a6a3a'

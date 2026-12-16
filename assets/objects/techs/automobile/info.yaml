@@ -1,0 +1,6 @@
+# techs: Automobile
+order: 486
+name: {en: Automobile, ru: Автомобиль}
+era: modern
+cost: 900
+requires: [combustion, steel]

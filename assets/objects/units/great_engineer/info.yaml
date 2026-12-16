@@ -1,0 +1,11 @@
+# units: Great Engineer
+order: 601
+name: {en: Great Engineer, ru: Великий инженер}
+glyph: GE
+domain: land
+cost: 1
+attack: 0
+defense: 1
+moves: 2
+abilities: [great_person]
+buildable: false              # born from great person points, never built

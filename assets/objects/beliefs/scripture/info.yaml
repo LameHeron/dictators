@@ -1,0 +1,7 @@
+# beliefs: Scripture
+order: 70
+name: {en: Scripture, ru: Писание}
+kind: founder
+effects:
+- {kind: yield_per_follower, yield: science, value: 1}
+- {kind: yield_per_follower, yield: culture, value: 1}

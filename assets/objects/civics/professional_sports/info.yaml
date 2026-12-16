@@ -1,0 +1,14 @@
+# civics: Professional Sports
+order: 174
+name: {en: Professional Sports, ru: Профессиональный спорт}
+era: atomic
+cost: 1000
+requires: [class_struggle, suffrage]
+effects:
+- {kind: content, value: 1}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: economic
+  name: {en: "Sports Media", ru: "Спортивные СМИ"}
+  effects:
+  - {kind: content, value: 1}
+  - {kind: yield_pct, yield: gold, value: 5}

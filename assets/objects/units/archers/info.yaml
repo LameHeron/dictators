@@ -1,0 +1,11 @@
+# units: Archers
+order: 50
+name: {en: Archers, ru: Лучники}
+glyph: Ar
+domain: land
+cost: 30
+attack: 3
+defense: 2
+moves: 1
+requires_tech: warrior_code
+obsoleted_by: crossbowmen

@@ -1,0 +1,6 @@
+# techs: Pottery
+order: 60
+name: {en: Pottery, ru: Гончарное дело}
+era: ancient
+cost: 30
+requires: []

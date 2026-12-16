@@ -1,0 +1,13 @@
+# buildings: Triumphal Arch
+order: 250
+name: {en: Triumphal Arch, ru: Триумфальная арка}
+district: city_center
+cost: 200
+upkeep: 3
+tourism: 1
+requires_tech: history
+megaproject: {sites: [capital, culture]}   # core/megaprojects.gd
+effects:
+- {kind: yield_flat, yield: culture, value: 3}
+- {kind: content, value: 1}
+- {kind: support, value: 5}

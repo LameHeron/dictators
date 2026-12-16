@@ -1,0 +1,13 @@
+# civics: Suffrage
+order: 152
+name: {en: Suffrage, ru: Всеобщее избирательное право}
+era: modern
+cost: 700
+requires: [ideology, civil_service]
+effects:
+- {kind: content, value: 1}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: diplomatic
+  name: {en: "Universal Suffrage", ru: "Всеобщее избирательное право"}
+  effects:
+  - {kind: content, value: 1}

@@ -1,0 +1,13 @@
+# buildings: Grand Opera House
+order: 252
+name: {en: Grand Opera House, ru: Большой театр оперы и балета}
+district: city_center
+cost: 360
+upkeep: 6
+tourism: 2
+requires_tech: economics
+megaproject: {sites: [capital, culture]}
+effects:
+- {kind: yield_flat, yield: culture, value: 6}
+- {kind: content, value: 2}
+- {kind: support, value: 3}

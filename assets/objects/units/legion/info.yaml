@@ -1,0 +1,12 @@
+# units: Legion
+order: 80
+name: {en: Legion, ru: Легион}
+glyph: Le
+domain: land
+cost: 40
+attack: 4
+defense: 2
+moves: 1
+requires_tech: iron_working
+obsoleted_by: musketeers
+requires_resource: [iron]

@@ -1,0 +1,6 @@
+# techs: Combined Arms
+order: 512
+name: {en: Combined Arms, ru: Общевойсковой бой}
+era: atomic
+cost: 1450
+requires: [jet_propulsion, replaceable_parts, integrated_circuits]

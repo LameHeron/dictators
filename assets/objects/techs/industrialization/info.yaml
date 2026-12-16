@@ -1,0 +1,6 @@
+# techs: Industrialization
+order: 420
+name: {en: Industrialization, ru: Индустриализация}
+era: industrial
+cost: 550
+requires: [railroad, banking]

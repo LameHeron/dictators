@@ -1,0 +1,6 @@
+# beliefs: Church Property
+order: 40
+name: {en: Church Property, ru: Церковная собственность}
+kind: founder
+effects:
+- {kind: yield_per_follower, yield: science, value: 1}

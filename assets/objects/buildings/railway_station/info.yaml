@@ -1,0 +1,10 @@
+# buildings: Railway Station
+order: 36
+name: {en: Railway Station, ru: Вокзал}
+district: city_center
+cost: 90
+upkeep: 2
+requires_tech: railroad
+effects:
+- {kind: production_pct, target: any, value: 10}
+- {kind: yield_pct, yield: gold, value: 10}

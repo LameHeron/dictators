@@ -1,0 +1,6 @@
+# techs: Literacy
+order: 170
+name: {en: Literacy, ru: Грамотность}
+era: classical
+cost: 90
+requires: [writing, code_of_laws]

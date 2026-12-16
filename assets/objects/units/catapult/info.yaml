@@ -1,0 +1,12 @@
+# units: Catapult
+order: 90
+name: {en: Catapult, ru: Катапульта}
+glyph: Ca
+domain: land
+cost: 40
+attack: 6
+defense: 1
+moves: 1
+requires_tech: mathematics
+obsoleted_by: trebuchet
+heavy: true                  # stops after fording a river

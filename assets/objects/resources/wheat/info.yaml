@@ -1,0 +1,9 @@
+# resources: Wheat
+order: 20
+name: {en: Wheat, ru: Пшеница}
+kind: bonus
+terrain: [plains, grassland, steppe]
+bonus: {food: 2}
+frequency: 3
+color: '#f4e27a'
+deposit: {renewable: true, depth: {min: 0, max: 0}}

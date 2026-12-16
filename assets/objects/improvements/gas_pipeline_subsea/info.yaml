@@ -1,0 +1,12 @@
+# improvements: Subsea gas pipeline
+order: 83
+name: {en: Subsea gas pipeline, ru: Подводный газопровод}
+layer: pipeline_gas
+pipeline: gas
+subsea: true                     # laid on shallow water by units with lay_pipelines
+build_turns: 3
+requires_tech: offshore_engineering
+requires_resource: [iron]        # pipe steel
+gold_cost: 30                    # paid when the work starts
+terrain: [shallow_sea, lake]
+color: '#d8c040'

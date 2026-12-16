@@ -1,0 +1,14 @@
+# units: Drone
+order: 222
+name: {en: Drone, ru: Дрон}
+glyph: Dr
+domain: air
+cost: 40
+attack: 6
+defense: 2
+moves: 10
+fuel: 2
+vision: 3
+requires_tech: drones
+requires_resource: [aluminum, microchips]
+obsoleted_by: strike_drone

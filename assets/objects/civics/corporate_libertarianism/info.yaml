@@ -1,0 +1,13 @@
+# civics: Corporate Libertarianism
+order: 212
+name: {en: Corporate Libertarianism, ru: Корпоративное либертарианство}
+era: future
+cost: 1700
+requires: [globalization, environmentalism]
+effects:
+- {kind: yield_pct, yield: gold, value: 20}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: economic
+  name: {en: "Deregulation", ru: "Дерегулирование"}
+  effects:
+  - {kind: yield_pct, yield: gold, value: 25}

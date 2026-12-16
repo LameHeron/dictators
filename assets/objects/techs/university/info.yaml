@@ -1,0 +1,6 @@
+# techs: University
+order: 270
+name: {en: University, ru: Университет}
+era: medieval
+cost: 200
+requires: [astronomy, philosophy]

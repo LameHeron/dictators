@@ -1,0 +1,6 @@
+# techs: Railroad
+order: 410
+name: {en: Railroad, ru: Железная дорога}
+era: industrial
+cost: 500
+requires: [steam_engine, bridge_building]

@@ -1,0 +1,10 @@
+# buildings: Silicon Wafer Plant
+order: 119
+name: {en: Silicon Wafer Plant, ru: Завод кремниевых пластин}
+district: industrial
+cost: 160
+upkeep: 3
+requires_tech: semiconductors
+requires_resource: [quartz]
+power: -3                        # a powered plant makes rules.industry.powered_output units
+produces_resource: silicon_wafers

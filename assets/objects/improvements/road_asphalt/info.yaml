@@ -1,0 +1,18 @@
+# improvements: Asphalt road
+order: 12
+name: {en: Asphalt road, ru: Асфальтовая дорога}
+layer: road
+key: R
+build_turns: 3
+requires_tech: combustion
+upgrades_from: road_stone
+move_cost: 2                     # twelfths of a move point
+terrain: [grassland, plains, desert, oasis, tundra, forest, jungle, swamp, hills, mountains, arctic, steppe, taiga, palm_grove, canyon, volcano]
+bonus:
+  grassland: {trade: 2}
+  plains: {trade: 2}
+  steppe: {trade: 2}
+  desert: {trade: 2}
+  hills: {trade: 1}
+  tundra: {trade: 1}
+color: '#3a3a40'

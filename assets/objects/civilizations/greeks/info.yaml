@@ -1,0 +1,13 @@
+# civilizations: Greeks
+order: 30
+name: {en: Greeks, ru: Греки}
+leader: {en: Alexander, ru: Александр}
+color: '#4ad8ff'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [bronze_working]
+city_names: [Athens, Sparta, Corinth, Delphi, Eretria, Pharsalos, Argos, Mycenae, Herakleia, Antioch, Rhodes, Knossos]
+ability:
+  name: {en: 'Plato''s Republic', ru: 'Государство Платона'}
+  description: {en: '+15% culture.', ru: '+15% культуры.'}
+  effects:
+  - {kind: yield_pct, yield: culture, value: 15}

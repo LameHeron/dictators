@@ -1,0 +1,9 @@
+# resources: Fish
+order: 10
+name: {en: Fish, ru: Рыба}
+kind: bonus
+terrain: [ocean, shallow_sea]
+bonus: {food: 2}
+frequency: 3
+color: '#9fd8ff'
+deposit: {renewable: true, depth: {min: 0, max: 0}}

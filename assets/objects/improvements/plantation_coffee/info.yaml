@@ -1,0 +1,9 @@
+# improvements: Coffee and Cocoa plantation
+order: 86
+name: {en: Coffee and Cocoa plantation, ru: "Плантация: кофе и какао"}
+layer: land
+plantation: coffee
+build_turns: 5
+requires_tech: economics
+terrain: [jungle, hills]
+color: '#6a4020'

@@ -1,0 +1,6 @@
+# techs: Warrior Code
+order: 70
+name: {en: Warrior Code, ru: Воинский кодекс}
+era: ancient
+cost: 30
+requires: []

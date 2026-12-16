@@ -1,0 +1,19 @@
+# improvements: Dam
+order: 71
+name: {en: Dam, ru: Дамба}
+layer: land
+power: 6                      # hydro power for the city that owns the tile
+buildable: false              # the result of terraform work
+build_turns: 1
+terrain: [grassland, plains, desert, tundra, steppe, hills, forest, taiga, oasis]
+bonus:
+  grassland: {shields: 2}
+  plains: {shields: 2}
+  desert: {shields: 2}
+  tundra: {shields: 2}
+  steppe: {shields: 2}
+  hills: {shields: 2}
+  forest: {shields: 2}
+  taiga: {shields: 2}
+  oasis: {shields: 2}
+color: '#7a8a9a'

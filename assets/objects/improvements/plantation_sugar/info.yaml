@@ -1,0 +1,9 @@
+# improvements: Sugar plantation
+order: 83
+name: {en: Sugar plantation, ru: "Плантация: сахарный тростник"}
+layer: land
+plantation: sugar
+build_turns: 5
+requires_tech: navigation
+terrain: [grassland, swamp]
+color: '#e0e0d0'

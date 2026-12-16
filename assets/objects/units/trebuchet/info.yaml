@@ -1,0 +1,11 @@
+# units: Trebuchet
+order: 72
+name: {en: Trebuchet, ru: Требушет}
+glyph: Tb
+domain: land
+cost: 50
+attack: 8
+defense: 1
+moves: 1
+requires_tech: invention
+obsoleted_by: cannon

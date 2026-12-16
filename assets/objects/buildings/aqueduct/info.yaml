@@ -1,0 +1,9 @@
+# buildings: Aqueduct
+order: 60
+name: {en: Aqueduct, ru: Акведук}
+district: city_center
+cost: 80
+upkeep: 1
+requires_tech: construction
+effects:
+- {kind: housing, value: 4}

@@ -1,0 +1,13 @@
+# civilizations: Romans
+order: 10
+name: {en: Romans, ru: Римляне}
+leader: {en: Caesar, ru: Цезарь}
+color: '#f0f0f0'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [alphabet]
+city_names: [Roma, Veii, Capua, Antium, Cumae, Neapolis, Ravenna, Arretium, Mediolanum, Arpinum, Pisae, Tarentum]
+ability:
+  name: {en: 'Roman Engineering', ru: 'Римская инженерия'}
+  description: {en: 'Districts are built 20% faster.', ru: 'Районы строятся на 20% быстрее.'}
+  effects:
+  - {kind: production_pct, target: district, value: 20}

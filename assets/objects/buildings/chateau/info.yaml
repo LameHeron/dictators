@@ -1,0 +1,13 @@
+# buildings: Château
+order: 606
+name: {en: Château, ru: Шато}
+district: city_center
+cost: 70
+upkeep: 1
+requires_tech: feudalism
+unique_to: french
+tourism: 1
+effects:
+- {kind: yield_flat, yield: culture, value: 2}
+- {kind: yield_flat, yield: gold, value: 2}
+- {kind: content, value: 1}

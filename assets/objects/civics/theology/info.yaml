@@ -1,0 +1,14 @@
+# civics: Theology
+order: 80
+name: {en: Theology, ru: Теология}
+era: medieval
+cost: 110
+requires: [drama_and_poetry]
+effects:
+- {kind: yield_pct, yield: faith, value: 20}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: wildcard
+  name: {en: "Divine Right", ru: "Божественное право"}
+  effects:
+  - {kind: yield_pct, yield: faith, value: 25}
+  - {kind: content, value: 1, capital_only: true}

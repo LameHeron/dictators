@@ -1,0 +1,11 @@
+# units: Great Artist
+order: 604
+name: {en: Great Artist, ru: Великий творец}
+glyph: GA
+domain: land
+cost: 1
+attack: 0
+defense: 1
+moves: 2
+abilities: [great_person]
+buildable: false              # born from great person points, never built

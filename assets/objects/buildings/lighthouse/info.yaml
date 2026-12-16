@@ -1,0 +1,12 @@
+# buildings: Lighthouse
+order: 170
+name: {en: Lighthouse, ru: Маяк}
+district: harbor
+cost: 50
+upkeep: 1
+requires_tech: seafaring
+effects:
+- kind: tile_yield
+  terrain: [ocean]
+  yield: shields
+  value: 1

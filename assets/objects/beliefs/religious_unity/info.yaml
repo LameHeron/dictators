@@ -1,0 +1,6 @@
+# beliefs: Religious Unity
+order: 320
+name: {en: Religious Unity, ru: Религиозное единство}
+kind: enhancer
+effects:
+- {kind: religious_charges, value: 1}

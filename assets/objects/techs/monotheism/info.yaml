@@ -1,0 +1,6 @@
+# techs: Monotheism
+order: 290
+name: {en: Monotheism, ru: Монотеизм}
+era: medieval
+cost: 200
+requires: [philosophy, mysticism]

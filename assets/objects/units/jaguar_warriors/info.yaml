@@ -1,0 +1,12 @@
+# units: Jaguar Warriors
+order: 430
+name: {en: Jaguar Warriors, ru: Воины-ягуары}
+glyph: Jg
+domain: land
+cost: 10
+attack: 2
+defense: 1
+moves: 1
+obsoleted_by: phalanx
+unique_to: aztecs
+replaces: warriors

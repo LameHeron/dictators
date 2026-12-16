@@ -1,0 +1,13 @@
+# civics: Civil Engineering
+order: 120
+name: {en: Civil Engineering, ru: Гражданское строительство}
+era: renaissance
+cost: 200
+requires: [guilds]
+effects:
+- {kind: housing, value: 2}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: economic
+  name: {en: "Urban Planning", ru: "Градостроительство"}
+  effects:
+  - {kind: housing, value: 2}

@@ -1,0 +1,17 @@
+# terrain: Mountains
+order: 110
+name: {en: Mountains, ru: Горы}
+domain: land
+yields: {food: 0, shields: 1, trade: 0}
+move_cost: 3
+defense: 200
+elevation: 2
+pattern: mountains
+color: '#7a6a5a'
+deposits:
+  depth_shift: 1          # deposits lie one level deeper (never past the resource's max)
+  amount_pct: 150         # larger deposits (never past the resource's max)
+  extract_tech: mining    # anything here needs Mining to extract
+blend_priority: 55            # higher spreads a ragged edge onto lower neighbors
+features: {kind: peaks, sprites: 3, count: 3}   # drawn over the seamless ground (feature_<i>.png)
+soil: rock

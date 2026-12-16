@@ -1,0 +1,10 @@
+# buildings: Moon Landing
+order: 366
+name: {en: Moon Landing, ru: Высадка на Луну}
+district: spaceport
+cost: 900
+upkeep: 0
+project: true
+requires_project: satellite_launch
+requires_tech: space_flight
+requires_resource: [microchips]

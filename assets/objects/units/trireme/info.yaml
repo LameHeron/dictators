@@ -1,0 +1,13 @@
+# units: Trireme
+order: 170
+name: {en: Trireme, ru: Трирема}
+glyph: Tr
+domain: sea
+cost: 40
+attack: 1
+defense: 1
+moves: 3
+cargo: 2
+requires_tech: map_making
+obsoleted_by: caravel
+coastal: true                # cannot enter deep ocean

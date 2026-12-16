@@ -1,0 +1,14 @@
+# buildings: Oracle
+order: 205
+name: {en: "Oracle", ru: "Оракул"}
+district: city_center
+cost: 190
+upkeep: 0
+wonder: true
+tourism: 2
+tile: {terrain: [hills, mountains], zones: [temperate, subtropical]}   # where the wonder stands (own tile)
+sprite_kind: temple
+requires_tech: mysticism
+effects:
+- {kind: yield_flat, yield: culture, value: 3}
+- {kind: yield_flat, yield: faith, value: 2}

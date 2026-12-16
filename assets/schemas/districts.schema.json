@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "districts.schema.json",
+  "title": "Districts: one object (assets/objects/districts/<id>/info.yaml)",
+  "description": "The object id is the folder name.",
+  "type": "object",
+  "required": [
+    "name",
+    "glyph",
+    "color",
+    "cost",
+    "yields"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "order": {
+      "type": "integer",
+      "description": "Sort key within the type (lower first)"
+    },
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "glyph": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2
+    },
+    "color": {
+      "$ref": "common.schema.json#/$defs/color"
+    },
+    "buildable": {
+      "type": "boolean"
+    },
+    "cost": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "requires_tech": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "terrain": {
+      "$ref": "common.schema.json#/$defs/idList"
+    },
+    "water": {
+      "type": "boolean"
+    },
+    "yields": {
+      "$ref": "common.schema.json#/$defs/yields"
+    },
+    "adjacency": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "match",
+          "yield",
+          "amount"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "match": {
+            "enum": [
+              "terrain",
+              "resource",
+              "district",
+              "river",
+              "city_center",
+              "any_district"
+            ]
+          },
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "yield": {
+            "$ref": "common.schema.json#/$defs/yield_name"
+          },
+          "amount": {
+            "type": "integer"
+          },
+          "per": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    },
+    "specialists": {
+      "$ref": "common.schema.json#/$defs/slots"
+    },
+    "effects": {
+      "$ref": "common.schema.json#/$defs/effects"
+    },
+    "river": {
+      "type": "boolean",
+      "description": "Must be placed on a river tile"
+    },
+    "power": {
+      "type": "integer",
+      "description": "Energy the district gives its city"
+    }
+  }
+}

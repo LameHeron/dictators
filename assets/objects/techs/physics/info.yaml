@@ -1,0 +1,6 @@
+# techs: Physics
+order: 330
+name: {en: Physics, ru: Физика}
+era: renaissance
+cost: 280
+requires: [navigation, literacy]

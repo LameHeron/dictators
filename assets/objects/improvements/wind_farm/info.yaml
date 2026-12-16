@@ -1,0 +1,13 @@
+# improvements: Wind Farm
+order: 73
+name: {en: Wind Farm, ru: Ветряная электростанция}
+layer: power                  # stands among fields: a farm or mine may share the tile
+build_turns: 5
+requires_tech: renewable_energy
+power: 3                      # energy for the owner's cities (see core/power_grid.gd)
+terrain: [plains, steppe, hills, tundra, grassland, desert]
+bonus:                        # turbines take a little of the harvest
+  plains: {food: -1}
+  grassland: {food: -1}
+  steppe: {food: -1}
+color: '#d0e0f0'

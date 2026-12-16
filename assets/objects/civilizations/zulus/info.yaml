@@ -1,0 +1,13 @@
+# civilizations: Zulus
+order: 160
+name: {en: Zulus, ru: Зулусы}
+leader: {en: Shaka, ru: Чака}
+color: '#a06030'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [warrior_code]
+city_names: [Ulundi, Bulawayo, Isandlwana, Nobamba, Ondini, Dukuza, Mgungundlovu, Kwadukuza, Emakhosini, Hlobane, Nongoma, Eshowe]
+ability:
+  name: {en: 'Amabutho', ru: 'Амабуто'}
+  description: {en: '+15% attack for all units.', ru: '+15% к атаке всех юнитов.'}
+  effects:
+  - {kind: unit_strength_pct, stat: attack, value: 15}

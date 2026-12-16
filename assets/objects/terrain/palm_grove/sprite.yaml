@@ -1,0 +1,11 @@
+# Written by tools/gen_sprites.py. Files listed here are regenerated;
+# remove a name to keep a hand-drawn replacement.
+generator: tools/gen_sprites.py
+files:
+  - feature_0.png
+  - feature_1.png
+  - ground.png
+  - sprite.png
+  - sprite_1.png
+  - sprite_2.png
+  - sprite_3.png

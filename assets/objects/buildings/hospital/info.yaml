@@ -1,0 +1,10 @@
+# buildings: Hospital
+order: 37
+name: {en: Hospital, ru: Больница}
+district: city_center
+cost: 100
+upkeep: 2
+requires_tech: sanitation
+effects:
+- {kind: housing, value: 2}
+- {kind: support, value: 5}

@@ -1,0 +1,14 @@
+# terrain: Steppe
+order: 35
+name: {en: Steppe, ru: Степь}
+domain: land
+yields: {food: 1, shields: 1, trade: 1}
+move_cost: 1
+defense: 0
+climate: {temp: [-2, 25], humidity: [15, 45]}   # envelope: deg C, humidity 0..100
+pattern: grass
+color: '#b8b060'
+flat: true                   # drawn as seamless ground (ground.png), no tile sprite
+blend_priority: 35            # higher spreads a ragged edge onto lower neighbors
+soil: chernozem
+drifts: [desert, plains, tundra]   # becomes one of these when the climate no longer fits

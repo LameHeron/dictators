@@ -1,0 +1,6 @@
+# beliefs: Missionary Zeal
+order: 300
+name: {en: Missionary Zeal, ru: Миссионерское рвение}
+kind: enhancer
+effects:
+- {kind: missionary_strength_pct, value: 50}

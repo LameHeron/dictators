@@ -1,0 +1,11 @@
+# buildings: Cathedral
+order: 150
+name: {en: Cathedral, ru: Собор}
+district: holy_site
+cost: 100
+upkeep: 2
+requires_tech: monotheism
+effects:
+- {kind: support, value: 10}
+- {kind: content, value: 3}
+- {kind: yield_flat, yield: faith, value: 2}

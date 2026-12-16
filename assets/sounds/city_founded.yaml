@@ -1,0 +1,7 @@
+# City founded: rising brass fanfare with bass.
+volume: 0.5
+voices:
+  - instrument: brass
+    notes: [ { note: C5, ms: 120 }, { note: G4, ms: 120 }, { note: C5, ms: 120 }, { note: E5, ms: 160 }, { note: G5, ms: 360 } ]
+  - instrument: bass
+    notes: [ { note: C3, ms: 240 }, { note: G2, ms: 240 }, { note: C3, ms: 400 } ]

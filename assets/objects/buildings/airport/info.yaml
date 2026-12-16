@@ -1,0 +1,11 @@
+# buildings: Airport
+order: 125
+name: {en: Airport, ru: Аэропорт}
+district: city_center
+cost: 160
+upkeep: 3
+requires_tech: flight
+airlift: true                    # land units may fly once a turn between cities with an airport
+tourism: 2
+effects:
+- {kind: yield_pct, yield: gold, value: 10}

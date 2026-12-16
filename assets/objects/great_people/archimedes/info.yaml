@@ -1,0 +1,5 @@
+# great_people: Archimedes
+order: 101
+name: {en: 'Archimedes', ru: 'Архимед'}
+type: scientist
+era: classical

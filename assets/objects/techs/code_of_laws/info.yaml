@@ -1,0 +1,6 @@
+# techs: Code of Laws
+order: 120
+name: {en: Code of Laws, ru: Свод законов}
+era: ancient
+cost: 50
+requires: [alphabet]

@@ -1,0 +1,9 @@
+# improvements: Spices plantation
+order: 87
+name: {en: Spices plantation, ru: "Плантация: пряности"}
+layer: land
+plantation: spices
+build_turns: 5
+requires_tech: seafaring
+terrain: [jungle]
+color: '#d06020'

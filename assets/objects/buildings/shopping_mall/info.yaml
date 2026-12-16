@@ -1,0 +1,14 @@
+# buildings: Shopping Mall
+order: 137
+name: {en: Shopping Mall, ru: Торговый центр}
+district: commercial
+cost: 160
+upkeep: 3
+requires_tech: plastics
+requires_building: marketplace
+requires_resource: [plastics]
+power: -1
+effects:
+- {kind: yield_pct, yield: luxury, value: 50}
+- {kind: yield_flat, yield: gold, value: 3}
+- {kind: content, value: 1}

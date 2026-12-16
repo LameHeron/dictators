@@ -1,0 +1,6 @@
+# beliefs: Feed the World
+order: 100
+name: {en: Feed the World, ru: Накорми мир}
+kind: follower
+effects:
+- {kind: yield_flat, yield: food, value: 2}

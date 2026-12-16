@@ -1,0 +1,6 @@
+# beliefs: Meeting House
+order: 210
+name: {en: Meeting House, ru: Дом собраний}
+kind: worship
+effects:
+- {kind: yield_flat, yield: shields, value: 2}

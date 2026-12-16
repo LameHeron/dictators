@@ -1,0 +1,14 @@
+# buildings: Burj Khalifa
+order: 392
+name: {en: "Burj Khalifa", ru: "Бурдж-Халифа"}
+district: city_center
+cost: 950
+upkeep: 0
+wonder: true
+tile: {terrain: [desert], zones: [subtropical, tropical]}   # where the wonder stands (own tile)
+sprite_kind: tower
+tourism: 5
+requires_tech: robotics
+effects:
+- {kind: housing, value: 4}
+- {kind: yield_pct, yield: gold, value: 20}

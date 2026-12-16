@@ -1,0 +1,12 @@
+# units: Galleon
+order: 180
+name: {en: Galleon, ru: Галеон}
+glyph: Ga
+domain: sea
+cost: 40
+attack: 0
+defense: 2
+moves: 4
+cargo: 4
+requires_tech: navigation
+obsoleted_by: transport

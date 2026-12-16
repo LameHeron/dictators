@@ -1,0 +1,14 @@
+# buildings: The Internet
+order: 390
+name: {en: "The Internet", ru: "Интернет"}
+district: city_center
+cost: 900
+upkeep: 0
+wonder: true
+tile: {near_district: campus}   # where the wonder stands (own tile)
+sprite_kind: pagoda
+tourism: 4
+requires_tech: the_internet
+requires_resource: [microchips]
+effects:
+- {kind: yield_pct, yield: science, value: 15, scope: player}

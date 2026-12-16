@@ -1,0 +1,6 @@
+# techs: Refining
+order: 450
+name: {en: Refining, ru: Нефтепереработка}
+era: industrial
+cost: 600
+requires: [chemistry, industrialization]

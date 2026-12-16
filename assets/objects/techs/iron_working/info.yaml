@@ -1,0 +1,6 @@
+# techs: Iron Working
+order: 90
+name: {en: Iron Working, ru: Обработка железа}
+era: ancient
+cost: 50
+requires: [bronze_working, warrior_code]

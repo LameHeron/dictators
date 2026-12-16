@@ -1,0 +1,11 @@
+# governments: Monarchy
+order: 30
+name: {en: Monarchy, ru: Монархия}
+requires_tech: monarchy
+max_rate: 70
+policy_slots: {military: 2, economic: 1, diplomatic: 1}   # civic cards this government can hold
+effects:
+- {kind: support, value: 5}
+- {kind: corruption_pct, value: 20}
+- {kind: free_upkeep, value: 3}
+- {kind: content, value: 1}

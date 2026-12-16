@@ -1,0 +1,12 @@
+# units: Caravel
+order: 175
+name: {en: Caravel, ru: Каравелла}
+glyph: Cv
+domain: sea
+cost: 40
+attack: 1
+defense: 2
+moves: 3
+cargo: 3
+requires_tech: navigation
+obsoleted_by: transport

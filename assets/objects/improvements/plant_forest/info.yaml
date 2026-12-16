@@ -1,0 +1,10 @@
+# improvements: Plant forest
+order: 61
+name: {en: Plant forest, ru: Посадить лес}
+layer: terraform
+terraform: plant_forest
+key: L
+build_turns: 4
+requires_tech: forestry
+terrain: [grassland, plains, tundra, steppe]
+color: '#2a7a2a'

@@ -1,0 +1,11 @@
+# buildings: Ikanda
+order: 615
+name: {en: Ikanda, ru: Иканда}
+district: encampment
+cost: 40
+upkeep: 1
+requires_tech: bronze_working
+unique_to: zulus
+effects:
+- {kind: veteran_units, value: 1}
+- {kind: housing, value: 1}

@@ -1,0 +1,6 @@
+# techs: Fusion Power
+order: 544
+name: {en: Fusion Power, ru: Термоядерный синтез}
+era: future
+cost: 3200
+requires: [nuclear_power, superconductors]

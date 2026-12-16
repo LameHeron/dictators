@@ -1,0 +1,6 @@
+# beliefs: Religious Community
+order: 140
+name: {en: Religious Community, ru: Община верующих}
+kind: follower
+effects:
+- {kind: housing, value: 2}

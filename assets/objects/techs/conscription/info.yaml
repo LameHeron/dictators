@@ -1,0 +1,6 @@
+# techs: Conscription
+order: 430
+name: {en: Conscription, ru: Воинская повинность}
+era: industrial
+cost: 500
+requires: [democracy, metallurgy]

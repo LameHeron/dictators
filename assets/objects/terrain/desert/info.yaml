@@ -1,0 +1,14 @@
+# terrain: Desert
+order: 40
+name: {en: Desert, ru: Пустыня}
+domain: land
+yields: {food: 0, shields: 1, trade: 0}
+move_cost: 1
+defense: 0
+climate: {temp: [8, 45], humidity: [0, 30]}   # envelope: deg C, humidity 0..100
+pattern: sand
+color: '#e0c878'
+flat: true                   # drawn as seamless ground (ground.png), no tile sprite
+blend_priority: 40            # higher spreads a ragged edge onto lower neighbors
+soil: sand
+drifts: [steppe, palm_grove]   # becomes one of these when the climate no longer fits

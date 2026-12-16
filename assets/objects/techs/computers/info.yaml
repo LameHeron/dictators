@@ -1,0 +1,6 @@
+# techs: Computers
+order: 506
+name: {en: Computers, ru: Компьютеры}
+era: atomic
+cost: 1300
+requires: [integrated_circuits]

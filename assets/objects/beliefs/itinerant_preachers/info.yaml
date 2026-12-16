@@ -1,0 +1,6 @@
+# beliefs: Itinerant Preachers
+order: 310
+name: {en: Itinerant Preachers, ru: Странствующие проповедники}
+kind: enhancer
+effects:
+- {kind: spread_radius, value: 3}

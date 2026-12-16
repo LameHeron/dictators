@@ -1,0 +1,6 @@
+# techs: Integrated Circuits
+order: 503
+name: {en: Integrated Circuits, ru: Интегральные схемы}
+era: atomic
+cost: 1250
+requires: [semiconductors, mass_production]

@@ -1,0 +1,18 @@
+# eras: Middle Ages
+order: 30
+name: {en: Middle Ages, ru: Средневековье}
+start_year: 500
+color: "#9a7a4a"
+# Highlights listed on the new era screen.
+features:
+  - {en: "The Republic: trade and science over the sword.", ru: "Республика: торговля и наука вместо меча."}
+  - {en: "Monotheism: cathedrals, inquisitors and the dogmas of faith.", ru: "Монотеизм: соборы, инквизиторы и догматы веры."}
+  - {en: "Gunpowder brings musketeers; castles harden the cities.", ru: "Порох приносит мушкетёров, замки укрепляют города."}
+  - {en: "Navigation: caravels and galleons cross the open ocean.", ru: "Навигация: каравеллы и галеоны выходят в открытый океан."}
+# Moving parts of scene.png (scene pixels, speeds in pixels per second).
+scene_anim:
+  - {kind: move, sprite: cloud, x: 34, y: 12, speed: 2}
+  - {kind: move, sprite: cloud_small, x: 164, y: 18, speed: 3}
+  - {kind: flag, x: 79, y: 26, color: "#c42424"}
+  - {kind: flag, x: 161, y: 26, color: "#c42424"}
+  - {kind: flag, x: 120, y: 24, color: "#c42424"}

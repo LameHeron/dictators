@@ -1,0 +1,14 @@
+# buildings: Arcology City
+order: 397
+name: {en: "Arcology City", ru: "Город-аркология"}
+district: city_center
+cost: 1400
+upkeep: 0
+wonder: true
+tile: {terrain: [desert, plains, grassland, hills]}   # where the wonder stands (own tile)
+sprite_kind: tower
+tourism: 5
+requires_tech: arcology
+effects:
+- {kind: housing, value: 10}
+- {kind: content, value: 2, scope: player}

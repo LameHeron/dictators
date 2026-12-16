@@ -1,0 +1,7 @@
+# Catapult attack: creaking wood, then a heavy thud.
+volume: 0.55
+voices:
+  - instrument: clash
+    notes: [ { note: D3, ms: 90 }, { note: E3, ms: 90 }, { rest: 120 } ]
+  - instrument: drum
+    notes: [ { rest: 180 }, { note: E1, ms: 260 }, { note: C1, ms: 200 } ]

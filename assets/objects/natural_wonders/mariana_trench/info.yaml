@@ -1,0 +1,10 @@
+# natural_wonders: Mariana Trench
+order: 30
+name: {en: Mariana Trench, ru: Марианская впадина}
+color: '#081040'
+size: 3
+terrain: [deep_ocean]
+yields: {food: 1}
+yields_tech: {tech: computers, yields: {science: 4}}
+discover: {science: 40}   # for the first to see it
+sprite_kind: abyss

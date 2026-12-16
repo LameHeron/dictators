@@ -1,0 +1,13 @@
+# civilizations: Chinese
+order: 50
+name: {en: Chinese, ru: Китайцы}
+leader: {en: Qin Shi Huang, ru: Цинь Шихуанди}
+color: '#4aff6a'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [ceremonial_burial]
+city_names: [Beijing, Shanghai, Guangzhou, Nanjing, Xian, Chengdu, Hangzhou, Tianjin, Kaifeng, Luoyang, Wuhan, Suzhou]
+ability:
+  name: {en: 'Dynastic Cycle', ru: 'Династический цикл'}
+  description: {en: '+10% science.', ru: '+10% науки.'}
+  effects:
+  - {kind: yield_pct, yield: science, value: 10}

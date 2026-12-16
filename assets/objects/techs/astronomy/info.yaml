@@ -1,0 +1,6 @@
+# techs: Astronomy
+order: 200
+name: {en: Astronomy, ru: Астрономия}
+era: classical
+cost: 100
+requires: [mysticism, mathematics]

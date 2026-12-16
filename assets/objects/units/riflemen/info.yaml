@@ -1,0 +1,11 @@
+# units: Riflemen
+order: 140
+name: {en: Riflemen, ru: Стрелки}
+glyph: Ri
+domain: land
+cost: 50
+attack: 5
+defense: 5
+moves: 1
+requires_tech: conscription
+obsoleted_by: infantry

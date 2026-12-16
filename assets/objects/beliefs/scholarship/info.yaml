@@ -1,0 +1,6 @@
+# beliefs: Scholarship
+order: 120
+name: {en: Scholarship, ru: Учёность}
+kind: follower
+effects:
+- {kind: yield_flat, yield: science, value: 2}

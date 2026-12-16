@@ -1,0 +1,11 @@
+# buildings: Stadium
+order: 76
+name: {en: Stadium, ru: Стадион}
+district: theater
+cost: 110
+tourism: 1
+upkeep: 3
+requires_tech: mass_production
+power: -1
+effects:
+- {kind: content, value: 2}

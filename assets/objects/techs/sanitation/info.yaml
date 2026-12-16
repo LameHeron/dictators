@@ -1,0 +1,6 @@
+# techs: Sanitation
+order: 484
+name: {en: Sanitation, ru: Санитария}
+era: modern
+cost: 850
+requires: [medicine, the_corporation]

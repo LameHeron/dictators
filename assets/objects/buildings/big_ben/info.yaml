@@ -1,0 +1,13 @@
+# buildings: Big Ben
+order: 381
+name: {en: "Big Ben", ru: "Биг-Бен"}
+district: city_center
+cost: 480
+upkeep: 0
+wonder: true
+tile: {river: true, terrain: [grassland, plains], zones: [temperate, subarctic]}   # where the wonder stands (own tile)
+sprite_kind: tower
+tourism: 2
+requires_tech: the_corporation
+effects:
+- {kind: yield_pct, yield: gold, value: 25}

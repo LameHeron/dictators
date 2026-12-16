@@ -1,0 +1,7 @@
+# Religion founded: bells in fourths.
+volume: 0.45
+voices:
+  - instrument: bell
+    notes: [ { note: D5, ms: 260 }, { note: G5, ms: 260 }, { note: D6, ms: 700 } ]
+  - instrument: organ
+    notes: [ { note: G3, ms: 1220 } ]

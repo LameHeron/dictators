@@ -1,0 +1,11 @@
+# resources: Cotton
+order: 320
+name: {en: Cotton, ru: Хлопок}
+kind: luxury
+terrain: [grassland, plains]
+bonus: {gold: 2, shields: 1}
+frequency: 1
+color: '#f8f8f0'
+climate: {temp: [16, 28]}   # outside this the crop yields half
+plantation: {terrain: [grassland, plains], turns: 6, tech: trade}
+deposit: {renewable: true, depth: {min: 0, max: 0}}

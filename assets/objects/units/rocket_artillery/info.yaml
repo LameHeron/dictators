@@ -1,0 +1,11 @@
+# units: Rocket Artillery
+order: 158
+name: {en: Rocket Artillery, ru: "Реактивная артиллерия (РСЗО)"}
+glyph: RA
+domain: land
+cost: 110
+attack: 16
+defense: 3
+moves: 2
+requires_tech: rocketry
+requires_resource: [aluminum]

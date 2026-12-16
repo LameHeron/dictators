@@ -1,0 +1,13 @@
+# buildings: Amphitheater
+order: 160
+name: {en: Amphitheater, ru: Амфитеатр}
+district: theater
+cost: 70
+tourism: 1
+upkeep: 2
+requires_tech: construction
+specialists: {artist: 1}
+effects:
+- {kind: support, value: 5}
+- {kind: content, value: 2}
+- {kind: yield_flat, yield: culture, value: 2}

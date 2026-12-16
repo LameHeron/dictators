@@ -1,0 +1,8 @@
+# districts: Wonder
+order: 900
+name: {en: Wonder, ru: Чудо света}
+glyph: W
+color: '#e8c040'
+buildable: false             # placed by a wonder of the world built on its own tile
+cost: 1
+yields: {culture: 2}

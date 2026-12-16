@@ -1,0 +1,6 @@
+# techs: Metallurgy
+order: 360
+name: {en: Metallurgy, ru: Металлургия}
+era: renaissance
+cost: 300
+requires: [gunpowder, university]

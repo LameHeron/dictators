@@ -1,0 +1,11 @@
+# units: Infantry
+order: 135
+name: {en: Infantry, ru: Пехота}
+glyph: In
+domain: land
+cost: 50
+attack: 6
+defense: 6
+moves: 1
+requires_tech: replaceable_parts
+obsoleted_by: mech_infantry

@@ -1,0 +1,20 @@
+# improvements: Railroad
+order: 13
+name: {en: Railroad, ru: Железная дорога}
+layer: road
+key: R
+build_turns: 4
+requires_tech: railroad
+upgrades_from: road_asphalt
+move_cost: 1                     # twelfths of a move point
+terrain: [grassland, plains, desert, oasis, tundra, forest, jungle, swamp, hills, mountains, arctic, steppe, taiga, palm_grove, canyon, volcano]
+bonus:
+  grassland: {trade: 2, shields: 1}
+  plains: {trade: 2, shields: 1}
+  steppe: {trade: 2, shields: 1}
+  desert: {trade: 2, shields: 1}
+  hills: {trade: 1, shields: 1}
+  tundra: {trade: 1, shields: 1}
+  forest: {shields: 1}
+  mountains: {shields: 1}
+color: '#5a4a3a'

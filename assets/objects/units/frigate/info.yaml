@@ -1,0 +1,13 @@
+# units: Frigate
+order: 190
+name: {en: Frigate, ru: Фрегат}
+glyph: Fr
+domain: sea
+cost: 50
+attack: 4
+defense: 2
+moves: 4
+cargo: 2
+requires_tech: magnetism
+obsoleted_by: destroyer
+requires_resource: [iron]

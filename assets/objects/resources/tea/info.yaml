@@ -1,0 +1,11 @@
+# resources: Tea
+order: 325
+name: {en: Tea, ru: Чай}
+kind: luxury
+terrain: [hills]
+bonus: {gold: 2, science: 1}
+frequency: 1
+color: '#3a8a4a'
+climate: {temp: [14, 24], humidity: [55, 100]}   # outside this the crop yields half
+plantation: {terrain: [hills], turns: 8, tech: mysticism}
+deposit: {renewable: true, depth: {min: 0, max: 0}}

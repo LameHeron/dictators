@@ -1,0 +1,14 @@
+# buildings: Motherland Monument
+order: 253
+name: {en: Motherland Monument, ru: Монумент «Родина-мать»}
+district: city_center
+cost: 420
+upkeep: 6
+tourism: 1
+requires_tech: steel
+megaproject: {sites: [capital, culture]}
+effects:
+- {kind: yield_flat, yield: culture, value: 3}
+- {kind: content, value: 2}
+- {kind: support, value: 8}
+- {kind: support, value: 2, scope: player}

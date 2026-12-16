@@ -1,0 +1,12 @@
+# buildings: Film Studio
+order: 600
+name: {en: Film Studio, ru: Киностудия}
+district: theater
+cost: 90
+upkeep: 2
+requires_tech: radio
+unique_to: americans
+tourism: 2
+effects:
+- {kind: yield_flat, yield: culture, value: 3}
+- {kind: yield_pct, yield: gold, value: 10}

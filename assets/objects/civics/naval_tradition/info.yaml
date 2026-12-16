@@ -1,0 +1,13 @@
+# civics: Naval Tradition
+order: 90
+name: {en: Naval Tradition, ru: Морские традиции}
+era: medieval
+cost: 110
+requires: [military_tradition]
+effects:
+- {kind: unit_moves, domain: sea, value: 1}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: military
+  name: {en: "Maritime Industries", ru: "Морская промышленность"}
+  effects:
+  - {kind: unit_strength_pct, stat: attack, domain: sea, value: 15}

@@ -1,0 +1,6 @@
+# techs: Mars Colonization
+order: 538
+name: {en: Mars Colonization, ru: Колонизация Марса}
+era: information
+cost: 2800
+requires: [space_flight, robotics]

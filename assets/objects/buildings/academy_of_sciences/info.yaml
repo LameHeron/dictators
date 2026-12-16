@@ -1,0 +1,13 @@
+# buildings: Academy of Sciences
+order: 251
+name: {en: Academy of Sciences, ru: Академия наук}
+district: city_center
+cost: 320
+upkeep: 5
+tourism: 1
+requires_tech: scientific_theory
+megaproject: {sites: [capital, science]}
+effects:
+- {kind: yield_flat, yield: culture, value: 4}
+- {kind: content, value: 1}
+- {kind: support, value: 4}

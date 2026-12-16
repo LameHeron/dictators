@@ -1,0 +1,13 @@
+# civics: Guilds
+order: 100
+name: {en: Guilds, ru: Гильдии}
+era: medieval
+cost: 140
+requires: [state_workforce]
+effects:
+- {kind: yield_pct, yield: gold, value: 15}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: economic
+  name: {en: "Town Charters", ru: "Городские хартии"}
+  effects:
+  - {kind: yield_pct, yield: gold, value: 15}

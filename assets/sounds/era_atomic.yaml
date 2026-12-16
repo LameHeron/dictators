@@ -1,0 +1,11 @@
+# Atomic era theme: a tense phrygian pulse, original, early-90s FM style.
+volume: 0.45
+voices:
+  - instrument: bell
+    notes: [ { note: D5, ms: 200 }, { note: C5, ms: 200 }, { note: D5, ms: 200 }, { note: C5, ms: 200 }, { note: C5, ms: 200 }, { note: C5, ms: 200 }, { note: C5, ms: 200 }, { note: C5, ms: 400 }, { note: C5, ms: 200 }, { note: C5, ms: 200 }, { note: C5, ms: 200 }, { note: C5, ms: 200 }, { note: D5, ms: 200 }, { note: E5, ms: 200 }, { note: E5, ms: 200 }, { note: F5, ms: 400 }, { note: G5, ms: 200 }, { note: G5, ms: 200 }, { note: E5, ms: 200 }, { note: E5, ms: 200 }, { note: C5, ms: 200 }, { note: D5, ms: 200 }, { note: E5, ms: 200 }, { note: D5, ms: 400 }, { note: D5, ms: 200 }, { note: D5, ms: 200 }, { note: D5, ms: 200 }, { note: F5, ms: 200 }, { note: D5, ms: 200 }, { note: C5, ms: 200 }, { note: E5, ms: 200 }, { note: D5, ms: 400 }, { note: E5, ms: 800 } ]
+  - instrument: organ
+    notes: [ { note: E4, ms: 800 }, { note: A4, ms: 800 }, { note: B4, ms: 800 }, { note: E4, ms: 800 }, { note: C5, ms: 800 }, { note: A4, ms: 800 }, { note: B4, ms: 800 }, { note: E4, ms: 800 }, { note: E4, ms: 800 } ]
+  - instrument: bass
+    notes: [ { note: E3, ms: 400 }, { note: B3, ms: 400 }, { note: A3, ms: 400 }, { note: E4, ms: 400 }, { note: B3, ms: 400 }, { note: F4, ms: 400 }, { note: E3, ms: 400 }, { note: B3, ms: 400 }, { note: C4, ms: 400 }, { note: G4, ms: 400 }, { note: A3, ms: 400 }, { note: E4, ms: 400 }, { note: B3, ms: 400 }, { note: F4, ms: 400 }, { note: E3, ms: 400 }, { note: B3, ms: 400 }, { note: E3, ms: 800 } ]
+  - instrument: drum
+    notes: [ { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 200 }, { note: C2, ms: 800 } ]

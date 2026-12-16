@@ -1,0 +1,13 @@
+# civics: Rapid Deployment
+order: 176
+name: {en: Rapid Deployment, ru: Быстрое развёртывание}
+era: atomic
+cost: 1100
+requires: [cold_war]
+effects:
+- {kind: unit_moves, domain: land, value: 1}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: military
+  name: {en: "Strategic Air Force", ru: "Стратегическая авиация"}
+  effects:
+  - {kind: unit_strength_pct, stat: attack, value: 15}

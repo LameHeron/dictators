@@ -1,0 +1,6 @@
+# techs: Mathematics
+order: 130
+name: {en: Mathematics, ru: Математика}
+era: ancient
+cost: 60
+requires: [alphabet, masonry]

@@ -1,0 +1,13 @@
+# units: Artillery
+order: 160
+name: {en: Artillery, ru: Артиллерия}
+glyph: At
+domain: land
+cost: 60
+attack: 10
+defense: 2
+moves: 1
+requires_tech: electricity
+heavy: true                  # stops after fording a river
+requires_resource: [iron]
+obsoleted_by: rocket_artillery

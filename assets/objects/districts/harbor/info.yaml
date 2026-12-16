@@ -1,0 +1,18 @@
+# districts: Harbor
+order: 90
+name: {en: Harbor, ru: Гавань}
+glyph: Hb
+color: '#40c0c0'
+cost: 60
+requires_tech: map_making
+water: true
+terrain: [ocean, shallow_sea]
+yields: {food: 1, gold: 1}
+adjacency:
+- {match: city_center, yield: gold, amount: 1}
+specialists: {merchant: 1}
+effects:
+- kind: tile_yield
+  terrain: [ocean, shallow_sea, deep_ocean]
+  yield: food
+  value: 1

@@ -1,0 +1,14 @@
+# civilizations: Aztecs
+order: 70
+name: {en: Aztecs, ru: Ацтеки}
+leader: {en: Montezuma, ru: Монтесума}
+color: '#ff9a3a'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [warrior_code]
+city_names: [Tenochtitlan, Texcoco, Tlacopan, Teotihuacan, Tlaxcala, Xochicalco, Malinalco, Tula, Cholula, Tzintzuntzan,
+  Azcapotzalco, Coyoacan]
+ability:
+  name: {en: 'Legend of the Five Suns', ru: 'Легенда о пяти солнцах'}
+  description: {en: '+20% faith.', ru: '+20% веры.'}
+  effects:
+  - {kind: yield_pct, yield: faith, value: 20}

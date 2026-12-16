@@ -1,0 +1,10 @@
+# buildings: Arcology
+order: 40
+name: {en: Arcology, ru: Аркология}
+district: residential
+cost: 300
+upkeep: 4
+requires_tech: arcology
+effects:
+- {kind: housing, value: 6}
+- {kind: content, value: 2}

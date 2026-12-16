@@ -1,0 +1,6 @@
+# techs: Trade
+order: 180
+name: {en: Trade, ru: Торговля}
+era: classical
+cost: 110
+requires: [literacy, pottery]

@@ -1,0 +1,6 @@
+# techs: Chivalry
+order: 280
+name: {en: Chivalry, ru: Рыцарство}
+era: medieval
+cost: 180
+requires: [feudalism, horseback_riding]

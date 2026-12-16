@@ -1,0 +1,11 @@
+# buildings: Stock Exchange
+order: 135
+name: {en: Stock Exchange, ru: Биржа}
+district: commercial
+cost: 140
+upkeep: 3
+requires_tech: the_corporation
+requires_building: bank
+specialists: {merchant: 1}
+effects:
+- {kind: yield_pct, yield: gold, value: 30}

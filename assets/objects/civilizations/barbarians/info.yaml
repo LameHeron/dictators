@@ -1,0 +1,8 @@
+# civilizations: Bandits (not playable: rebels from revolting tiles)
+order: 999
+name: {en: Bandits, ru: Разбойники}
+leader: {en: Bandit chief, ru: Атаман}
+color: '#202020'
+playable: false
+start_units: [warriors]       # unused: bandits are not playable
+city_names: [Den]

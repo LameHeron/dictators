@@ -1,0 +1,15 @@
+# resources: Coal
+order: 60
+name: {en: Coal, ru: Уголь}
+kind: strategic
+terrain: [hills, mountains, taiga, plains]
+bonus: {shields: 2}
+frequency: 2
+color: '#303030'
+deposit:
+  renewable: false
+  depth: {min: 0, max: 3}          # 0 any unit sees it, 1 workers survey, 2-3 geologists survey
+  depth_weights: [35, 35, 20, 10]      # chance of each depth, percent
+  amount: {min: 40, max: 300}      # turns of extraction at normal abundance
+  extract_tech: {"2": mining, "3": seismology}      # tech needed to extract by depth
+  needs_quarry: 2                  # deep deposits need a deep quarry on the tile

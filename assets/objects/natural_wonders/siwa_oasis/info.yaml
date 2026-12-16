@@ -1,0 +1,9 @@
+# natural_wonders: Siwa Oasis
+order: 90
+name: {en: Siwa Oasis, ru: Оазис Сива}
+color: '#3ab060'
+size: 1
+terrain: [oasis]
+yields: {food: 3, gold: 2, faith: 1}
+discover: {gold: 30}   # for the first to see it
+sprite_kind: oasis

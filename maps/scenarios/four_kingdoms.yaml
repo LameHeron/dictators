@@ -1,0 +1,181 @@
+# Four Kingdoms: a 56x36 starter scenario for four civilizations.
+# Generated with the continents preset (seed 2026), editable in apps/mapeditor.
+name: "Four Kingdoms"
+width: 56
+height: 36
+grid: hex
+wrap_x: true
+legend:
+  "a": arctic
+  "~": ocean
+  "t": tundra
+  "p": plains
+  "h": hills
+  "m": mountains
+  "f": forest
+  "g": grassland
+  "j": jungle
+  "d": desert
+  "o": oasis
+rows:
+  - "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~ttttttttt~~~~~~~~~~~~~~~~~~~~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~ppppphhhhtttttttttttt~~~~~~~~~~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~pppphmmmmmhpffggggttptt~~~~~~~~~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~pppphmmmmmmhhgfgfffpfgff~~~~~~~~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~ppphhmmmmmmhgffgfgfgggfff~~~~~~~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~ppphhmmmmmmhhffgffffffgffg~~~~~~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~pppphhmmmmmmhfffffgfgfffpf~~~~~~~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~pppphmmmmmmhffffhhfpfgfpp~~~~~~~pp"
+  - "p~~~~~~~~~~~~~~~~~~~~~ppgfhhmmmhhfgffhhhfpggfp~~~~~~~~pp"
+  - "p~~~~~~~~~~~~~~~~~~~~~pgfffhhhhhfgffjhhhppppppp~~~~~~~pp"
+  - "~~~~~~~~~~~~~~~~~~~~~~pffgfffhhhgfgghhhhpppppp~~~~~~~~dd"
+  - "~~~~~~~~~~~~~~~~~~~~~~~gffgfggggfggffghhpppppppppdddd~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~ffffgfhhhhgfgggpppppppppppddd~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~fgfgfhhhhhhgppppppppppfppppddd~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~ffgfhhmmhhppppppppppppppppddd~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~fgffhhhmmhhppppppppfppppppddd~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~gffghhmmmhdpppppppfpppppppdd~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~~ffggphhhddpppdpppppppppddddd~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~~pffppppppppppdpophhppppddddd~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~~~ppppppddddd~dddphhppppdddddd"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~~~ppppdppddd~~dddphpppppppppp~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~pppppppp~~~ppppfpgpppppppp~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ppppp~~~~~~pppppfgpfppppf~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~p~~~~~~~~ppppffggggggff~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~p~~~~~~~~~ppppgfffgggf~~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~pfpgfgffgggf~~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ffggffggggf~~~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~gffgfgg~~~~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+  - "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+  - "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+resources:
+  - { x: 13, y: 0, id: oil }
+  - { x: 18, y: 0, id: oil }
+  - { x: 21, y: 0, id: oil }
+  - { x: 28, y: 0, id: oil }
+  - { x: 29, y: 0, id: oil }
+  - { x: 52, y: 0, id: oil }
+  - { x: 6, y: 1, id: fish }
+  - { x: 41, y: 1, id: fish }
+  - { x: 52, y: 1, id: fish }
+  - { x: 10, y: 2, id: fish }
+  - { x: 32, y: 2, id: fish }
+  - { x: 38, y: 2, id: fish }
+  - { x: 14, y: 3, id: fish }
+  - { x: 1, y: 4, id: fish }
+  - { x: 20, y: 4, id: fish }
+  - { x: 24, y: 4, id: wheat }
+  - { x: 25, y: 4, id: horses }
+  - { x: 34, y: 4, id: game }
+  - { x: 38, y: 4, id: game }
+  - { x: 35, y: 6, id: horses }
+  - { x: 39, y: 6, id: game }
+  - { x: 4, y: 7, id: fish }
+  - { x: 5, y: 7, id: fish }
+  - { x: 26, y: 7, id: coal }
+  - { x: 0, y: 8, id: fish }
+  - { x: 30, y: 8, id: gold }
+  - { x: 37, y: 8, id: wheat }
+  - { x: 7, y: 9, id: fish }
+  - { x: 8, y: 9, id: fish }
+  - { x: 15, y: 9, id: fish }
+  - { x: 22, y: 9, id: wheat }
+  - { x: 34, y: 9, id: game }
+  - { x: 40, y: 9, id: game }
+  - { x: 43, y: 9, id: game }
+  - { x: 3, y: 10, id: fish }
+  - { x: 22, y: 10, id: wheat }
+  - { x: 28, y: 10, id: gold }
+  - { x: 39, y: 10, id: coal }
+  - { x: 3, y: 11, id: fish }
+  - { x: 22, y: 11, id: horses }
+  - { x: 32, y: 11, id: coal }
+  - { x: 42, y: 11, id: wheat }
+  - { x: 55, y: 11, id: wheat }
+  - { x: 5, y: 12, id: fish }
+  - { x: 36, y: 12, id: gems }
+  - { x: 41, y: 12, id: horses }
+  - { x: 37, y: 13, id: coal }
+  - { x: 40, y: 13, id: wheat }
+  - { x: 42, y: 13, id: wheat }
+  - { x: 1, y: 14, id: fish }
+  - { x: 34, y: 14, id: horses }
+  - { x: 50, y: 14, id: oil }
+  - { x: 8, y: 15, id: fish }
+  - { x: 23, y: 15, id: fish }
+  - { x: 26, y: 15, id: game }
+  - { x: 35, y: 15, id: game }
+  - { x: 49, y: 15, id: horses }
+  - { x: 33, y: 16, id: coal }
+  - { x: 37, y: 16, id: wheat }
+  - { x: 11, y: 17, id: fish }
+  - { x: 28, y: 17, id: wheat }
+  - { x: 31, y: 17, id: coal }
+  - { x: 32, y: 17, id: gold }
+  - { x: 11, y: 18, id: fish }
+  - { x: 30, y: 18, id: coal }
+  - { x: 36, y: 18, id: coal }
+  - { x: 39, y: 18, id: wheat }
+  - { x: 11, y: 19, id: fish }
+  - { x: 26, y: 19, id: wheat }
+  - { x: 51, y: 19, id: horses }
+  - { x: 5, y: 20, id: fish }
+  - { x: 34, y: 21, id: wheat }
+  - { x: 36, y: 21, id: horses }
+  - { x: 19, y: 22, id: fish }
+  - { x: 31, y: 22, id: wheat }
+  - { x: 0, y: 23, id: fish }
+  - { x: 9, y: 23, id: fish }
+  - { x: 13, y: 23, id: fish }
+  - { x: 29, y: 23, id: wheat }
+  - { x: 45, y: 23, id: wheat }
+  - { x: 50, y: 23, id: horses }
+  - { x: 51, y: 23, id: wheat }
+  - { x: 54, y: 23, id: horses }
+  - { x: 14, y: 24, id: fish }
+  - { x: 35, y: 24, id: wheat }
+  - { x: 1, y: 25, id: fish }
+  - { x: 30, y: 25, id: wheat }
+  - { x: 45, y: 25, id: game }
+  - { x: 49, y: 25, id: horses }
+  - { x: 44, y: 26, id: game }
+  - { x: 53, y: 26, id: game }
+  - { x: 19, y: 27, id: fish }
+  - { x: 25, y: 27, id: fish }
+  - { x: 41, y: 27, id: wheat }
+  - { x: 43, y: 27, id: wheat }
+  - { x: 46, y: 27, id: game }
+  - { x: 51, y: 27, id: game }
+  - { x: 17, y: 28, id: fish }
+  - { x: 26, y: 28, id: fish }
+  - { x: 46, y: 28, id: game }
+  - { x: 10, y: 29, id: fish }
+  - { x: 24, y: 29, id: fish }
+  - { x: 27, y: 29, id: fish }
+  - { x: 47, y: 29, id: wheat }
+  - { x: 17, y: 30, id: fish }
+  - { x: 23, y: 31, id: fish }
+  - { x: 24, y: 31, id: fish }
+  - { x: 43, y: 32, id: fish }
+  - { x: 15, y: 34, id: fish }
+  - { x: 24, y: 34, id: fish }
+  - { x: 40, y: 35, id: oil }
+  - { x: 48, y: 35, id: oil }
+  - { x: 47, y: 25, id: quartz }
+  - { x: 41, y: 4, id: quartz }
+  - { x: 26, y: 11, id: quartz }
+  - { x: 54, y: 13, id: quartz }
+rivers:
+  - [[32, 12], [33, 12], [34, 12], [35, 12], [34, 13], [34, 14], [33, 13], [32, 13], [33, 14], [32, 14], [31, 14], [30, 14], [29, 15], [28, 15], [27, 15], [27, 16], [26, 17], [25, 17]]
+  - [[31, 17], [31, 18], [30, 18], [29, 18], [28, 18], [27, 19], [26, 19], [26, 20]]
+starts:
+  - { x: 47, y: 28, civ: romans }
+  - { x: 38, y: 6, civ: greeks }
+  - { x: 24, y: 14, civ: egyptians }
+  - { x: 55, y: 10, civ: chinese }

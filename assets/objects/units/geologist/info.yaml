@@ -1,0 +1,11 @@
+# units: Geologist
+order: 25
+name: {en: Geologist, ru: Геолог}
+glyph: Ge
+domain: land
+cost: 30
+attack: 0
+defense: 1
+moves: 2
+requires_tech: geology
+survey: {depth: 3, radius: 2, auto: true}   # very deep; starts surveying on its own when built

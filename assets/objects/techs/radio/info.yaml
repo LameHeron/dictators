@@ -1,0 +1,6 @@
+# techs: Radio
+order: 492
+name: {en: Radio, ru: Радио}
+era: modern
+cost: 950
+requires: [flight, electronics]

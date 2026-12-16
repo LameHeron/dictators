@@ -1,0 +1,12 @@
+# Victory: a longer original march.
+volume: 0.55
+voices:
+  - instrument: brass
+    notes: [ { note: G4, ms: 180 }, { note: C5, ms: 180 }, { note: E5, ms: 180 }, { note: G5, ms: 360 }, { note: E5, ms: 180 }, { note: G5, ms: 720 },
+             { rest: 60 }, { note: A5, ms: 180 }, { note: G5, ms: 180 }, { note: E5, ms: 180 }, { note: C5, ms: 180 }, { note: D5, ms: 360 }, { note: C5, ms: 900 } ]
+  - instrument: organ
+    notes: [ { note: E4, ms: 540 }, { note: C4, ms: 540 }, { note: E4, ms: 720 }, { rest: 60 }, { note: F4, ms: 720 }, { note: G4, ms: 360 }, { note: E4, ms: 900 } ]
+  - instrument: bass
+    notes: [ { note: C3, ms: 540 }, { note: A2, ms: 540 }, { note: C3, ms: 720 }, { rest: 60 }, { note: F2, ms: 720 }, { note: G2, ms: 360 }, { note: C3, ms: 900 } ]
+  - instrument: drum
+    notes: [ { note: C2, ms: 180 }, { rest: 180 }, { note: C2, ms: 180 }, { rest: 180 }, { note: C2, ms: 180 }, { rest: 180 }, { note: C2, ms: 180 }, { rest: 540 } ]

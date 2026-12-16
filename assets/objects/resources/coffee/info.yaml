@@ -1,0 +1,11 @@
+# resources: Coffee and Cocoa
+order: 330
+name: {en: Coffee and Cocoa, ru: Кофе и какао}
+kind: luxury
+terrain: [jungle, hills]
+bonus: {gold: 2, science: 1}
+frequency: 1
+color: '#6a4020'
+climate: {temp: [22, 40]}   # outside this the crop yields half
+plantation: {terrain: [jungle, hills], turns: 8, tech: economics}
+deposit: {renewable: true, depth: {min: 0, max: 0}}

@@ -1,0 +1,14 @@
+# civics: Civil Service
+order: 137
+name: {en: Civil Service, ru: Гражданская служба}
+era: industrial
+cost: 500
+requires: [the_enlightenment, civil_engineering]
+effects:
+- {kind: policy_slot, slot: economic, value: 1}
+- {kind: corruption_reduction, value: 15}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: diplomatic
+  name: {en: "Bureaucracy", ru: "Бюрократия"}
+  effects:
+  - {kind: corruption_reduction, value: 20}

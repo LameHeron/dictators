@@ -1,0 +1,6 @@
+# techs: Magnetism
+order: 380
+name: {en: Magnetism, ru: Магнетизм}
+era: renaissance
+cost: 300
+requires: [navigation, physics]

@@ -1,0 +1,10 @@
+# buildings: Industrial Warehouse
+order: 112
+name: {en: Industrial Warehouse, ru: Промышленный склад}
+district: industrial
+cost: 90
+upkeep: 1
+requires_tech: railroad
+resource_stock: true             # each strategic deposit worked in the city's land counts twice
+effects:
+- {kind: yield_pct, yield: shields, value: 10}

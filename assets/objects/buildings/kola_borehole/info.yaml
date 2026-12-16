@@ -1,0 +1,14 @@
+# buildings: Kola Superdeep Borehole
+order: 387
+name: {en: "Kola Superdeep Borehole", ru: "Кольская сверхглубокая скважина"}
+district: city_center
+cost: 650
+upkeep: 0
+wonder: true
+tile: {terrain: [tundra, taiga, hills], zones: [subarctic, polar]}   # where the wonder stands (own tile)
+sprite_kind: tower
+tourism: 1
+on_built: reveal_deposits
+requires_tech: computers
+effects:
+- {kind: yield_flat, yield: science, value: 6}

@@ -1,0 +1,6 @@
+# techs: The Corporation
+order: 460
+name: {en: The Corporation, ru: Корпорации}
+era: industrial
+cost: 650
+requires: [economics, industrialization]

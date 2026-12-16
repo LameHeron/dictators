@@ -1,0 +1,9 @@
+# improvements: Olives plantation
+order: 81
+name: {en: Olives plantation, ru: "Плантация: оливки"}
+layer: land
+plantation: olives
+build_turns: 5
+requires_tech: bronze_working
+terrain: [plains, hills]
+color: '#6a8a3a'

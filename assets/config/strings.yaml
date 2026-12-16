@@ -1,0 +1,1084 @@
+# UI strings. Values may contain %s / %d placeholders (GDScript format).
+strings:
+  game_title:        { en: Dictators, ru: Dictators }
+  menu_new_game:     { en: New Game, ru: Новая игра }
+  menu_load_game:    { en: Load Game, ru: Загрузить игру }
+  menu_continue:     { en: Continue, ru: Продолжить }
+  menu_quit:         { en: Quit, ru: Выход }
+  menu_language:     { en: "Language: English", ru: "Язык: русский" }
+  menu_sound_on:     { en: "Sound: on", ru: "Звук: вкл" }
+  menu_sound_off:    { en: "Sound: off", ru: "Звук: выкл" }
+  menu_ui_scale_auto: { en: "Interface: auto (%d%%)", ru: "Интерфейс: авто (%d%%)" }
+  menu_ui_scale:     { en: "Interface: %d%%", ru: "Интерфейс: %d%%" }
+  menu_fullscreen:   { en: "Fullscreen (Cmd+F)", ru: "Полный экран (Cmd+F)" }
+  menu_back:         { en: Back, ru: Назад }
+  menu_start:        { en: Start, ru: Начать }
+  menu_save:         { en: Save, ru: Сохранить }
+  menu_main_menu:    { en: Main Menu, ru: Главное меню }
+  menu_resume:       { en: Resume, ru: Вернуться в игру }
+  menu_saved:        { en: "Game saved: %s", ru: "Игра сохранена: %s" }
+  menu_no_saves:     { en: No saved games, ru: Нет сохранённых игр }
+  menu_settings:     { en: Settings, ru: Настройки }
+  set_title:         { en: Settings, ru: Настройки }
+  set_tab_graphics:  { en: Graphics, ru: Графика }
+  set_tab_sound:     { en: Sound, ru: Звук }
+  set_tab_game:      { en: Game, ru: Игра }
+  set_tab_gameplay:  { en: Gameplay, ru: Игровая логика }
+  set_ui_scale:      { en: Interface scale, ru: Масштаб интерфейса }
+  set_auto:          { en: Auto, ru: Авто }
+  set_fullscreen:    { en: "Fullscreen (Cmd+F)", ru: "Полный экран (Cmd+F)" }
+  set_vsync:         { en: Vertical sync, ru: Вертикальная синхронизация }
+  set_grid:          { en: "Hex grid on the map (Ctrl+G)", ru: "Сетка гексов на карте (Ctrl+G)" }
+  set_resources:     { en: Resources on the map, ru: Ресурсы на карте }
+  set_yields:        { en: Tile yields on the map, ru: Доходы клеток на карте }
+  set_era_anim:      { en: Animated era pictures, ru: Анимация картин эпох }
+  set_sound:         { en: Sound, ru: Звук }
+  set_sfx_volume:    { en: Effects volume, ru: Громкость эффектов }
+  set_music:         { en: Music, ru: Музыка }
+  set_music_volume:  { en: Music volume, ru: Громкость музыки }
+  set_language:      { en: Language, ru: Язык }
+  set_advisor:       { en: Advisor tips, ru: Подсказки советника }
+  set_autosave:      { en: Autosave, ru: Автосохранение }
+  set_autosave_each: { en: Every turn, ru: Каждый ход }
+  set_autosave_every: { en: "Every %d turns", ru: "Каждый %d-й ход" }
+  set_autosave_off:  { en: "Off", ru: Выкл }
+  set_keyboard_pan:  { en: Move the map with the arrow keys, ru: Двигать карту стрелками }
+  set_auto_select:   { en: Select the next unit automatically, ru: Автоматически выбирать следующий юнит }
+  set_center:        { en: Center the map on the selected unit, ru: Центрировать карту на выбранном юните }
+  set_auto_end:      { en: End the turn when nothing is left to do, ru: "Завершать ход, когда делать больше нечего" }
+  set_gameplay_hint: { en: "Auto end of turn starts after your last order, when no unit, city or research needs you. Shift+Enter always ends the turn.", ru: "Автозавершение срабатывает после вашего последнего приказа, когда ни юнит, ни город, ни исследование больше не ждут решения. Shift+Enter всегда завершает ход." }
+  set_close:         { en: Close, ru: Закрыть }
+
+  setup_map:         { en: Map, ru: Карта }
+  setup_size:        { en: Size, ru: Размер }
+  setup_seed:        { en: Seed, ru: Сид }
+  setup_civ:         { en: Your civilization, ru: Ваша цивилизация }
+  setup_rivals:      { en: Rivals, ru: Соперники }
+  setup_size_small:  { en: Small, ru: Маленькая }
+  setup_size_normal: { en: Normal, ru: Обычная }
+  setup_size_large:  { en: Large, ru: Большая }
+  setup_size_huge:   { en: Huge (200×120), ru: Огромная (200×120) }
+  setup_size_medium: { en: Medium, ru: Средняя }
+  setup_size_very_large: { en: Very large, ru: Очень большая }
+  setup_earth:       { en: "Earth (real geography, historical starts)", ru: "Земля (реальная география, исторические старты)" }
+  setup_scenario:    { en: "Scenario: %s", ru: "Сценарий: %s" }
+  setup_generated:   { en: "Generated: %s", ru: "Генерация: %s" }
+  setup_title_map:   { en: "New game: choose a map", ru: "Новая игра: выбор карты" }
+  setup_title_civ:   { en: Choose your civilization, ru: Выбор цивилизации }
+  setup_next:        { en: Next, ru: Далее }
+  setup_new_seed:    { en: Another, ru: Другой }
+  setup_drawing_map: { en: Drawing the map..., ru: Рисуем карту... }
+  setup_map_options: { en: Map settings, ru: Настройки карты }
+  setup_game_options: { en: Game settings, ru: Настройки партии }
+  setup_map_dims:    { en: "%d×%d tiles", ru: "%d×%d клеток" }
+  setup_map_starts:  { en: "%d starting positions", ru: "стартовых позиций: %d" }
+  setup_earth_name:  { en: Earth, ru: Земля }
+  setup_kind_generator: { en: Random map, ru: Случайная карта }
+  setup_kind_earth:  { en: Real geography, ru: Реальная география }
+  setup_kind_scenario: { en: Scenario, ru: Сценарий }
+  setup_desc_continents: { en: "A few large continents with room to expand.", ru: "Несколько больших материков, есть куда расширяться." }
+  setup_desc_archipelago: { en: "Many small islands: sail early or stay small.", ru: "Множество островов: рано выходите в море." }
+  setup_desc_pangaea: { en: "One huge landmass: neighbors are close.", ru: "Один огромный материк: соседи рядом." }
+  setup_desc_earth:  { en: "Real relief, climate and deposits; historical starts.", ru: "Реальный рельеф, климат и залежи; исторические старты." }
+  setup_desc_scenario: { en: "A prepared map with fixed starting positions.", ru: "Готовая карта с заданными стартовыми позициями." }
+  setup_leader:      { en: "Leader: %s", ru: "Правитель: %s" }
+  setup_unique_units: { en: Unique units, ru: Уникальные юниты }
+  setup_unique_buildings: { en: Unique buildings, ru: Уникальные постройки }
+  setup_unique_districts: { en: Unique districts, ru: Уникальные районы }
+  setup_replaces:    { en: "(replaces %s)", ru: "(вместо: %s)" }
+  setup_unit_stats:  { en: "attack %d, defense %d, moves %d", ru: "атака %d, защита %d, ходы %d" }
+  setup_needs:       { en: "needs %s", ru: "нужно: %s" }
+
+  hud_turn:          { en: "Turn %d", ru: "Ход %d" }
+  hud_year_bc:       { en: "%d BC", ru: "%d до н. э." }
+  hud_year_ad:       { en: "%d AD", ru: "%d н. э." }
+  hud_gold:          { en: "Gold %d (%+d a turn). Click for tax rates.", ru: "Золото %d (%+d за ход). Нажмите — налоги." }
+  hud_science:       { en: "Science %d%%", ru: "Наука %d%%" }
+  hud_luxury:        { en: "Luxury %d%%", ru: "Роскошь %d%%" }
+  hud_research:      { en: "Research: %s %d/%d", ru: "Исследование: %s %d/%d" }
+  hud_research_none: { en: "Research: choose a technology", ru: "Исследование: выберите технологию" }
+  hud_civic_none:    { en: "Civics: choose one", ru: "Цивики: выберите" }
+  hud_culture:       { en: "Culture %d", ru: "Культура %d" }
+  hud_faith:         { en: "Faith %d. Click for religion.", ru: "Вера %d. Нажмите — религия." }
+  hud_end_turn:      { en: End Turn, ru: Конец хода }
+  pill_science:      { en: "Science: %+d a turn (%d%% of trade). Click for technologies.", ru: "Наука: %+d за ход (%d%% торговли). Нажмите — технологии." }
+  pill_culture:      { en: "Culture: %+d a turn. Click for civics.", ru: "Культура: %+d за ход. Нажмите — цивики." }
+  pill_government:   { en: Government and tax rates, ru: Правление и налоги }
+  turn_end:          { en: End turn, ru: Конец хода }
+  turn_unit:         { en: Unit needs orders, ru: Юнит ждёт приказа }
+  turn_city:         { en: "%s: choose production", ru: "%s: выберите производство" }
+  turn_research:     { en: Choose research, ru: Выберите исследование }
+  turn_busy:         { en: Other nations move..., ru: Ходят другие... }
+  map_mode_terrain:   { en: Terrain, ru: Местность }
+  map_mode_resources: { en: Resources, ru: Ресурсы }
+  map_mode_trade:     { en: Trade, ru: Торговля }
+  map_mode_religion:  { en: Religion, ru: Религия }
+  map_mode_support:   { en: State support, ru: Господдержка }
+  map_mode_climate:   { en: Climate, ru: Климат }
+  hud_no_religion:    { en: no religion, ru: нет религии }
+  hud_support:        { en: "%s: support %d%%", ru: "%s: поддержка %d%%" }
+  hud_tile_loyalty:  { en: "%d people, loyalty %d", ru: "жителей %d, лояльность %d" }
+  hud_tile_flip:     { en: "may go over: %.1f%% a turn", ru: "может перейти: %.1f%% за ход" }
+  hud_support_pull:   { en: "pulled toward %s", ru: "тянется к: %s" }
+  hud_ai_thinking:   { en: Other civilizations are moving..., ru: Ходят другие цивилизации... }
+  hud_techs:         { en: Technologies, ru: Технологии }
+  hud_civics:        { en: Civics, ru: Цивики }
+  hud_government:    { en: Government, ru: Правление }
+  hud_religion:      { en: Religion, ru: Религия }
+  hud_diplomacy:     { en: Diplomacy, ru: Дипломатия }
+  hud_menu:          { en: Menu, ru: Меню }
+  hud_cities:        { en: Cities, ru: Города }
+  hud_no_units:      { en: All units have moved. Press Enter to end the turn., ru: Все юниты походили. Enter — конец хода. }
+  hud_help:          { en: "LMB select · RMB move · Wheel zoom · Space skip · F fortify · B found city · R/I/M build · Enter next / end turn · Shift+Enter end turn", ru: "ЛКМ выбор · ПКМ ход · колесо масштаб · Пробел пропуск · F укрепиться · B город · R/I/M строить · Enter дальше / конец хода · Shift+Enter конец хода" }
+
+  unit_moves:        { en: "Moves %s/%d", ru: "Ходы %s/%d" }
+  unit_stats:        { en: "A %d · D %d", ru: "Атака %d · Защита %d" }
+  unit_veteran:      { en: Veteran, ru: Ветеран }
+  unit_fortified:    { en: Fortified, ru: Укреплён }
+  unit_sentry:       { en: Sentry, ru: Дозор }
+  unit_building:     { en: "Building %s (%d turns)", ru: "Строит: %s (ходов: %d)" }
+  act_fortify:       { en: Fortify (F), ru: Укрепиться (F) }
+  act_sentry:        { en: Sentry (S), ru: Дозор (S) }
+  act_skip:          { en: Skip (Space), ru: Пропустить (Пробел) }
+  act_found_city:    { en: Found City (B), ru: Основать город (B) }
+  act_disband:       { en: Disband, ru: Распустить }
+  act_trade_route:   { en: Open trade route, ru: Открыть торговый путь }
+  act_trade_goto:    { en: "Go to %s (+%d gold)", ru: "Идти в %s (+%d зол.)" }
+  trade_no_city:     { en: "Stand in another city to open a route", ru: "Встаньте в другом городе, чтобы открыть путь" }
+  trade_no_home:     { en: "The unit has no home city", ru: "У юнита нет родного города" }
+  trade_home:        { en: "This is the home city: go to another one", ru: "Это родной город: идите в другой" }
+  trade_war:         { en: "We are at war with this city's owner", ru: "Мы воюем с хозяином этого города" }
+  trade_exists:      { en: "This route already exists", ru: "Этот путь уже есть" }
+  trade_full:        { en: "No free trade routes: build marketplaces, harbors or commercial hubs", ru: "Нет свободных торговых путей: постройте рынки, гавани или торговые кварталы" }
+  trade_far:         { en: "Too far from the home city", ru: "Слишком далеко от родного города" }
+  trade_title:       { en: Trade, ru: Торговля }
+  trade_routes:      { en: "Trade routes: %d of %d", ru: "Торговые пути: %d из %d" }
+  trade_none:        { en: "No routes yet. Caravans (Trade) and trade ships (Navigation) open them.", ru: "Путей пока нет. Их открывают караваны (Торговля) и торговые суда (Навигация)." }
+  trade_route_line:  { en: "%s → %s: +%d gold, them +%d", ru: "%s → %s: +%d зол., им +%d" }
+  trade_resources:   { en: Resources, ru: Ресурсы }
+  trade_imported:    { en: by trade, ru: по торговле }
+  trade_luxury_content: { en: "Luxuries: +%d content citizens in every city", ru: "Роскошь: +%d довольных жителей в каждом городе" }
+  res_kind_strategic: { en: Strategic, ru: Стратегические }
+  res_kind_luxury:   { en: Luxury, ru: Роскошь }
+  res_kind_bonus:    { en: Food and materials, ru: Еда и материалы }
+  res_kind_manufactured: { en: Manufactured, ru: Производимые }
+  trade_made:        { en: "%d/turn", ru: "%d/ход" }
+  trade_made_tip:    { en: "Made in %d cities: %d units a turn", ru: "Производится в городах: %d, %d ед. за ход" }
+  pill_trade:        { en: "Trade routes %d of %d, %d kinds of luxury", ru: "Торговые пути: %d из %d, видов роскоши: %d" }
+  tile_plantation:   { en: "Plantation ripens in %d turns", ru: "Плантация созреет через %d ход." }
+  bd_trade_routes:   { en: Trade routes, ru: Торговые пути }
+  msg_route_opened:  { en: "Trade route %s → %s opened.", ru: "Открыт торговый путь %s → %s." }
+  msg_route_foreign: { en: "%s opened a trade route to %s.", ru: "%s: открыт торговый путь в наш город %s." }
+  msg_route_lost:    { en: "The trade route %s → %s is lost.", ru: "Торговый путь %s → %s потерян." }
+  msg_plantation_ripe: { en: "A plantation near %s ripened: %s.", ru: "Плантация у города %s созрела: %s." }
+  dip_deal:          { en: Deal…, ru: Сделка… }
+  dip_deal_with:     { en: "Deal with the %s", ru: "Сделка: %s" }
+  dip_we_give:       { en: We give, ru: Мы даём }
+  dip_they_give:     { en: They give, ru: Они дают }
+  dip_they_want:     { en: They want, ru: Они хотят }
+  dip_they_would_accept: { en: They would accept this deal., ru: Они согласятся на эту сделку. }
+  dip_they_would_refuse: { en: "They would refuse: worth about %d gold too little to them.", ru: "Они откажут: для них не хватает примерно %d золотом." }
+  dip_propose:       { en: Propose, ru: Предложить }
+  dip_offer_from:    { en: "%s of the %s proposes a deal", ru: "%s (%s) предлагает сделку" }
+  dip_accept:        { en: Accept, ru: Принять }
+  dip_decline:       { en: Decline, ru: Отказать }
+  dip_item_gold:     { en: Gold, ru: Золото }
+  dip_item_gold_n:   { en: "%d gold", ru: "%d золота" }
+  dip_item_tech:     { en: Technology, ru: Технология }
+  dip_item_resource: { en: Resource, ru: Ресурс }
+  dip_item_resource_n: { en: "%s for %d turns", ru: "%s на %d ходов" }
+  dip_item_city:     { en: City, ru: Город }
+  dip_item_city_n:   { en: "City of %s", ru: "Город %s" }
+  dip_item_open_borders: { en: Open borders, ru: Открытые границы }
+  dip_item_alliance: { en: Alliance, ru: Союз }
+  dip_item_peace:    { en: Peace, ru: Мир }
+  dip_att_friendly:  { en: friendly, ru: дружелюбны }
+  dip_att_cordial:   { en: cordial, ru: благосклонны }
+  dip_att_neutral:   { en: neutral, ru: нейтральны }
+  dip_att_wary:      { en: wary, ru: настороженны }
+  dip_att_hostile:   { en: hostile, ru: враждебны }
+  dip_r_war:         { en: At war, ru: Война }
+  dip_r_supply:      { en: Energy supplies, ru: Поставки энергоносителей }
+  dip_r_supply_cut:  { en: Cut our supplies, ru: Перекрыли поставки }
+  dip_r_pipeline_sabotage: { en: Blew up our pipeline, ru: Взорвали наш трубопровод }
+  dip_r_border:      { en: Shared border, ru: Общая граница }
+  dip_r_trade:       { en: Trade routes, ru: Торговые пути }
+  dip_r_same_religion: { en: Same religion, ru: Одна вера }
+  dip_r_other_religion: { en: Other religion, ru: Другая вера }
+  dip_r_same_government: { en: Same government, ru: Одно правление }
+  dip_r_other_government: { en: Other government, ru: Другое правление }
+  dip_r_alliance:    { en: Allies, ru: Союзники }
+  dip_r_open_borders: { en: Open borders, ru: Открытые границы }
+  dip_r_fear:        { en: Fear your army, ru: Боятся вашей армии }
+  dip_r_contempt:    { en: Think you weak, ru: Считают вас слабыми }
+  dip_r_declared_war: { en: You declared war on them, ru: Вы объявили им войну }
+  dip_r_deal:        { en: Past deals, ru: Прошлые сделки }
+  dip_r_gift:        { en: Gifts, ru: Подарки }
+  dip_r_refused:     { en: Refused offers, ru: Отказы на предложения }
+  msg_ally_war:      { en: "Our ally %s was attacked by the %s: we are at war!", ru: "На нашего союзника (%s) напали (%s): мы вступаем в войну!" }
+  msg_treaty_ended:  { en: "%s: %s ended.", ru: "%s: окончен договор «%s»." }
+  msg_deal_done:     { en: "Deal made with the %s.", ru: "Заключена сделка: %s." }
+  gp_title:          { en: Great people, ru: Великие люди }
+  gp_progress:       { en: "%s: %d / %d (+%d a turn)", ru: "%s: %d / %d (+%d за ход)" }
+  gp_next:           { en: "next: %s", ru: "следующий: %s" }
+  gp_sources:        { en: "Points come from specialists (scientists, engineers, priests, artists) and districts (campus, industrial zone, holy site, theater, encampment); generals also from won battles.", ru: "Очки дают специалисты (учёные, инженеры, священники, художники) и районы (научный, промышленный, святилище, театральный, военный лагерь); полководцам — ещё и выигранные сражения." }
+  gp_breakthrough:   { en: Scientific breakthrough, ru: Научный прорыв }
+  gp_hurry:          { en: Rush production, ru: Ускорить производство }
+  gp_great_work:     { en: Create a great work, ru: Создать великое произведение }
+  gp_found_religion: { en: Found a religion, ru: Основать религию }
+  gp_convert:        { en: Convert the city, ru: Обратить город }
+  gp_hint_scientist: { en: "Go to one of your cities to make a breakthrough.", ru: "Отведите в свой город, чтобы совершить прорыв." }
+  gp_hint_engineer:  { en: "Go to one of your cities that builds something.", ru: "Отведите в свой город, где что-то строится." }
+  gp_hint_artist:    { en: "Go to one of your cities to create a great work.", ru: "Отведите в свой город, чтобы создать великое произведение." }
+  gp_hint_prophet:   { en: "Go to a city of another faith to convert it.", ru: "Отведите в город другой веры, чтобы обратить его." }
+  gp_hint_general:   { en: "Own units on this tile and next to it fight 25% better.", ru: "Свои юниты на этой клетке и рядом сражаются на 25% лучше." }
+  pill_great_people: { en: "Great people: progress toward the next one", ru: "Великие люди: сколько осталось до следующего" }
+  msg_great_person:  { en: "%s was born in %s!", ru: "%s родился в городе %s!" }
+  msg_gp_acted:      { en: "%s: %s.", ru: "%s: %s." }
+  city_power:        { en: "Energy %d / needed %d", ru: "Энергия %d / нужно %d" }
+  city_power_short:  { en: "(not enough: plants work without bonus)", ru: "(не хватает: заводы без бонуса)" }
+  city_industry:     { en: "Industry", ru: "Производство" }
+  city_plant_ok:     { en: "%s: %s +%d", ru: "%s: %s +%d" }
+  city_plant_idle:   { en: "%s idle: needs %s", ru: "%s простаивает: нужно %s" }
+  city_plant_power:  { en: "(energy: double output)", ru: "(с энергией: вдвое больше)" }
+  item_produces:     { en: "Produces %s", ru: "Производит: %s" }
+  unit_air_base:     { en: "At a base", ru: "На базе" }
+  unit_fuel:         { en: "Fuel: must land within %d turn(s)", ru: "Топливо: сесть на базу в течение %d хода" }
+  msg_air_crashed:   { en: "%s ran out of fuel and crashed.", ru: "%s: кончилось топливо, самолёт разбился." }
+  msg_air_ash:       { en: "%s was lost in a volcanic ash cloud.", ru: "%s: самолёт потерян в пепельном облаке." }
+  congress_title:    { en: World Congress, ru: Всемирный конгресс }
+  congress_not_yet:  { en: "The congress is founded when two civilizations reach the Atomic Era.", ru: "Конгресс соберётся, когда две цивилизации войдут в атомную эпоху." }
+  congress_active:   { en: "In force: %s", ru: "Действуют: %s" }
+  congress_points:   { en: "Diplomatic points: %s", ru: "Очки дипломатии: %s" }
+  congress_session:  { en: "Session: your vote counts %d", ru: "Сессия: ваш голос весит %d" }
+  congress_yes:      { en: "For", ru: "За" }
+  congress_no:       { en: "Against", ru: "Против" }
+  res_ban_nukes:     { en: Nuclear weapons ban, ru: Запрет ядерного оружия }
+  res_ban_nukes_desc: { en: "Nobody may build nuclear missiles.", ru: "Никто не может строить ядерные ракеты." }
+  res_climate_accord: { en: Climate accord, ru: Климатическое соглашение }
+  res_climate_accord_desc: { en: "Emissions halved; -5% production for all.", ru: "Выбросы вдвое меньше; -5% производства у всех." }
+  res_world_games:   { en: World Games, ru: Всемирные игры }
+  res_world_games_desc: { en: "+10% culture for all.", ru: "+10% культуры у всех." }
+  res_arms_limitation: { en: Arms limitation, ru: Ограничение вооружений }
+  res_arms_limitation_desc: { en: "Units cost 20% more for all.", ru: "Юниты у всех дороже на 20%." }
+  res_free_trade:    { en: Free trade, ru: Свободная торговля }
+  res_free_trade_desc: { en: "+10% gold for all.", ru: "+10% золота у всех." }
+  res_science_cooperation: { en: Science cooperation, ru: Научное сотрудничество }
+  res_science_cooperation_desc: { en: "+10% science for all.", ru: "+10% науки у всех." }
+  msg_congress_founded: { en: "The World Congress is founded!", ru: "Основан Всемирный конгресс!" }
+  msg_congress_passed: { en: "Congress passed: %s (%d to %d).", ru: "Конгресс принял: %s (%d против %d)." }
+  msg_congress_failed: { en: "Congress rejected: %s (%d to %d).", ru: "Конгресс отклонил: %s (%d против %d)." }
+  msg_nuked:         { en: "The %s used a nuclear weapon! The world is horrified.", ru: "%s применили ядерное оружие! Мир в ужасе." }
+  msg_nukes_enabled: { en: "The %s completed the Manhattan Project: nuclear weapons exist.", ru: "%s завершили Манхэттенский проект: ядерное оружие существует." }
+  msg_map_revealed:  { en: "Our satellites show the whole world.", ru: "Наши спутники показывают весь мир." }
+  msg_deposits_revealed: { en: "The superdeep borehole revealed every deposit under our land.", ru: "Сверхглубокая скважина раскрыла все залежи под нашей землёй." }
+  pill_tourism:      { en: "Tourism %d a turn (total %d, our culture %d)", ru: "Туризм %d за ход (всего %d, наша культура %d)" }
+  dip_r_nuked:       { en: Used nuclear weapons, ru: Применили ядерное оружие }
+  end_how:           { en: "%s won: %s, %s.", ru: "Победа: %s — %s, %s." }
+  end_chart:         { en: Score over time, ru: Очки по ходу партии }
+  end_history:       { en: History of the game, ru: История партии }
+  victory_conquest:  { en: conquest, ru: завоевание }
+  victory_science:   { en: "science (colony on Mars)", ru: "наука (колония на Марсе)" }
+  victory_culture:   { en: culture, ru: культура }
+  victory_religion:  { en: religion, ru: религия }
+  victory_diplomacy: { en: diplomacy, ru: дипломатия }
+  victory_score:     { en: score at the end of time, ru: очки к концу времени }
+  hist_era:          { en: "The %s entered the %s.", ru: "%s: начало эпохи «%s»." }
+  hist_wonder:       { en: "The %s built %s in %s.", ru: "%s построили «%s» в городе %s." }
+  hist_war:          { en: "The %s declared war on the %s.", ru: "%s объявили войну: %s." }
+  hist_project:      { en: "The %s completed %s.", ru: "%s завершили проект «%s»." }
+  hist_great_person: { en: "The %s: %s was born.", ru: "%s: родился(ась) %s." }
+  hist_natural_wonder: { en: "The %s discovered %s.", ru: "%s открыли «%s»." }
+  hist_nuke:         { en: "The %s used a nuclear weapon.", ru: "%s применили ядерное оружие." }
+  hist_sea_rose:     { en: "The sea rose (step %d): %d coastal tiles flooded.", ru: "Море поднялось (шаг %d): затоплено %d прибрежных клеток." }
+  hist_congress:     { en: "The World Congress was founded.", ru: "Основан Всемирный конгресс." }
+  hist_city_captured: { en: "The %s captured %s.", ru: "%s захватили город %s." }
+  hist_victory:      { en: "The %s won by %s.", ru: "%s победили: %s." }
+  msg_sea_rose:      { en: "The sea rose (step %d): %d coastal tiles are under water!", ru: "Море поднялось (шаг %d): %d прибрежных клеток под водой!" }
+  msg_city_flooded:  { en: "%s was flooded: citizens lost.", ru: "Город %s затоплен: есть погибшие." }
+  vict_title:        { en: Victory progress, ru: Путь к победе }
+  vict_line:         { en: "%s: %d%%", ru: "%s: %d%%" }
+  rule_where:        { en: "Where: %s", ru: "Где: %s" }
+  rule_no_site:      { en: "%s — no fitting tile: %s", ru: "%s — нет подходящей клетки: %s" }
+  rule_terrain:      { en: "%s", ru: "%s" }
+  rule_zones:        { en: "zone: %s", ru: "зона: %s" }
+  rule_river:        { en: on a river, ru: на реке }
+  rule_fresh_water:  { en: by fresh water, ru: у пресной воды }
+  rule_coastal:      { en: by the sea, ru: у моря }
+  rule_border:       { en: on the border, ru: на границе }
+  rule_near_district: { en: "next to the %s", ru: "рядом с районом «%s»" }
+  city_queue:        { en: Next in line, ru: Очередь }
+  city_queue_hint:   { en: "Shift+click an item to add it to the queue.", ru: "Shift+щелчок по пункту — добавить в очередь." }
+  act_auto_work:     { en: Automate, ru: Авторабота }
+  pedia_title:       { en: Infopedia, ru: Инфопедия }
+  pedia_eras:        { en: Eras, ru: Эпохи }
+  pedia_techs:       { en: Technologies, ru: Технологии }
+  pedia_civics:      { en: Civics, ru: Цивики }
+  pedia_governments: { en: Governments, ru: Правления }
+  pedia_units:       { en: Units, ru: Юниты }
+  pedia_buildings:   { en: Buildings, ru: Здания }
+  pedia_districts:   { en: Districts, ru: Районы }
+  pedia_improvements: { en: Improvements, ru: Улучшения }
+  pedia_terrain:     { en: Terrain, ru: Местность }
+  pedia_resources:   { en: Resources, ru: Ресурсы }
+  pedia_soils:       { en: Soils, ru: Почвы }
+  pedia_natural_wonders: { en: Natural wonders, ru: Природные чудеса }
+  pedia_civilizations: { en: Civilizations, ru: Цивилизации }
+  pedia_great_people: { en: Great people, ru: Великие люди }
+  pedia_beliefs:     { en: Beliefs, ru: Верования }
+  pedia_specialists: { en: Specialists, ru: Специалисты }
+  pedia_f_era:       { en: Era, ru: Эпоха }
+  pedia_f_cost:      { en: Cost, ru: Стоимость }
+  pedia_f_attack:    { en: Attack, ru: Атака }
+  pedia_f_defense:   { en: Defense, ru: Защита }
+  pedia_f_moves:     { en: Moves, ru: Ходы }
+  pedia_f_requires_tech: { en: Needs technology, ru: Нужна технология }
+  pedia_f_requires_civic: { en: Needs civic, ru: Нужен цивик }
+  pedia_f_requires_resource: { en: Needs resources, ru: Нужны ресурсы }
+  pedia_f_district:  { en: District, ru: Район }
+  pedia_f_upkeep:    { en: Upkeep, ru: Содержание }
+  pedia_f_tourism:   { en: Tourism, ru: Туризм }
+  pedia_f_power:     { en: Energy, ru: Энергия }
+  pedia_f_fertility: { en: Fertility, ru: Плодородие }
+  pedia_f_kind:      { en: Kind, ru: Вид }
+  pedia_f_type:      { en: Type, ru: Тип }
+  adv_title:         { en: Your advisor, ru: Советник }
+  adv_off:           { en: No more tips, ru: Больше не подсказывать }
+  adv_found_city:    { en: "Ruler, choose a good place near a river or the sea and found our first city: select the settlers and press B.", ru: "Правитель, найдите хорошее место у реки или моря и заложите первый город: выберите поселенцев и нажмите B." }
+  adv_production:    { en: "Our city waits for orders. Open it and choose what to build: warriors to guard it, settlers to grow.", ru: "Город ждёт приказа. Откройте его и выберите, что строить: воинов для защиты, поселенцев для роста." }
+  adv_research:      { en: "Our scholars need a goal: open the technology tree (the science pill at the top).", ru: "Учёным нужна цель: откройте дерево технологий (кнопка науки вверху)." }
+  adv_explore:       { en: "Send a unit to explore: you may find tribes, natural wonders and rich land. The round button at the bottom right takes you to what needs you.", ru: "Отправьте юнит на разведку: можно найти соседей, природные чудеса и богатые земли. Круглая кнопка внизу справа ведёт к тому, что ждёт вашего решения." }
+  adv_terrain:       { en: "The land lives: its climate, soil and fertility change it over time. Key 6 shows the climate, press it again for humidity, soil and fertility.", ru: "Земля живёт: климат, почва и плодородие со временем меняют её. Клавиша 6 показывает климат, повторное нажатие — влажность, почву и плодородие." }
+  adv_districts:     { en: "The city grows: build districts on its tiles (campus, holy site, industrial zone…) and put specialists in them.", ru: "Город растёт: стройте на его клетках районы (научный, святилище, промышленный…) и назначайте в них специалистов." }
+  adv_contact:       { en: "We met another people. In Diplomacy you see what they think of us and why, and can trade, open borders or ally.", ru: "Мы встретили другой народ. В окне дипломатии видно, что они о нас думают и почему; там же сделки, открытые границы и союзы." }
+  adv_wonders:       { en: "Wonders of the world stand on their own tile and need the right land and climate: the Pyramids want desert, the Oracle hills.", ru: "Чудеса света стоят на своей клетке и требуют подходящей местности и климата: пирамидам нужна пустыня, Оракулу — холмы." }
+  adv_climate:       { en: "Forests cool and moisten the land, cities and industry warm it. Watch the Climate mode before cutting the woods.", ru: "Леса охлаждают и увлажняют землю, города и промышленность нагревают. Прежде чем рубить лес, посмотрите режим «Климат»." }
+  adv_trade:         { en: "Caravans open trade routes: both cities earn gold, and a route abroad brings luxuries and seedlings for plantations.", ru: "Караваны открывают торговые пути: оба города получают золото, а путь за границу приносит роскошь и саженцы для плантаций." }
+  adv_great_people:  { en: "A great person was born! Each kind acts once: scientists, engineers, artists and prophets; a general leads our army.", ru: "Родился великий человек! Каждый действует один раз: учёный, инженер, творец, пророк; полководец ведёт армию." }
+  adv_strategic:     { en: "Some units need strategic resources: iron for legions, horses for cavalry. Secure them in your borders or trade for them.", ru: "Некоторым юнитам нужны стратегические ресурсы: железо для легионов, лошади для конницы. Займите их или выменяйте." }
+  adv_aircraft:      { en: "Aircraft must end their turn in a city, on an airfield or on a carrier, or they run out of fuel.", ru: "Самолёты должны заканчивать ход в городе, на аэродроме или авианосце, иначе кончится топливо." }
+  adv_victory:       { en: "Think about how to win: science (satellite, Moon, Mars), culture (tourism), religion, diplomacy in the World Congress, or conquest.", ru: "Пора выбрать путь к победе: наука (спутник, Луна, Марс), культура (туризм), религия, дипломатия во Всемирном конгрессе или завоевание." }
+  adv_climate_change: { en: "The planet is warming. At 1 °C the sea will rise and flood low coasts: flood barriers, clean energy and forests help.", ru: "Планета нагревается. При +1 °C море поднимется и затопит низкие берега: помогут защитные дамбы, чистая энергия и леса." }
+  msg_shot_down:     { en: "Our %s was shot down by enemy air defense.", ru: "Наш юнит «%s» сбит вражеской ПВО." }
+  msg_we_shot_down:  { en: "Our air defense shot down an enemy %s.", ru: "Наша ПВО сбила вражеский юнит «%s»." }
+  msg_missile_shot_down: { en: "Missile defense near %s shot down a nuclear missile!", ru: "Противоракетная оборона у города %s сбила ядерную ракету!" }
+  act_upgrade:       { en: "Upgrade to %s (%d gold)", ru: "Улучшить до «%s» (%d зол.)" }
+  act_build:         { en: "%s (%s)", ru: "%s (%s)" }
+  act_survey:        { en: Survey (P), ru: Разведать (P) }
+  act_auto_explore:  { en: Explore (X), ru: Разведка (X) }
+
+  hud_capture:       { en: "Capture without a fight", ru: "Похитить без боя" }
+  hud_battle_chance: { en: "Win chance %d%% (%.1f vs %.1f)", ru: "Шанс победы %d%% (%.1f против %.1f)" }
+  dep_depth_0:       { en: on the surface, ru: на поверхности }
+  dep_depth_1:       { en: shallow, ru: неглубоко }
+  dep_depth_2:       { en: deep, ru: глубоко }
+  dep_depth_3:       { en: very deep, ru: сверхглубоко }
+  dep_amount:        { en: "%d turns left", ru: "запас на %d ход." }
+  dep_renewable:     { en: renewable, ru: возобновляемый }
+  dep_needs:         { en: "needs %s", ru: "нужно: %s" }
+  dep_surveyed:      { en: "surveyed to depth %d: nothing found", ru: "разведано до глубины %d: пусто" }
+  setup_abundance:   { en: Resource amounts, ru: Запасы ресурсов }
+  setup_concealment: { en: Hidden deposits, ru: Скрытность залежей }
+  setup_scarce:      { en: Scarce, ru: Скудные }
+  setup_normal:      { en: Normal, ru: Обычные }
+  setup_rich:        { en: Rich, ru: Богатые }
+  setup_shallow:     { en: Mostly on the surface, ru: В основном на поверхности }
+  setup_deep:        { en: Mostly deep, ru: В основном глубоко }
+  tile_info:         { en: "%s · food %d · shields %d · trade %d", ru: "%s · еда %d · производство %d · торговля %d" }
+  tile_soil:         { en: "%s · fertility %d", ru: "%s · плодородие %d" }
+  tile_drift:        { en: "turns into %s in ~%d turns", ru: "станет «%s» через ~%d ход." }
+  tile_ash:          { en: "Ash cloud: no flights for %d turns", ru: "Пепельное облако: полёты запрещены ещё %d ход." }
+  tile_rumble:       { en: "Rumbling: strong eruption in %d turns", ru: "Вулкан дымит: сильное извержение через %d ход." }
+  tile_rumble_smoke: { en: "The volcano smokes heavily…", ru: "Вулкан сильно дымит…" }
+  tile_volcano:      { en: "Volcano: eruptions %.1f%% a turn, power %d", ru: "Вулкан: извержение %.1f%% за ход, сила %d" }
+  tile_volcano_sea:  { en: "Underwater volcano", ru: "Подводный вулкан" }
+  heat_base:         { en: base, ru: основа }
+  heat_city:         { en: city, ru: город }
+  heat_industry:     { en: industry, ru: промышленность }
+  heat_mine:         { en: mines, ru: шахты }
+  heat_farm:         { en: farms, ru: фермы }
+  heat_cleared:      { en: felled forest, ru: вырубка }
+  heat_forest:       { en: forests, ru: леса }
+  heat_warming:      { en: warming, ru: потепление }
+  climate_view_temperature: { en: Temperature, ru: Температура }
+  climate_view_humidity: { en: Humidity, ru: Влажность }
+  climate_view_soil: { en: Soil, ru: Почва }
+  climate_view_fertility: { en: Fertility, ru: Плодородие }
+  ed_soil:           { en: Soil, ru: Почва }
+  ed_fertility:      { en: "Fertility ±10", ru: "Плодородие ±10" }
+  ed_fertility_up:   { en: "More fertile (+10)", ru: "Плодороднее (+10)" }
+  ed_fertility_down: { en: "Less fertile (−10)", ru: "Беднее (−10)" }
+  ed_volcano:        { en: Volcanoes, ru: Вулканы }
+  ed_volcano_hint:   { en: "Click a volcano to set its character, or a sea tile to add or remove an underwater volcano.", ru: "Щёлкните вулкан, чтобы задать его характер, или морскую клетку, чтобы добавить или убрать подводный вулкан." }
+  ed_volcano_freq:   { en: "Eruptions, % a turn", ru: "Извержения, % за ход" }
+  ed_volcano_power:  { en: Power, ru: Сила }
+  tile_climate:      { en: "%s · %s · humidity %d%%", ru: "%s · %s · влажность %d%%" }
+  zone_polar:        { en: Polar, ru: Полярная зона }
+  zone_subarctic:    { en: Subarctic, ru: Субарктика }
+  zone_temperate:    { en: Temperate, ru: Умеренная зона }
+  zone_subtropical:  { en: Subtropical, ru: Субтропики }
+  zone_tropical:     { en: Tropical, ru: Тропики }
+  climate_disease:   { en: "Tropical disease: -%d content (cured by %s)", ru: "Тропические болезни: -%d довольных (лечит «%s»)" }
+  climate_slow_growth: { en: "Cold climate: growth needs %d%% food", ru: "Холодный климат: для роста нужно %d%% еды" }
+  setup_speed:       { en: Game speed, ru: Скорость игры }
+  setup_difficulty:  { en: Difficulty, ru: Сложность }
+  speed_quick:       { en: "Quick (%d turns)", ru: "Быстрая (%d ходов)" }
+  speed_standard:    { en: "Standard (%d turns)", ru: "Обычная (%d ходов)" }
+  speed_epic:        { en: "Epic (%d turns)", ru: "Эпическая (%d ходов)" }
+  speed_marathon:    { en: "Marathon (%d turns)", ru: "Марафон (%d ходов)" }
+  diff_settler:      { en: Settler, ru: Поселенец }
+  diff_chieftain:    { en: Chieftain, ru: Вождь }
+  diff_warlord:      { en: Warlord, ru: Военачальник }
+  diff_prince:       { en: Prince, ru: Принц }
+  diff_king:         { en: King, ru: Король }
+  diff_emperor:      { en: Emperor, ru: Император }
+  diff_deity:        { en: Deity, ru: Божество }
+  era_new:           { en: "A new era begins", ru: "Начинается новая эпоха" }
+  era_years:         { en: "from about %s", ru: "примерно с %s" }
+  era_unlocks:       { en: "%d technologies and %d civics of this era are waiting.", ru: "Вас ждут %d технологий и %d цивиков этой эпохи." }
+  era_rivals:        { en: "Rivals already here: %s", ru: "Соперники уже здесь: %s" }
+  era_first:         { en: "You are the first to enter this era!", ru: "Вы первыми вошли в эту эпоху!" }
+  era_onward:        { en: Onward, ru: Вперёд }
+  era_features:      { en: "Features of the era", ru: "Особенности эпохи" }
+  era_brings:        { en: "What the era brings", ru: "Что приносит эпоха" }
+  era_more:          { en: "Read more", ru: "Подробнее" }
+  era_group_governments: { en: "Governments: %d", ru: "Формы правления: %d" }
+  era_group_wonders: { en: "Wonders: %d", ru: "Чудеса света: %d" }
+  era_group_units:   { en: "Units: %d", ru: "Юниты: %d" }
+  era_group_buildings: { en: "Buildings: %d", ru: "Здания: %d" }
+  era_group_districts: { en: "Districts: %d", ru: "Районы: %d" }
+  hud_era:           { en: "Era: %s", ru: "Эпоха: %s" }
+
+  city_size:         { en: "Size %d", ru: "Размер %d" }
+  city_food:         { en: "Food %d/%d (%+d)", ru: "Еда %d/%d (%+d)" }
+  city_growth_in:    { en: "grows in %d turns", ru: "рост через %d ход." }
+  city_starving:     { en: starving!, ru: голод! }
+  city_housing_cap:  { en: "housing limit %d", ru: "предел жилья %d" }
+  city_production:   { en: Production, ru: Производство }
+  city_producing:    { en: "%s: %d/%d (%d turns)", ru: "%s: %d/%d (ходов: %d)" }
+  city_nothing:      { en: Nothing, ru: Ничего }
+  city_buy:          { en: "Buy for %d gold", ru: "Купить за %d золота" }
+  city_citizens:     { en: Citizens, ru: Жители }
+  city_specialists:  { en: Specialists, ru: Специалисты }
+  city_districts:    { en: Districts and buildings, ru: Районы и здания }
+  city_yields:       { en: Yields, ru: Доход }
+  city_happy:        { en: "Happy %d · Content %d · Unhappy %d", ru: "Довольных %d · Спокойных %d · Недовольных %d" }
+  city_disorder:     { en: CIVIL DISORDER, ru: БЕСПОРЯДКИ }
+  city_religion:     { en: "Religion: %s", ru: "Религия: %s" }
+  city_no_religion:  { en: "Religion: none", ru: "Религия: нет" }
+  city_culture:      { en: "Culture %d · borders %d", ru: "Культура %d · границы %d" }
+  city_close:        { en: Close (Esc), ru: Закрыть (Esc) }
+  city_place_district: { en: "Choose a highlighted tile for %s", ru: "Выберите подсвеченную клетку для района «%s»" }
+  city_worked_hint:  { en: "Click a tile to work it or free the citizen", ru: "Клик по клетке — работать на ней или освободить жителя" }
+  city_tab_units:    { en: Units, ru: Юниты }
+  city_tab_buildings: { en: Buildings, ru: Здания }
+  city_tab_districts: { en: Districts, ru: Районы }
+  city_free_slots:   { en: "%d free", ru: "свободно %d" }
+  city_auto_assign:  { en: Auto-assign citizens, ru: Автоназначение жителей }
+  city_card_cost:    { en: "%d prod. · %d turns", ru: "%d произв. · %d ход." }
+  city_confirm_district: { en: "Build %s here?", ru: "Построить «%s» здесь?" }
+  word_yes:          { en: "Yes", ru: "Да" }
+  word_no:           { en: "No", ru: "Нет" }
+  word_moves:        { en: moves, ru: ходы }
+  disc_title:        { en: "Discovery!", ru: "Открытие!" }
+  disc_unlocks:      { en: "Now available:", ru: "Теперь доступно:" }
+  disc_choose:       { en: Choose next research, ru: Выбрать следующее исследование }
+  city_unemployed:   { en: "Idle citizens: %d", ru: "Без работы: %d" }
+
+  yield_food:        { en: Food, ru: Еда }
+  yield_shields:     { en: Production, ru: Производство }
+  yield_trade:       { en: Trade, ru: Торговля }
+  yield_science:     { en: Science, ru: Наука }
+  yield_gold:        { en: Gold, ru: Золото }
+  yield_culture:     { en: Culture, ru: Культура }
+  yield_faith:       { en: Faith, ru: Вера }
+  yield_luxury:      { en: Luxury, ru: Роскошь }
+
+  bd_tiles:          { en: Worked tiles, ru: Обрабатываемые клетки }
+  bd_center:         { en: City center, ru: Центр города }
+  bd_districts:      { en: Districts, ru: Районы }
+  bd_specialists:    { en: Specialists, ru: Специалисты }
+  bd_trade_split:    { en: From trade, ru: Из торговли }
+  bd_corruption:     { en: Corruption, ru: Коррупция }
+  bd_effects:        { en: Buildings and bonuses, ru: Здания и бонусы }
+  bd_percent:        { en: Percent bonuses, ru: Процентные бонусы }
+  bd_upkeep:         { en: Upkeep, ru: Содержание }
+  bd_consumption:    { en: Citizens eat, ru: Питание жителей }
+  bd_support:        { en: State support, ru: Господдержка }
+  bd_disorder:       { en: Civil disorder, ru: Беспорядки }
+
+  tree_research:     { en: "Researching: %s", ru: "Исследуется: %s" }
+  tree_known:        { en: Known, ru: Изучено }
+  tree_cost:         { en: "Cost %d", ru: "Стоимость %d" }
+  tree_unlocks:      { en: "Unlocks: %s", ru: "Открывает: %s" }
+  tree_turns:        { en: "%d turns", ru: "%d ход." }
+  tree_path:         { en: "Route: %d steps, about %d turns", ru: "Путь: шагов %d, примерно %d ход." }
+  tree_requires:     { en: "Requires: %s", ru: "Требует: %s" }
+  tree_goal:         { en: "Goal: %s", ru: "Цель: %s" }
+  tree_state_known:  { en: Known, ru: Изучено }
+  tree_state_current: { en: Researching, ru: Изучается }
+  tree_state_available: { en: Available, ru: Доступно }
+  tree_state_locked: { en: Needs prerequisites, ru: Нужны предшественники }
+  tree_hint_short:   { en: "Hover a card to see its route; click to research it or set it as a goal.", ru: "Наведите на карточку, чтобы увидеть путь; щелчок — изучать или поставить целью." }
+  tree_hint:         { en: "Click an item to research it; a far item becomes a goal and its route is studied step by step. Hover to see the route.", ru: "Щелчок по карточке — изучать её; дальняя карточка становится целью, и путь к ней изучается шаг за шагом. Наведите, чтобы увидеть путь." }
+  adv_science:       { en: Science Advisor, ru: Научный советник }
+  adv_culture:       { en: Culture Advisor, ru: Советник по культуре }
+  adv_rate:          { en: "%d points per turn", ru: "%d очков за ход" }
+  adv_tip:           { en: "Ruler, our scholars suggest %s. It brings %s in about %d turns.", ru: "Правитель, наши мудрецы советуют «%s». Это даст: %s — примерно за %d ход." }
+  adv_tip_plain:     { en: "Ruler, our scholars suggest %s, about %d turns away.", ru: "Правитель, наши мудрецы советуют «%s», примерно %d ход." }
+  adv_take:          { en: "Study %s", ru: "Изучать «%s»" }
+  adv_done:          { en: "Ruler, there is nothing left to study here.", ru: "Правитель, здесь больше нечего изучать." }
+  tree_close:        { en: Close, ru: Закрыть }
+
+  gov_current:       { en: "Current government: %s", ru: "Текущее правление: %s" }
+  gov_switch:        { en: Revolution!, ru: Революция! }
+  gov_anarchy_left:  { en: "Anarchy: %d turns left", ru: "Анархия: осталось ходов %d" }
+  gov_rates:         { en: "Science %d%% · Luxury %d%% · Taxes %d%% (max %d%%)", ru: "Наука %d%% · Роскошь %d%% · Налоги %d%% (макс. %d%%)" }
+
+  rel_none:          { en: "You have not founded a religion. Faith: %d / %d", ru: "Вы ещё не основали религию. Вера: %d / %d" }
+  rel_found:         { en: Found a religion, ru: Основать религию }
+  rel_need_holy_site: { en: Build a Holy Site first., ru: Сначала постройте Священное место. }
+  rel_founder:       { en: Founder belief, ru: Верование основателя }
+  rel_follower:      { en: Follower belief, ru: Верование последователей }
+  rel_name:          { en: "Faith of the %s", ru: "Вера народа «%s»" }
+  rel_followers:     { en: "%s: %d cities follow", ru: "%s: городов-последователей %d" }
+
+  dip_peace:         { en: Peace, ru: Мир }
+  dip_war:           { en: War, ru: Война }
+  dip_declare_war:   { en: Declare war, ru: Объявить войну }
+  dip_propose_peace: { en: Propose peace, ru: Предложить мир }
+  dip_not_met:       { en: You have not met anyone yet., ru: Вы пока ни с кем не встретились. }
+  dip_peace_refused: { en: "%s refuse peace.", ru: "%s отказываются от мира." }
+
+  msg_city_founded:  { en: "%s founded.", ru: "Основан город %s." }
+  msg_city_grew:     { en: "%s grew to size %d.", ru: "%s вырос до размера %d." }
+  msg_city_starved:  { en: "%s is starving!", ru: "В городе %s голод!" }
+  msg_built:         { en: "%s completed %s.", ru: "%s: построено «%s»." }
+  msg_tech:          { en: "Discovered %s!", ru: "Открыта технология «%s»!" }
+  msg_era:           { en: "%s entered the %s.", ru: "%s: начинается эпоха «%s»." }
+  msg_terrain_drift: { en: "Land near %s changed: %s → %s.", ru: "Земля у города %s меняется: %s → %s." }
+  msg_forest_fire:   { en: "A forest fire near %s!", ru: "Лесной пожар у города %s!" }
+  msg_lava_field:    { en: "Old lava near %s turned into %s.", ru: "Застывшая лава у города %s превратилась в %s." }
+  msg_forest_grown:  { en: "Saplings near %s grew into %s.", ru: "Саженцы у города %s выросли: %s." }
+  msg_forest_cleared: { en: "%s got %d shields of timber.", ru: "%s получает %d производства от вырубки." }
+  msg_volcano_rumble: { en: "Seismologists warn: a volcano will erupt in about %d turns!", ru: "Сейсмологи предупреждают: вулкан извергнется примерно через %d хода!" }
+  msg_volcano_erupted: { en: "A volcano erupted near our land!", ru: "Рядом с нашими землями извергся вулкан!" }
+  msg_lava_city:     { en: "Lava reached %s: citizens died.", ru: "Лава дошла до города %s: есть погибшие." }
+  msg_new_land:      { en: "Lava hardened in the sea: new land!", ru: "Лава застыла в море: появилась новая суша!" }
+  msg_new_island:    { en: "A volcanic island rose from the sea!", ru: "Из моря поднялся вулканический остров!" }
+  msg_ship_lost_volcano: { en: "%s sank in an underwater eruption.", ru: "%s: корабль затонул при подводном извержении." }
+  msg_nw_first:      { en: "We are the first to see %s! Our explorers bring back treasures.", ru: "Мы первыми увидели природное чудо «%s»! Исследователи принесли награду." }
+  msg_nw_found:      { en: "Our explorers found %s.", ru: "Наши исследователи нашли природное чудо «%s»." }
+  msg_upgraded:      { en: "%s upgraded to %s.", ru: "%s: улучшены до «%s»." }
+  msg_civic:         { en: "Adopted %s.", ru: "Принят цивик «%s»." }
+  msg_combat_win:    { en: "%s defeated %s.", ru: "%s победили %s." }
+  msg_city_captured: { en: "%s captured %s!", ru: "%s захватили город %s!" }
+  msg_unit_captured: { en: "We captured enemy %s.", ru: "Мы похитили вражеских: %s." }
+  msg_unit_captured_as: { en: "Captured %s join us as %s.", ru: "Похищенные %s стали нашими: %s." }
+  msg_unit_lost_captured: { en: "Our %s were captured by %s!", ru: "Наших (%s) похитили %s!" }
+  msg_city_destroyed: { en: "%s was destroyed.", ru: "Город %s уничтожен." }
+  msg_met:           { en: "You met the %s (%s).", ru: "Вы встретили народ «%s» (%s)." }
+  msg_war:           { en: "%s declared war on %s!", ru: "%s объявили войну: %s!" }
+  msg_peace:         { en: "%s and %s made peace.", ru: "%s и %s заключили мир." }
+  msg_government:    { en: "%s now rule by %s.", ru: "%s: новое правление — %s." }
+  msg_anarchy:       { en: "%s fall into anarchy!", ru: "%s: анархия!" }
+  msg_religion:      { en: "%s founded %s.", ru: "%s основали религию «%s»." }
+  msg_converted:     { en: "%s converted to %s.", ru: "%s принял религию «%s»." }
+  msg_disorder:      { en: "Civil disorder in %s!", ru: "Беспорядки в городе %s!" }
+  msg_eliminated:    { en: "The %s have been destroyed.", ru: "Народ «%s» уничтожен." }
+  msg_sold:          { en: "%s sold to pay debts.", ru: "%s продано, чтобы покрыть долги." }
+  # Megaprojects and demolishing buildings (core/megaprojects.gd)
+  msg_demolished:    { en: "%s: %s demolished, %d gold back.", ru: "%s: «%s» снесено, возвращено %d золота." }
+  mega_word:         { en: "Megaproject", ru: "Мегапроект" }
+  mega_site_capital: { en: capital, ru: столица }
+  mega_site_science: { en: science city, ru: научный город }
+  mega_site_culture: { en: culture city, ru: культурный город }
+  mega_sites:        { en: "Megaproject for: %s", ru: "Мегапроект для: %s" }
+  mega_city_kinds:   { en: "This city: %s", ru: "Этот город: %s" }
+  mega_city_plain:   { en: "an ordinary city", ru: "обычный город" }
+  mega_no_site:      { en: "needs the capital or a science or culture city (2+ buildings in the campus or theater district)", ru: "нужна столица, научный или культурный город (2+ здания в научном квартале или театральном районе)" }
+  mega_city_full:    { en: "this city already holds its megaprojects", ru: "в городе уже предельное число мегапроектов" }
+  mega_have:         { en: "your civilization already has it or is building it", ru: "уже есть или строится в другом городе" }
+  city_megaprojects: { en: Megaprojects, ru: Мегапроекты }
+  city_demolish_tip: { en: "Click to demolish", ru: "Щёлкните, чтобы снести" }
+  city_demolish_q:   { en: "Demolish %s?", ru: "Снести «%s»?" }
+  city_demolish_info: { en: "Saves %d gold of upkeep a turn, %d gold back.", ru: "Экономия содержания %d золота за ход, вернётся %d золота." }
+  city_demolish_mega: { en: "The city loses %d state support.", ru: "Город потеряет %d господдержки." }
+  demolish_wonder:   { en: "Wonders cannot be demolished.", ru: "Чудеса света не сносят." }
+  demolish_palace:   { en: "The palace cannot be demolished.", ru: "Дворец не сносят." }
+  demolish_needed:   { en: "%s needs it: demolish that first.", ru: "Без него не работает «%s»: сначала снесите его." }
+  demolish_missing:  { en: "Nothing to demolish.", ru: "Нечего сносить." }
+  pedia_survey:      { en: "down to: %s, %d tiles around", ru: "до глубины: %s, на %d клетки вокруг" }
+  msg_choose_production: { en: "%s: choose what to build.", ru: "%s: выберите, что строить." }
+  msg_can_found_religion: { en: "You can found a religion (Religion screen).", ru: "Можно основать религию (экран «Религия»)." }
+  msg_signal_fires:  { en: "Signal fires are burning: enemies near %s!", ru: "Горят сигнальные костры: враг у города %s!" }
+  msg_post_burned:   { en: "The enemy burned down our %s.", ru: "Враг сжёг наш пост: %s." }
+  msg_post_destroyed: { en: "We burned down an enemy %s.", ru: "Мы сожгли вражеский пост: %s." }
+  msg_depleted:      { en: "%s near %s is exhausted.", ru: "%s у города %s иссякли." }
+  msg_found_deposit: { en: "Survey found %s!", ru: "Разведка нашла: %s!" }
+  msg_defected:      { en: "%s rose up and joined the %s!", ru: "%s восстал и перешёл к народу «%s»!" }
+  city_support:      { en: "State support %d%% %s %d", ru: "Господдержка %d%% %s %d" }
+  city_support_title: { en: "Support target:", ru: "Цель поддержки:" }
+  sup_share:         { en: Share of influence, ru: Доля своего влияния }
+  sup_happiness:     { en: Happiness, ru: Счастье }
+  sup_neighbors:     { en: Unrest nearby, ru: Беспорядки рядом }
+  sup_religion:      { en: Religion, ru: Религия }
+  sup_capital:       { en: Capital, ru: Столица }
+  sup_garrison:      { en: Garrison, ru: Гарнизон }
+  sup_effects:       { en: Buildings and policies, ru: Здания и политика }
+  sup_yields:        { en: "Yields %+d%% (low support)", ru: "Доходы %+d%% (низкая поддержка)" }
+  sup_influence:     { en: Influence, ru: Влияние }
+  sup_own_culture:   { en: Our culture, ru: Наша культура }
+  sup_own_religion:  { en: Our faith, ru: Наша вера }
+  sup_no_influence:  { en: No cultural or religious influence yet, ru: Пока нет культурного и религиозного влияния }
+  msg_tile_defected: { en: "Land near %s went over to the %s!", ru: "Земли у города %s перешли к народу «%s»!" }
+  msg_bandits:       { en: "Bandits rose near %s!", ru: "Разбойники поднялись у города %s!" }
+  msg_militia:       { en: "Militia rose near %s for the %s!", ru: "У города %s поднялось ополчение народа «%s»!" }
+  msg_pillaged:      { en: "Bandits pillaged a %s.", ru: "Разбойники разграбили: %s." }
+  msg_sacked:        { en: "Bandits sacked %s and took %d gold.", ru: "Разбойники разорили город %s и унесли %d золота." }
+  msg_unrest:        { en: "Unrest in %s: state support is low.", ru: "Волнения в городе %s: поддержка государства низкая." }
+  msg_borders:       { en: "Borders of %s expanded.", ru: "Границы города %s расширились." }
+
+  end_victory:       { en: Victory!, ru: Победа! }
+  end_defeat:        { en: Defeat, ru: Поражение }
+  end_conquest:      { en: "%s conquered the world.", ru: "%s завоевали мир." }
+  end_science:       { en: "%s launched a colony ship to the stars.", ru: "%s отправили колониальный корабль к звёздам." }
+  end_score:         { en: "Time is up. %s have the highest score.", ru: "Время вышло. Больше всего очков у народа «%s»." }
+  end_scores:        { en: Scores, ru: Очки }
+
+  eff_yield_flat:          { en: "%+d %s", ru: "%+d %s" }
+  eff_yield_pct:           { en: "%+d%% %s", ru: "%+d%% %s" }
+  eff_tile_yield:          { en: "%+d %s per tile", ru: "%+d %s с клетки" }
+  eff_tile_yield_min:      { en: "%+d %s on tiles with at least %d", ru: "%+d %s на клетках, где уже есть %d" }
+  eff_tile_penalty:        { en: "-%d to tile yields above %d", ru: "-%d к доходу клетки выше %d" }
+  eff_unit_strength_pct:   { en: "%+d%% unit %s", ru: "%+d%% %s юнитов" }
+  eff_housing:             { en: "%+d housing", ru: "%+d жилья" }
+  eff_content:             { en: "%+d content citizens", ru: "%+d спокойных жителей" }
+  eff_free_upkeep:         { en: "%d units per city without upkeep", ru: "%d юнита на город без содержания" }
+  eff_corruption_pct:      { en: "corruption up to %d%%", ru: "коррупция до %d%%" }
+  eff_corruption_reduction: { en: "-%d%% corruption", ru: "-%d%% коррупции" }
+  eff_production_pct:      { en: "%+d%% production: %s", ru: "%+d%% производства: %s" }
+  eff_specialist_yield:    { en: "%+d %s for each %s", ru: "%+d %s за каждого: %s" }
+  eff_war_unhappiness:     { en: "%d unhappy per military unit abroad", ru: "%d недовольных за каждый юнит за границей" }
+  eff_religion_pressure:   { en: "%+d religious pressure", ru: "%+d религиозного давления" }
+  eff_city_defense_pct:    { en: "%+d%% city defense", ru: "%+d%% к защите города" }
+  eff_veteran_units:       { en: new units are veterans, ru: новые юниты становятся ветеранами }
+  eff_unit_moves:          { en: "%+d moves for %s units", ru: "%+d хода для юнитов: %s" }
+  eff_yield_per_follower:  { en: "%+d %s per follower city", ru: "%+d %s за каждый город-последователь" }
+  eff_max_rate:            { en: "max rate %d%%", ru: "макс. ставка %d%%" }
+  eff_support:       { en: "%+d state support", ru: "%+d к господдержке" }
+  eff_player_wide:         { en: "(all cities)", ru: "(все города)" }
+  eff_capital_only:        { en: "(capital)", ru: "(столица)" }
+  word_unit:               { en: units, ru: юниты }
+  word_building:           { en: buildings, ru: здания }
+  word_district:           { en: districts, ru: районы }
+  word_any:                { en: everything, ru: всё }
+  word_attack:             { en: attack, ru: атака }
+  word_defense:            { en: defense, ru: защита }
+  word_land:               { en: land, ru: сухопутных }
+  word_sea:                { en: sea, ru: морских }
+  city_buy_faith:          { en: "Buy for %d faith", ru: "Купить за %d веры" }
+
+  ed_title:          { en: Map Editor, ru: Редактор карт }
+  ed_new:            { en: New, ru: Новая }
+  ed_open:           { en: Open, ru: Открыть }
+  ed_save:           { en: Save, ru: Сохранить }
+  ed_save_as:        { en: Save As, ru: Сохранить как }
+  ed_generate:       { en: Generate, ru: Сгенерировать }
+  ed_play:           { en: Play This Map, ru: Играть на этой карте }
+  ed_undo:           { en: Undo, ru: Отменить }
+  ed_redo:           { en: Redo, ru: Повторить }
+  ed_brush_size:     { en: "Brush %d", ru: "Кисть %d" }
+  ed_fill:           { en: Fill, ru: Заливка }
+  ed_terrain:        { en: Terrain, ru: Рельеф }
+  ed_resources:      { en: Resources, ru: Ресурсы }
+  ed_improvements:   { en: Improvements, ru: Улучшения }
+  ed_rivers:         { en: Rivers, ru: Реки }
+  ed_starts:         { en: Start positions, ru: Стартовые позиции }
+  ed_climate:        { en: Climate, ru: Климат }
+  ed_climate_warmer: { en: "Warmer (+2 °C)", ru: "Теплее (+2 °C)" }
+  ed_climate_colder: { en: "Colder (−2 °C)", ru: "Холоднее (−2 °C)" }
+  ed_climate_wetter: { en: "Wetter (+10)", ru: "Влажнее (+10)" }
+  ed_climate_drier:  { en: "Drier (−10)", ru: "Суше (−10)" }
+  ed_climate_hint:   { en: "Each click changes the cells under the brush. Values stay within what the terrain allows.", ru: "Каждый щелчок меняет клетки под кистью. Значения не выходят за пределы, допустимые для местности." }
+  ed_climate_reset:  { en: Recompute from terrain, ru: Пересчитать по местности }
+  ed_erase:          { en: Erase, ru: Стереть }
+  ed_layers:         { en: Layers, ru: Слои }
+  ed_width:          { en: Width, ru: Ширина }
+  ed_height:         { en: Height, ru: Высота }
+  ed_name:           { en: Name, ru: Название }
+  ed_saved:          { en: "Saved %s", ru: "Сохранено: %s" }
+  ed_error:          { en: "Error: %s", ru: "Ошибка: %s" }
+  ed_depth:          { en: Depth, ru: Глубина }
+  ed_amount:         { en: Amount, ru: Запас }
+  ed_auto:           { en: auto, ru: авто }
+  ed_amount_hint:    { en: "0 = rolled at game start; %d..%d", ru: "0 — выбирается при старте игры; %d..%d" }
+  ed_river_hint:     { en: "Drag to draw a river downstream", ru: "Тяните мышью, чтобы провести реку по течению" }
+
+  # Pipelines and supply contracts (core/pipelines.gd, scripts/energy_screen.gd)
+  hud_energy:        { en: "Energy: oil, gas, electricity", ru: "Энергетика: нефть, газ, электричество" }
+  energy_title:      { en: Energy, ru: Энергетика }
+  energy_kind_oil:   { en: Oil, ru: Нефть }
+  energy_kind_gas:   { en: Gas, ru: Газ }
+  energy_balance:    { en: "%s: produced %d, to own cities %d, sold %d, bought %d", ru: "%s: добыто %d, своим городам %d, продано %d, куплено %d" }
+  energy_cities:     { en: "Cities on the network: %s", ru: "Города в сети: %s" }
+  energy_no_cities:  { en: "No city receives oil or gas yet. Lay a pipeline from a deposit to a city.", ru: "Пока ни один город не получает нефть или газ. Проложите трубопровод от месторождения к городу." }
+  energy_contracts:  { en: Supply contracts, ru: Контракты на поставки }
+  energy_no_contracts: { en: No contracts., ru: Контрактов нет. }
+  energy_sell_line:  { en: "%s → %s: %d/turn at %d gold (delivered %d)", ru: "%s → %s: %d ед./ход по %d зол. (доставлено %d)" }
+  energy_state_active: { en: active, ru: действует }
+  energy_state_cut:  { en: "cut by %s", ru: "перекрыт: %s" }
+  energy_state_war:  { en: "cut by the war", ru: "перекрыт войной" }
+  energy_cut:        { en: Cut off, ru: Перекрыть }
+  energy_resume:     { en: Resume, ru: Возобновить }
+  energy_cancel:     { en: Cancel contract, ru: Расторгнуть }
+  energy_change_price: { en: Change price, ru: Изменить цену }
+  energy_new:        { en: New contracts, ru: Новые контракты }
+  energy_can_sell:   { en: "Sell %s to %s (up to %d/turn)", ru: "Продать: %s → %s (до %d ед./ход)" }
+  energy_can_buy:    { en: "Buy %s from %s (up to %d/turn)", ru: "Купить: %s у %s (до %d ед./ход)" }
+  energy_nothing_new: { en: "No other civilization is linked to your pipelines or terminals.", ru: "Ни одна цивилизация не связана с вашими трубопроводами или терминалами." }
+  energy_units:      { en: Units per turn, ru: Единиц за ход }
+  energy_price:      { en: Price per unit, ru: Цена за единицу }
+  energy_market:     { en: "Market price: %d gold", ru: "Рыночная цена: %d зол." }
+  energy_propose:    { en: Propose, ru: Предложить }
+  energy_accepted:   { en: Accepted!, ru: Согласны! }
+  energy_refused:    { en: Refused., ru: Отказ. }
+  energy_pending:    { en: Sent; waiting for the answer., ru: Отправлено; ждём ответа. }
+  energy_offer_title: { en: "%s proposes", ru: "%s предлагает" }
+  energy_offer_new_sell: { en: "to sell you %s: %d/turn at %d gold per unit", ru: "продавать вам %s: %d ед./ход по %d зол. за единицу" }
+  energy_offer_new_buy: { en: "to buy your %s: %d/turn at %d gold per unit", ru: "покупать ваш %s: %d ед./ход по %d зол. за единицу" }
+  energy_offer_price: { en: "a new price for %s: %d instead of %d gold per unit", ru: "новую цену на %s: %d вместо %d зол. за единицу" }
+  act_sabotage:      { en: Blow up pipeline or power line, ru: Подорвать трубопровод или ЛЭП }
+  energy_power_title: { en: Electricity, ru: Электричество }
+  energy_power_city: { en: "%s: %d of %d needed (plants on tiles %d)", ru: "%s: %d из нужных %d (станции на клетках %d)" }
+  energy_power_none: { en: "No city uses electricity yet.", ru: "Пока ни один город не потребляет электричество." }
+  energy_grids:      { en: "Power grids: %d, plants on them: %d. Plants off the grid feed only the city on whose land they stand.", ru: "Энергосетей: %d, станций в них: %d. Станции вне сети кормят только город, на чьей земле стоят." }
+  bd_pipelines:      { en: Oil by pipeline, ru: Нефть по трубопроводу }
+  msg_supply_signed: { en: "Contract with %s: %s, %d/turn at %d gold.", ru: "Контракт с %s: %s, %d ед./ход по %d зол." }
+  msg_supply_price:  { en: "%s and we agreed a new price for %s: %d → %d gold.", ru: "%s и мы договорились о новой цене на %s: %d → %d зол." }
+  msg_supply_refused: { en: "%s refused our supply offer.", ru: "%s отклонили наше предложение о поставках." }
+  msg_supply_cut:    { en: "%s cut the supply of %s!", ru: "%s перекрыли поставки: %s!" }
+  msg_supply_cut_self: { en: "We stopped supplies with %s: %s.", ru: "Мы остановили поставки с %s: %s." }
+  msg_supply_resumed: { en: "%s resumed the supply of %s.", ru: "%s возобновили поставки: %s." }
+  msg_supply_cancelled: { en: "%s cancelled the contract for %s.", ru: "%s расторгли контракт: %s." }
+  msg_supply_unpaid: { en: "We could not pay %s for %s; the supply stopped.", ru: "Нам нечем платить %s за %s; поставки остановлены." }
+  msg_supply_unpaid_seller: { en: "%s could not pay for %s; the supply stopped.", ru: "%s не смогли заплатить за %s; поставки остановлены." }
+  msg_pipe_blown_self: { en: "Our men blew up the pipeline.", ru: "Наши люди подорвали трубопровод." }
+  msg_pipe_blown_war: { en: "%s blew up one of our pipelines.", ru: "%s подорвали наш трубопровод." }
+  msg_pipe_sabotage_known: { en: "Sabotage! %s blew up a pipeline we depend on.", ru: "Диверсия! %s подорвали трубопровод, от которого мы зависим." }
+  msg_pipe_sabotage_unknown: { en: "Sabotage! Unknown saboteurs blew up a pipeline we depend on.", ru: "Диверсия! Неизвестные подорвали трубопровод, от которого мы зависим." }
+  # Infopedia (apps/desktop/scripts/infopedia_screen.gd, libs/gdcore/core/infopedia.gd)
+  pedia_concepts:    { en: "How the game works", ru: "Как устроена игра" }
+  pedia_special_units: { en: "Special units", ru: "Особые юниты" }
+  pedia_wonders:     { en: "Wonders of the world", ru: "Чудеса света" }
+  pedia_projects:    { en: "Projects", ru: "Проекты" }
+  pedia_megaprojects: { en: "Megaprojects", ru: "Мегапроекты" }
+  pedia_features:    { en: "Features", ru: "Особенности" }
+  pedia_search:      { en: "Search…", ru: "Поиск…" }
+  pedia_back_btn:    { en: "Back", ru: "Назад" }
+  pedia_forward_btn: { en: "Forward", ru: "Вперёд" }
+  pedia_no_results:  { en: "Nothing found", ru: "Ничего не найдено" }
+  pedia_keys:        { en: "Esc / F1 close · Alt+← Alt+→ back and forward · ↑ ↓ next entry · Cmd+F search · right-click an item in a city or a tree to read about it", ru: "Esc / F1 — закрыть · Alt+← Alt+→ — назад и вперёд · ↑ ↓ — соседняя статья · Cmd+F — поиск · ПКМ по пункту в городе или дереве — открыть статью" }
+  pedia_hint_rmb:    { en: "Right click: read in the Infopedia", ru: "ПКМ — статья в Инфопедии" }
+  pedia_hint_click:  { en: "Click: read in the Infopedia", ru: "Щелчок — статья в Инфопедии" }
+  pedia_see_also:    { en: "See also", ru: "Смотрите также" }
+  pedia_facts:       { en: "Numbers", ru: "Характеристики" }
+  pedia_effects:     { en: "Effects", ru: "Эффекты" }
+  pedia_effects_powered: { en: "With energy", ru: "При наличии энергии" }
+  pedia_abilities:   { en: "Abilities", ru: "Способности" }
+  pedia_where:       { en: "Where it may stand", ru: "Где можно построить" }
+  pedia_adjacency:   { en: "Adjacency bonuses", ru: "Бонусы соседства" }
+  pedia_climate:     { en: "Climate", ru: "Климат" }
+  pedia_deposit:     { en: "Deposits", ru: "Залежи" }
+  pedia_cities:      { en: "City names", ru: "Названия городов" }
+  pedia_with_tech:   { en: "With %s", ru: "С технологией «%s»" }
+  pedia_temp:        { en: "temperature %d…%d °C", ru: "температура %d…%d °C" }
+  pedia_humidity:    { en: "humidity %d…%d", ru: "влажность %d…%d" }
+  pedia_renewable:   { en: "renewable", ru: "возобновляемый" }
+  pedia_exhaustible: { en: "runs out when worked", ru: "истощается при добыче" }
+  pedia_depth:       { en: "lies: %s", ru: "залегает: %s" }
+  pedia_depth_0:     { en: "at the surface", ru: "на поверхности" }
+  pedia_depth_1:     { en: "shallow", ru: "неглубоко" }
+  pedia_depth_2:     { en: "deep", ru: "глубоко" }
+  pedia_depth_3:     { en: "very deep", ru: "сверхглубоко" }
+  pedia_amount:      { en: "amount %d–%d", ru: "запас %d–%d" }
+  pedia_adj_each:    { en: "%+d %s for each: %s", ru: "%+d %s за каждый объект: %s" }
+  pedia_adj_per:     { en: "%+d %s for every %d: %s", ru: "%+d %s за каждые %d: %s" }
+  pedia_adj_any_district: { en: "any district", ru: "любой район" }
+  pedia_adj_river:   { en: "river", ru: "река" }
+  pedia_adj_coast:   { en: "coast", ru: "побережье" }
+  pedia_adj_wonder:  { en: "wonder", ru: "чудо" }
+  pedia_known:       { en: "Known to you", ru: "Изучено вами" }
+  pedia_current_gov: { en: "Your government", ru: "Ваше правление" }
+  pedia_y_yields:    { en: "Yields", ru: "Доход" }
+  pedia_y_bonus:     { en: "Bonus", ru: "Бонус" }
+  pedia_y_neighbor_yields: { en: "To neighbouring tiles", ru: "Соседним клеткам" }
+  pedia_y_neighbor_bonus: { en: "To neighbouring tiles", ru: "Соседним клеткам" }
+  pedia_y_discover:  { en: "Reward for the discovery", ru: "Награда за открытие" }
+  pedia_f_leader:    { en: "Leader", ru: "Правитель" }
+  pedia_f_domain:    { en: "Domain", ru: "Среда" }
+  pedia_f_layer:     { en: "Layer", ru: "Слой" }
+  pedia_f_build_turns: { en: "Turns to build", ru: "Ходов на постройку" }
+  pedia_f_move_cost: { en: "Move cost", ru: "Стоимость хода" }
+  pedia_f_signal_range: { en: "Signal range", ru: "Дальность сигнала" }
+  pedia_f_defense_pct: { en: "Defense bonus, %", ru: "Бонус защиты, %" }
+  pedia_f_vision:    { en: "Vision", ru: "Обзор" }
+  pedia_f_fuel:      { en: "Fuel (turns)", ru: "Топливо (ходов)" }
+  pedia_f_cargo:     { en: "Carries", ru: "Вместимость" }
+  pedia_f_max_rate:  { en: "Highest rate", ru: "Наибольшая ставка" }
+  pedia_f_start_year: { en: "Begins", ru: "Начало" }
+  pedia_f_size:      { en: "Size in tiles", ru: "Размер в клетках" }
+  pedia_f_elevation: { en: "Elevation", ru: "Высота" }
+  pedia_f_capital:   { en: "Capital only", ru: "Только в столице" }
+  pedia_f_requires_river: { en: "Needs a river", ru: "Нужна река" }
+  pedia_f_requires_water: { en: "Needs water nearby", ru: "Нужна вода рядом" }
+  pedia_f_river:     { en: "On a river", ru: "На реке" }
+  pedia_f_coastal:   { en: "By the sea", ru: "У моря" }
+  pedia_f_water:     { en: "On water", ru: "На воде" }
+  pedia_f_impassable: { en: "Impassable", ru: "Непроходимо" }
+  pedia_f_fresh_water: { en: "Fresh water", ru: "Пресная вода" }
+  pedia_f_deep:      { en: "Deep water", ru: "Глубокая вода" }
+  pedia_f_wild:      { en: "Wild land", ru: "Дикая природа" }
+  pedia_f_heavy:     { en: "Heavy", ru: "Тяжёлый" }
+  pedia_f_survey:    { en: "Surveys deposits", ru: "Разведывает залежи" }
+  pedia_f_work_rate: { en: "Work speed", ru: "Скорость работы" }
+  pedia_f_pop_cost:  { en: "Citizens used", ru: "Расходует жителей" }
+  pedia_f_drop_range: { en: "Drop range", ru: "Дальность десанта" }
+  pedia_f_always_available: { en: "Always available", ru: "Доступен всегда" }
+  pedia_f_air_base:  { en: "Air base", ru: "Авиабаза" }
+  pedia_f_max_road:  { en: "Road level", ru: "Уровень дороги" }
+  pedia_f_emissions_pct: { en: "Emissions", ru: "Выбросы" }
+  pedia_f_flood_barrier: { en: "Protects from the sea", ru: "Защищает от моря" }
+  pedia_f_missile_shield: { en: "Missile defense", ru: "Противоракетная оборона" }
+  pedia_f_victory:   { en: "Leads to victory", ru: "Ведёт к победе" }
+  pedia_f_air_cargo: { en: "Carries aircraft", ru: "Несёт самолёты" }
+  pedia_rel_requires_tech: { en: "Needs technology", ru: "Требует технологию" }
+  pedia_rel_requires_civic: { en: "Needs civic", ru: "Требует цивик" }
+  pedia_rel_requires: { en: "Needs first", ru: "Требует" }
+  pedia_rel_requires_resource: { en: "Needs resources", ru: "Требует ресурсы" }
+  pedia_rel_produces_resource: { en: "Produces", ru: "Производит" }
+  pedia_rel_requires_building: { en: "Needs buildings", ru: "Требует здания" }
+  pedia_rel_requires_project: { en: "Needs project", ru: "Требует проект" }
+  pedia_rel_district: { en: "Built in", ru: "Строится в районе" }
+  pedia_rel_obsoleted_by: { en: "Upgrades to", ru: "Улучшается до" }
+  pedia_rel_replaces: { en: "Replaces", ru: "Заменяет" }
+  pedia_rel_unique_to: { en: "Unique to", ru: "Уникально для" }
+  pedia_rel_upgrades_from: { en: "Upgrade of", ru: "Улучшение для" }
+  pedia_rel_era:     { en: "Era", ru: "Эпоха" }
+  pedia_rel_start_units: { en: "Starts with units", ru: "Стартовые юниты" }
+  pedia_rel_start_techs: { en: "Starts with technologies", ru: "Стартовые технологии" }
+  pedia_rel_terrain: { en: "Terrain", ru: "Местность" }
+  pedia_rel_near_terrain: { en: "Next to", ru: "Рядом с" }
+  pedia_rel_drifts:  { en: "May turn into", ru: "Может превратиться в" }
+  pedia_rel_soil:    { en: "Soil", ru: "Почва" }
+  pedia_rel_specialists: { en: "Specialist slots", ru: "Места для специалистов" }
+  pedia_rel_tile:    { en: "Its tile", ru: "Его клетка" }
+  pedia_rel_adjacency: { en: "Gets bonuses from", ru: "Получает бонусы от" }
+  pedia_rel_effects: { en: "Affects", ru: "Влияет на" }
+  pedia_rel_yields_tech: { en: "Becomes richer with", ru: "Богаче с технологиями" }
+  pedia_rel_plantation: { en: "Plantation", ru: "Плантация" }
+  pedia_rel_deposit: { en: "Mined with", ru: "Добывается с технологиями" }
+  pedia_rel_ability: { en: "Ability", ru: "Способность" }
+  pedia_back_any:    { en: "Mentioned in", ru: "Упоминается в" }
+  pedia_back_requires_tech: { en: "Unlocks", ru: "Открывает" }
+  pedia_back_requires_civic: { en: "Unlocks", ru: "Открывает" }
+  pedia_back_requires: { en: "Leads to", ru: "Ведёт к" }
+  pedia_back_requires_resource: { en: "Needed by", ru: "Нужен для" }
+  pedia_back_produces_resource: { en: "Made by", ru: "Производится на" }
+  pedia_back_requires_building: { en: "Leads to buildings", ru: "Позволяет строить" }
+  pedia_back_requires_project: { en: "Leads to", ru: "Ведёт к" }
+  pedia_back_district: { en: "Buildings here", ru: "Здания района" }
+  pedia_back_obsoleted_by: { en: "Upgrade from", ru: "Улучшение из" }
+  pedia_back_replaces: { en: "Replaced by unique", ru: "Заменяется уникальным" }
+  pedia_back_unique_to: { en: "Unique units and buildings", ru: "Уникальные юниты и здания" }
+  pedia_back_upgrades_from: { en: "Upgrades to", ru: "Улучшается до" }
+  pedia_back_era:    { en: "In this era", ru: "В этой эпохе" }
+  pedia_back_start_units: { en: "Starting unit of", ru: "Стартовый юнит у" }
+  pedia_back_start_techs: { en: "Known from the start by", ru: "Известна с начала у" }
+  pedia_back_terrain: { en: "Found or built here", ru: "Встречается или строится здесь" }
+  pedia_back_near_terrain: { en: "Found nearby", ru: "Встречается рядом" }
+  pedia_back_drifts: { en: "May turn into this", ru: "Может превратиться сюда" }
+  pedia_back_soil:   { en: "Terrain with this soil", ru: "Местность с этой почвой" }
+  pedia_back_specialists: { en: "Slots in", ru: "Места в" }
+  pedia_back_tile:   { en: "Wonders that may stand here", ru: "Чудеса, которые можно построить здесь" }
+  pedia_back_adjacency: { en: "Gives adjacency to", ru: "Даёт бонус соседства" }
+  pedia_back_effects: { en: "Affected by", ru: "На это влияют" }
+  pedia_back_yields_tech: { en: "Makes richer", ru: "Делает богаче" }
+  pedia_back_plantation: { en: "Plantations", ru: "Плантации" }
+  pedia_back_deposit: { en: "Lets mine", ru: "Позволяет добывать" }
+  pedia_v_land:      { en: "Land", ru: "Суша" }
+  pedia_v_sea:       { en: "Sea", ru: "Море" }
+  pedia_v_air:       { en: "Air", ru: "Воздух" }
+  pedia_v_water:     { en: "Water", ru: "Вода" }
+  pedia_v_power:     { en: "Power plants", ru: "Электростанции" }
+  pedia_v_power_line: { en: "Power lines", ru: "ЛЭП" }
+  pedia_v_watch:     { en: "Watch posts", ru: "Сторожевые посты" }
+  pedia_v_road:      { en: "Roads", ru: "Дороги" }
+  pedia_v_bridge:    { en: "Bridges", ru: "Мосты" }
+  pedia_v_terraform: { en: "Terraforming", ru: "Преобразование местности" }
+  pedia_v_pipeline_oil: { en: "Oil pipelines", ru: "Нефтепроводы" }
+  pedia_v_pipeline_gas: { en: "Gas pipelines", ru: "Газопроводы" }
+  pedia_v_founder:   { en: "Founder beliefs", ru: "Верования основателя" }
+  pedia_v_follower:  { en: "Follower beliefs", ru: "Верования последователей" }
+  pedia_v_general:   { en: "General", ru: "Полководец" }
+  pedia_v_prophet:   { en: "Prophet", ru: "Пророк" }
+  pedia_v_artist:    { en: "Artist", ru: "Творец" }
+  pedia_v_scientist: { en: "Scientist", ru: "Учёный" }
+  pedia_v_engineer:  { en: "Engineer", ru: "Инженер" }
+  pedia_ab_great_person: { en: "Great person, acts once", ru: "Великий человек, действует один раз" }
+  pedia_ab_build_improvements: { en: "Builds roads, farms, mines and other improvements", ru: "Строит дороги, фермы, шахты и другие улучшения" }
+  pedia_ab_intercept: { en: "Intercepts enemy aircraft", ru: "Перехватывает вражеские самолёты" }
+  pedia_ab_missile:  { en: "A missile, used up by its strike", ru: "Ракета, расходуется при ударе" }
+  pedia_ab_anti_air: { en: "Double defense against aircraft", ru: "Двойная защита от самолётов" }
+  pedia_ab_trade_route: { en: "Opens a trade route", ru: "Открывает торговый путь" }
+  pedia_ab_submerged: { en: "Hidden under water", ru: "Скрыт под водой" }
+  pedia_ab_nuclear:  { en: "Nuclear weapon", ru: "Ядерное оружие" }
+  pedia_ab_found_city: { en: "Founds a city", ru: "Основывает город" }
+  pedia_ab_amphibious: { en: "Attacks from ships at full strength", ru: "Атакует с кораблей в полную силу" }
+  pedia_ab_paradrop: { en: "Drops by parachute from a city", ru: "Высаживается с парашютом из города" }
+  pedia_ab_sam:      { en: "Shoots down aircraft attacking nearby", ru: "Сбивает самолёты, атакующие поблизости" }
+  pedia_ab_missile_carrier: { en: "Carries missiles", ru: "Несёт ракеты" }
+  pedia_ab_carrier:  { en: "Carries aircraft", ru: "Несёт самолёты" }
+  pedia_ab_stealth:  { en: "Hard to shoot down", ru: "Малозаметен для ПВО" }
+
+  # Resources, religion and government expansion: automation, airlift, dogmas, policy cards, taxes.
+  act_explore:       { en: "Explore automatically", ru: "Исследовать сам" }
+  act_auto_survey:   { en: "Survey automatically", ru: "Разведывать недра сам" }
+  act_airlift:       { en: "Airlift", ru: "Перелёт" }
+  airlift_hint:      { en: "Fly %s to a city with an airport. It ends its move there.", ru: "Перебросить «%s» в город с аэропортом. После перелёта юнит стоит до конца хода." }
+  act_spread:        { en: "Spread religion", ru: "Проповедовать" }
+  act_remove_heresy: { en: "Remove heresy", ru: "Искоренить ересь" }
+  act_evangelize:    { en: "Evangelize a dogma", ru: "Проповедовать догмат" }
+  unit_religion:     { en: "%s, uses left: %d", ru: "%s, применений: %d" }
+  msg_auto_danger:   { en: "%s stopped: enemies nearby.", ru: "%s остановился: рядом враги." }
+  msg_explore_done:  { en: "%s has nothing left to explore nearby.", ru: "%s: поблизости больше нечего исследовать." }
+  msg_survey_done:   { en: "%s has surveyed all the land it can reach.", ru: "%s: вся доступная земля разведана." }
+  msg_dogma_slot:    { en: "A new dogma slot is open: %s.", ru: "Открыт новый слот догмата: %s." }
+  msg_dogma:         { en: "%s becomes a dogma of %s.", ru: "%s — новый догмат: %s." }
+  belief_kind_founder:  { en: "Founder", ru: "Основателя" }
+  belief_kind_follower: { en: "Follower", ru: "Последователей" }
+  belief_kind_worship:  { en: "Worship", ru: "Культа" }
+  belief_kind_enhancer: { en: "Enhancer", ru: "Усиления" }
+  pedia_v_worship:   { en: "Worship dogmas", ru: "Догматы культа" }
+  pedia_v_enhancer:  { en: "Enhancer dogmas", ru: "Догматы усиления" }
+  rel_dogmas:        { en: "Dogmas of %s · Faith %d", ru: "Догматы: %s · Вера %d" }
+  rel_adopt:         { en: "Adopt", ru: "Принять" }
+  rel_all_taken:     { en: "Every belief of this kind is taken by other religions.", ru: "Все верования этого вида уже заняты другими религиями." }
+  rel_slot_needs:    { en: "opens with %d follower cities and %d faith", ru: "откроется при %d городах-последователях и %d вере" }
+  rel_open_slot:     { en: "Open slot", ru: "Открыть слот" }
+  rel_slot_locked:   { en: "locked", ru: "закрыт" }
+  rel_buy_title:     { en: "Religious units for faith", ru: "Религиозные юниты за веру" }
+  rel_buy_unit:      { en: "%s (%d faith)", ru: "%s (%d веры)" }
+  rel_buy_hint:      { en: "Bought in a city that follows your religion. Prophets carry only a religion you founded.", ru: "Покупаются в городе вашей веры. Пророк несёт только основанную вами религию." }
+  word_taxes:        { en: Taxes, ru: Налоги }
+  tax_level:         { en: "Taxation: %s", ru: "Налогообложение: %s" }
+  tax_level_minimal: { en: minimal, ru: минимальное }
+  tax_level_low:     { en: low, ru: низкое }
+  tax_level_normal:  { en: normal, ru: обычное }
+  tax_level_high:    { en: high, ru: высокое }
+  tax_level_extortionate: { en: extortionate, ru: грабительское }
+  tax_no_effect:     { en: "no extra effects", ru: "без дополнительных эффектов" }
+  pol_title:         { en: "Policy slots", ru: "Слоты политик" }
+  pol_none:          { en: "No policy slots under this government.", ru: "При этом правлении нет слотов политик." }
+  pol_free:          { en: "Cards can be changed for free this turn.", ru: "В этот ход карточки меняются бесплатно." }
+  pol_cost:          { en: "Each card put in costs %d gold (free after a new civic or government).", ru: "Каждая новая карточка стоит %d золота (бесплатно после нового цивика или смены правления)." }
+  pol_empty:         { en: "— empty —", ru: "— пусто —" }
+  pol_slot_military:   { en: Military, ru: Военный }
+  pol_slot_economic:   { en: Economic, ru: Экономический }
+  pol_slot_diplomatic: { en: Diplomatic, ru: Дипломатический }
+  pol_slot_wildcard:   { en: Wildcard, ru: Универсальный }
+  pedia_card:        { en: "Policy card: %s (%s)", ru: "Карточка политики: %s (%s)" }
+  pedia_needs_quarry: { en: "from %s a deep quarry is needed", ru: "с глубины «%s» нужен карьер" }
+  eff_policy_slot:   { en: "%+d policy slot: %s", ru: "%+d слот политики: %s" }
+  eff_missionary_strength_pct: { en: "%+d%% missionary strength", ru: "%+d%% к силе проповедников" }
+  eff_spread_radius: { en: "%+d religion spread radius", ru: "%+d к радиусу распространения религии" }
+  eff_religious_charges: { en: "%+d uses for religious units", ru: "%+d применений религиозным юнитам" }
+  pedia_f_faith_cost: { en: "Faith cost", ru: "Цена в вере" }
+  pedia_f_charges:   { en: "Uses", ru: "Применений" }
+  pedia_f_religious_strength: { en: "Religious pressure", ru: "Религиозное давление" }
+  pedia_f_airlift:   { en: "Airlift between cities", ru: "Перелёты между городами" }
+  pedia_f_resource_stock: { en: "Doubles strategic deposits", ru: "Удваивает стратегические залежи" }
+  pedia_f_deep_extraction: { en: "Extracts deep deposits", ru: "Добывает глубокие залежи" }
+  pedia_ab_spread_religion: { en: "Spreads its religion to a city it stands in or next to", ru: "Распространяет свою религию в город, в котором или рядом с которым стоит" }
+  pedia_ab_remove_heresy: { en: "Removes other religions from your city; guards it while it stays", ru: "Изгоняет чужие религии из вашего города и охраняет его, пока стоит там" }
+  pedia_ab_evangelize: { en: "Opens the next dogma slot of your religion", ru: "Открывает следующий слот догмата вашей религии" }
+  gov_slots:         { en: "policy slots: %s", ru: "слоты политик: %s" }
+  # Network games (play by email, direct play)
+  menu_multiplayer:  { en: Multiplayer, ru: Мультиплеер }
+  mp_title:          { en: Multiplayer, ru: Мультиплеер }
+  mp_your_name:      { en: "Your name:", ru: "Ваше имя:" }
+  mp_email_title:    { en: Play by email, ru: Игра по почте }
+  mp_email_hint:     { en: "Every finished turn is a small file sent to all players in one mail thread. Turns go in the order of the addresses.", ru: "Каждый сделанный ход — небольшой файл, который уходит всем игрокам в одну почтовую ветку. Ходят по порядку адресов." }
+  mp_email_new:      { en: New email game, ru: Новая игра по почте }
+  mp_game_name:      { en: "Game name", ru: "Название игры" }
+  mp_default_game_name: { en: "%s's game", ru: "Игра: %s" }
+  mp_emails:         { en: "Players' emails (comma separated, in turn order)", ru: "Почта игроков (через запятую, в порядке ходов)" }
+  mp_emails_hint:    { en: "Enter at least two addresses, yours among them.", ru: "Введите хотя бы два адреса, включая свой." }
+  mp_my_email:       { en: "Your address", ru: "Ваш адрес" }
+  mp_turn_limit:     { en: "Time for a turn", ru: "Время на ход" }
+  mp_turn_order:     { en: "Turn order: %s", ru: "Очерёдность: %s" }
+  mp_need_two:       { en: "A network game needs at least two players' addresses.", ru: "Для сетевой игры нужны адреса хотя бы двух игроков." }
+  mp_next_map:       { en: "Next: map and civilization", ru: "Далее: карта и цивилизация" }
+  mp_minutes:        { en: "%d min", ru: "%d мин" }
+  mp_hours:          { en: "%d h", ru: "%d ч" }
+  mp_days:           { en: "%d days", ru: "%d дн." }
+  mp_who_are_you:    { en: "A new game. Which player are you?", ru: "Новая игра. Кто из игроков вы?" }
+  mp_direct_title:   { en: Direct play by link, ru: Прямая игра по ссылке }
+  mp_direct_hint:    { en: "The host opens a room and shares one link with everybody; the computers then connect directly (WebRTC). In a local network no server is needed.", ru: "Хост открывает комнату и даёт всем одну ссылку, после чего компьютеры соединяются напрямую (WebRTC). В локальной сети сервер не нужен." }
+  mp_host_online:    { en: Host by link (Internet), ru: Создать по ссылке (интернет) }
+  mp_host_lan:       { en: Host in local network, ru: Создать в локальной сети }
+  mp_join:           { en: Join, ru: Подключиться }
+  mp_no_webrtc:      { en: "WebRTC is not installed: run `make webrtc` (LAN and email play work without it).", ru: "WebRTC не установлен: выполните `make webrtc` (игра в локальной сети и по почте работает и без него)." }
+  mp_signaling:      { en: "Signaling server", ru: "Сигнальный сервер" }
+  mp_open_room:      { en: Open room, ru: Открыть комнату }
+  mp_connecting:     { en: Connecting..., ru: Соединение... }
+  mp_share_link:     { en: "Send this link to the players (it is copied):", ru: "Отправьте эту ссылку игрокам (она скопирована):" }
+  mp_players:        { en: "Players: %d", ru: "Игроков: %d" }
+  mp_waiting_host:   { en: "%s: waiting for the host to start", ru: "%s: ждём, пока хост начнёт игру" }
+  mp_bad_link:       { en: "This is not a game link.", ru: "Это не ссылка на игру." }
+  net_notice:        { en: "%s", ru: "%s" }
+  net_your_turn:     { en: Your turn, ru: Ваш ход }
+  net_your_turn_now: { en: "Your turn!", ru: "Ваш ход!" }
+  net_waiting_for:   { en: "%s moves", ru: "Ходит %s" }
+  net_game_over:     { en: Game over, ru: Игра окончена }
+  net_time_left:     { en: "%s left", ru: "осталось %s" }
+  net_time_days:     { en: "%d d %d h", ru: "%d д %d ч" }
+  net_time_up:       { en: "Time is up: the turn ends.", ru: "Время вышло: ход завершён." }
+  net_no_limit:      { en: No limit, ru: Без ограничения }
+  net_turn_word:     { en: turn, ru: ход }
+  net_online:        { en: Online, ru: В сети }
+  net_offline:       { en: offline, ru: не в сети }
+  net_open_turn:     { en: Open turn file, ru: Открыть файл хода }
+  net_paste_turn:    { en: Paste turn from mail, ru: Вставить ход из письма }
+  net_resend:        { en: Send my turn again, ru: Отправить ход ещё раз }
+  net_skip_turn:     { en: "Skip %s's turn (time is up)", ru: "Пропустить ход: %s (время вышло)" }
+  net_replay_mismatch: { en: "The turn of %s did not replay the same here; the sender's state is used.", ru: "Ход игрока %s не повторился здесь так же; взято состояние отправителя." }
+  net_send_title:    { en: Send the turn, ru: Отправьте ход }
+  net_send_info:     { en: "Send the turn to everyone in the game's mail thread: %s. The turn file: %s. Its text is also copied: paste it into the mail if attaching is inconvenient.", ru: "Отправьте ход всем в почтовую ветку игры: %s. Файл хода: %s. Текст хода тоже скопирован: его можно вставить в письмо вместо вложения." }
+  net_send_subject:  { en: "Subject (keeps the thread): %s", ru: "Тема (держит ветку): %s" }
+  net_open_mail:     { en: Open mail, ru: Открыть почту }
+  net_copy_text:     { en: Copy, ru: Копировать }
+  net_show_file:     { en: Show file, ru: Показать файл }
+  net_mail_body:     { en: "Dictators, game \"%s\", turn %d. Now moves: %s (until %s).\nTo play: Dictators > Multiplayer > Open turn file (the attachment) or Paste turn from mail (copy this whole mail).", ru: "Dictators, игра «%s», ход %d. Теперь ходит: %s (до %s).\nКак играть: Dictators > Мультиплеер > Открыть файл хода (вложение) или Вставить ход из письма (скопируйте всё письмо)." }
+  net_mail_attach:   { en: "Attach the file %s to this mail.", ru: "Приложите к письму файл %s." }
+  net_err_damaged:   { en: "This is not a turn of Dictators, or it is damaged.", ru: "Это не ход Dictators, или он повреждён." }
+  net_err_other_game: { en: "This turn belongs to another game.", ru: "Этот ход из другой игры." }
+  net_err_bad_key:   { en: "The turn is signed by someone else, not by this player: refused.", ru: "Ход подписан не этим игроком: отклонён." }
+  net_err_bad_signature: { en: "The turn's signature does not match: it was changed after sending.", ru: "Подпись хода не сходится: его изменили после отправки." }
+  net_err_old:       { en: "This turn is older than the game here.", ru: "Этот ход старше, чем игра здесь." }
+  net_err_duplicate: { en: "This turn is already here.", ru: "Этот ход уже получен." }
+  net_err_fork:      { en: "This turn was made from another game state (someone played an old turn).", ru: "Ход сделан из другого состояния игры (кто-то сыграл старый ход)." }
+  net_err_not_their_turn: { en: "The sender moved out of turn: refused.", ru: "Отправитель сходил не в свою очередь: отклонено." }
+  net_err_too_early: { en: "The turn was skipped before its time ran out: refused.", ru: "Ход пропустили до истечения времени: отклонено." }
+  net_err_illegal_command: { en: "The turn contains orders that are not allowed: refused.", ru: "В ходе есть недопустимые приказы: отклонён." }
+  net_err_no_turn_in_clipboard: { en: "No turn in the clipboard: copy the whole mail first.", ru: "В буфере нет хода: сначала скопируйте письмо целиком." }
+  net_err_started:   { en: "This game has started without you.", ru: "Эта игра уже началась без вас." }
+  net_err_no_webrtc: { en: "WebRTC is not installed (make webrtc).", ru: "WebRTC не установлен (make webrtc)." }
+  net_err_no_server: { en: "The signaling server does not answer.", ru: "Сигнальный сервер не отвечает." }
+  net_err_no_room:   { en: "There is no such room (the host has left?).", ru: "Такой комнаты нет (хост вышел?)." }
+  net_err_room_full: { en: "The room is full.", ru: "Комната заполнена." }
+  net_err_room_taken: { en: "Room code collision, try again.", ru: "Совпал код комнаты, попробуйте ещё раз." }
+  net_err_closed:    { en: "The host closed the room.", ru: "Хост закрыл комнату." }
+  net_err_lost:      { en: "The connection to the host is lost.", ru: "Соединение с хостом потеряно." }
+  net_err_bind:      { en: "Cannot open the network port (is another game running?).", ru: "Не удалось открыть сетевой порт (запущена другая игра?)." }
+  net_done:          { en: Done, ru: Готово }

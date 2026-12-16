@@ -1,0 +1,8 @@
+# buildings: LNG Terminal
+order: 173
+name: {en: LNG Terminal, ru: Терминал СПГ}
+district: harbor
+cost: 140
+upkeep: 3
+requires_tech: offshore_engineering
+pipeline_terminal: gas           # liquefies or receives gas shipped by LNG carriers

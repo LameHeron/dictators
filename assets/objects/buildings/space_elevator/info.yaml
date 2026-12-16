@@ -1,0 +1,14 @@
+# buildings: Space Elevator
+order: 395
+name: {en: "Space Elevator", ru: "Космический лифт"}
+district: city_center
+cost: 1400
+upkeep: 0
+wonder: true
+tile: {near_district: spaceport, zones: [tropical]}   # where the wonder stands (own tile)
+sprite_kind: tower
+tourism: 4
+requires_tech: nanotechnology
+requires_resource: [microchips]
+effects:
+- {kind: production_pct, target: building, value: 25, scope: player}

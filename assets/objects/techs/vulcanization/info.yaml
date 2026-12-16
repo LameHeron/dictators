@@ -1,0 +1,6 @@
+# techs: Vulcanization
+order: 425
+name: {en: Vulcanization, ru: Вулканизация}
+era: industrial
+cost: 520
+requires: [chemistry, industrialization]

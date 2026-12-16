@@ -1,0 +1,6 @@
+# beliefs: Pilgrimage
+order: 30
+name: {en: Pilgrimage, ru: Паломничество}
+kind: founder
+effects:
+- {kind: yield_per_follower, yield: faith, value: 1}

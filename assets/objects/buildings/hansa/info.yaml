@@ -1,0 +1,12 @@
+# buildings: Hansa
+order: 607
+name: {en: Hansa, ru: Ганза}
+district: industrial
+cost: 80
+upkeep: 1
+requires_tech: banking
+unique_to: germans
+specialists: {engineer: 1}
+effects:
+- {kind: yield_pct, yield: shields, value: 20}
+- {kind: yield_flat, yield: gold, value: 2}

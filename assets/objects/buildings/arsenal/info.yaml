@@ -1,0 +1,10 @@
+# buildings: Arsenal
+order: 72
+name: {en: Arsenal, ru: Арсенал}
+district: encampment
+cost: 80
+upkeep: 1
+requires_tech: gunpowder
+requires_building: barracks
+effects:
+- {kind: production_pct, target: unit, value: 25}

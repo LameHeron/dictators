@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "rules.schema.json",
+  "title": "Global rules",
+  "type": "object",
+  "required": [
+    "rules"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "rules": {
+      "type": "object",
+      "required": [
+        "calendar",
+        "movement",
+        "vision",
+        "city",
+        "economy",
+        "combat",
+        "science",
+        "culture",
+        "religion",
+        "government",
+        "score",
+        "ai"
+      ],
+      "properties": {
+        "calendar": {
+          "type": "object",
+          "required": [
+            "start_year",
+            "max_turns",
+            "steps"
+          ],
+          "properties": {
+            "start_year": {
+              "type": "integer"
+            },
+            "max_turns": {
+              "type": "integer"
+            },
+            "steps": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": [
+                  "until_turn",
+                  "years"
+                ],
+                "properties": {
+                  "until_turn": {
+                    "type": "integer"
+                  },
+                  "years": {
+                    "type": "integer"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "vision": {
+          "type": "object",
+          "properties": {
+            "elevated_terrain": {
+              "$ref": "common.schema.json#/$defs/idList"
+            }
+          }
+        },
+        "government": {
+          "type": "object",
+          "required": [
+            "start",
+            "anarchy",
+            "anarchy_turns"
+          ],
+          "properties": {
+            "start": {
+              "$ref": "common.schema.json#/$defs/id"
+            },
+            "anarchy": {
+              "$ref": "common.schema.json#/$defs/id"
+            },
+            "anarchy_turns": {
+              "type": "integer"
+            }
+          }
+        }
+      },
+      "additionalProperties": {
+        "type": "object"
+      }
+    }
+  }
+}

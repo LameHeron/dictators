@@ -1,0 +1,17 @@
+# improvements: Stone road
+order: 11
+name: {en: Stone road, ru: Каменная дорога}
+layer: road
+key: R
+build_turns: 3
+requires_tech: construction
+upgrades_from: road
+move_cost: 3                     # twelfths of a move point
+terrain: [grassland, plains, desert, oasis, tundra, forest, jungle, swamp, hills, mountains, arctic, steppe, taiga, palm_grove, canyon, volcano]
+bonus:
+  grassland: {trade: 1}
+  plains: {trade: 1}
+  steppe: {trade: 1}
+  desert: {trade: 1}
+  hills: {trade: 1}
+color: '#9a9488'

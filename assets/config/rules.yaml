@@ -1,0 +1,452 @@
+# Global game rules. Every balance number used by the engine lives here or in the
+# other data files; code only contains formulas.
+rules:
+  calendar:
+    start_year: -4000
+    max_turns: 500               # at standard speed; game speeds scale it
+    # Years per turn until the given turn (inclusive), Civ 1 style slowdown:
+    # -1040 at turn 75, 460 at 135, 1435 at 200, 1785 at 270, 1955 at 355, 2100 at 500.
+    steps:
+      - { until_turn: 75, years: 40 }
+      - { until_turn: 135, years: 25 }
+      - { until_turn: 200, years: 15 }
+      - { until_turn: 270, years: 5 }
+      - { until_turn: 355, years: 2 }
+      - { until_turn: 9999, years: 1 }
+
+  # Game speed (new game setting): pct stretches the calendar (more turns per
+  # year) and scales science, culture and production costs alike.
+  speeds:
+    default: standard
+    list:
+      - { id: quick, pct: 67 }
+      - { id: standard, pct: 100 }
+      - { id: epic, pct: 150 }
+      - { id: marathon, pct: 300 }
+
+  # Difficulty (new game setting). ai_bonus_pct: AI shields, science, gold and
+  # culture in percent; human_content: extra content citizens in human cities.
+  difficulty:
+    default: prince
+    list:
+      - { id: settler, ai_bonus_pct: 70, human_content: 2 }
+      - { id: chieftain, ai_bonus_pct: 85, human_content: 1 }
+      - { id: warlord, ai_bonus_pct: 100, human_content: 1 }
+      - { id: prince, ai_bonus_pct: 100, human_content: 0 }
+      - { id: king, ai_bonus_pct: 115, human_content: 0 }
+      - { id: emperor, ai_bonus_pct: 130, human_content: -1 }
+      - { id: deity, ai_bonus_pct: 150, human_content: -1 }
+
+  units:
+    upgrade_gold_per_shield: 2   # gold per shield of cost difference to upgrade a unit
+    upgrade_min_gold: 20
+    sam_pct: 50                  # chance a SAM shoots down an aircraft or missile striking next to it
+    capture:                     # a land military unit at war takes unguarded civilians it steps on
+      enabled: true
+      abilities: [found_city, build_improvements]   # units with any of these can be captured
+      convert:                   # captured unit -> what the captor gets (default: the same unit)
+        settlers: [scout, workers]
+
+  # Climate: tile temperature (deg C) and humidity (0..100), see core/climate.gd.
+  climate:
+    equator_temp: 30             # at the equator, sea level
+    pole_temp: -30
+    per_elevation: -6            # per relief level (terrain elevation)
+    coast_pull_pct: 20           # coasts drift this share toward coast_temp
+    coast_temp: 12
+    warm_current: 4              # land with open sea to the west, mid latitudes
+    noise: 2                     # +- random deg C
+    # Zones by temperature (first whose below is above the tile's temperature).
+    zones:
+      - { id: polar, below: -10, growth_box_pct: 150 }
+      - { id: subarctic, below: 2, growth_box_pct: 120 }
+      - { id: temperate, below: 15 }
+      - { id: subtropical, below: 22 }
+      - { id: tropical, below: 999, disease_size: 8, disease_unhappy: 1, disease_cured_by: medicine }
+
+  # The living map (core/living_map.gd, core/volcanoes.gd): soils, fertility,
+  # terrain drifting with the climate, local heat from people, forests,
+  # fires, terraforming and volcanoes.
+  living_map:
+    fertility:
+      bonus_from: 75             # +1 food on food tiles at or above
+      penalty_below: 20          # -1 food on food tiles below
+      start_spread: 10           # +- around the soil's level at the start
+      farm_depletion: 0.15       # a worked irrigated tile loses this per turn...
+      rotation_tech: crop_rotation  # ...half of it with crop rotation
+      fertilizer_tech: chemistry    # fertilizers: worked farms gain instead
+      fertilizer_gain: 0.1
+      recovery: 0.05             # unworked land drifts back to its soil level
+      mine_pollution: 0.05       # a mine spoils its own tile
+      industry_pollution: 0.1    # an industrial zone (after industrial_tech) spoils tiles around it
+      ash_gain: 12               # fertility from volcanic ash
+    transitions:
+      threshold: 100             # transition pressure that changes the terrain one step
+      margin_temp: 1.5           # the climate must leave the envelope by more than this...
+      margin_humidity: 4         # ...or this before pressure builds
+      per_degree: 1.0            # pressure per turn per deg C outside
+      per_humidity: 0.5          # pressure per turn per humidity point outside
+      water_boost: 4             # recently watered tiles change this many times faster
+      water_turns: 20            # how long "new water" speeds things up
+      decay: 5                   # pressure lost per turn while the climate fits
+    water:                       # humidity from new water (canal, dam, irrigation x0.3)
+      own: 30
+      near: 15                   # radius 1
+      far: 6                     # radius 2
+    forests:
+      massif_size: 6             # connected forest tiles for a massif
+      massif_pct: 150            # a massif cools and moistens this much more
+      massif_rain: 5             # extra humidity a massif gives its neighbors
+      clear_to: {forest: plains, jungle: grassland, taiga: tundra, palm_grove: grassland}
+      clear_shields: 20          # shields the nearest own city gets from felling
+      clear_humidity: -8         # the tile dries out (and -3 around)
+      sapling_turns: 12
+      fire_pct: 1.0              # chance per turn of a forest tile in drought
+      fire_spread_pct: 30
+      regrow_turns: 25
+      drought_humidity: 6        # drought: humidity this close to the envelope's lower edge...
+      drought_heat: 2            # ...or temperature this close to its upper edge
+    heat:                        # local heat from people (deg C), weaker by half per ring
+      per_citizen: 0.1
+      industrial_tech: industrialization   # doubles city heat and switches on industry
+      city_radius_from: 8        # cities this big heat 2 rings, smaller ones 1
+      industry: 1.5              # industrial zone, radius 2
+      buildings: {factory: 1.0, coal_power_plant: 2.0, oil_power_plant: 1.5, steel_mill: 1.0}  # buildings that heat their city, radius 2
+      mine: 0.5                  # radius 1
+      farm: 0.2                  # own tile
+      cleared: 0.5               # felled forest, own tile
+      clean_tech: renewable_energy   # halves heat from industry
+      emission_per_heat: 1.0     # global emissions per deg C of industrial and farm heat per turn
+      forest_absorb: 0.02        # emissions absorbed per forest tile per turn
+      warming_per_emission: 0.0004   # global deg C per unit of accumulated emissions
+    volcanoes:
+      weak_pct: 75               # share of eruptions that are weak
+      strong_bonus_per_power: 10 # power 1..3 adds this to the strong share
+      warn_turns: 2              # strong eruptions rumble this long first
+      warn_tech: seismology      # shows the forecast
+      lava_cells: [1, 4]
+      lava_turns: 5              # lava cools into a lava field
+      field_turns: 40            # a lava field weathers into fertile land
+      ash_turns: 3               # + power
+      ash_radius: 2              # + power, downwind
+      ship_loss_pct: 30          # ships next to an erupting sea volcano
+      island_pct: 50             # a strong sea eruption in shallow water builds land
+      city_loss: 1               # citizens a city loses to lava next to it
+      per_1000_sea: 3            # underwater volcanoes the generator places per 1000 sea tiles
+      freq: [1, 4]               # chance per turn of any eruption, percent (generator)
+      power: [1, 3]
+
+  trade:                         # core/trade.gd
+    base_routes: 1               # trade routes a player may run...
+    route_buildings: [marketplace]   # ...+1 per city with one of these
+    route_districts: [harbor, commercial]  # ...+1 per city with one of these
+    max_distance: 24
+    base_gold: 2                 # home city: base + distance / distance_per_gold + destination size / 3
+    distance_per_gold: 4
+    foreign_pct: 150             # routes to other civilizations pay more
+    sea_pct: 125
+    road: road                   # land routes lay this road along the way
+    luxuries_per_content: 1      # each kind of luxury: +1 content citizen in every city...
+    luxury_content_max: 4        # ...at most this many
+
+  industry:                      # core/industry.gd: manufactured resources (silicon wafers, microchips)
+    output: 1                    # units a producing building makes per turn while it has its inputs...
+    powered_output: 2            # ...or this many in a city with enough energy
+
+  megaprojects:                  # core/megaprojects.gd: grand architectural projects, demolishing buildings
+    science_buildings: 2         # a science city has at least this many buildings in its campus...
+    culture_buildings: 2         # ...a culture city this many in its theater district
+    per_city: 2                  # most megaprojects one city may hold
+    demolish_refund_pct: 20      # gold back for a demolished building, percent of its cost
+    demolish_support: 10         # state support a city loses when its megaproject is torn down
+    ai_min_gold: 150             # the AI starts a megaproject only with this much gold in the treasury
+
+  pipelines:                     # core/pipelines.gd: oil and gas pipelines, terminals, supply contracts
+    units_per_source: 1          # units a turn from each deposit with a pipe of its kind
+    max_units_per_city: 4        # a city uses at most this many units of each kind
+    oil_shields: 2               # production per unit of oil a city receives
+    gas_power: 2                 # energy per unit of gas a city receives
+    base_price: {oil: 6, natural_gas: 5}   # market price, gold per unit per turn
+    need_pct: 150                # a buyer without own deposits values a unit this much more
+    attitude_per_gold: 10        # each 10 attitude moves the price an AI accepts by 1 gold
+    ai_sell_min_pct: 90          # an AI sells for at least this share of the market price
+    deal_attitude: 5             # each active contract warms relations...
+    deal_attitude_max: 10        # ...up to this much
+    deal_memory: 5
+    cut_memory_seller: 25        # the buyer remembers a cut supply (attitude -25)...
+    cut_memory_buyer: 10         # ...the seller a refused one
+    cut_memory_turns: 30
+    cancel_memory: 10
+    sabotage_exposed_pct: 60     # chance the victims learn who blew a pipeline up in peace
+    sabotage_exposed_submerged_pct: 25
+    sabotage_memory: 35
+    sabotage_memory_turns: 50
+    ai_cut_below: -40            # an AI seller cuts the supply below this attitude
+    ai_renegotiate_pct: 20
+    ai_raise_below_pct: 80       # an AI seller asks for the market price when paid below 80% of it
+    ai_lower_above_pct: 130      # an AI buyer asks for the market price when paying above 130% of it
+    ai_offer_pct: 25             # chance a turn that an AI offers spare oil or gas to a neighbour
+    ai_offer_units: 2
+    ai_offer_pct_price: 110
+    ai_path_radius: 8            # how far AI pipe crews lay a pipe from a deposit to a city
+    ai_export_attitude: 10       # an AI lays export pipes to neighbours it likes at least this much
+
+  diplomacy:                     # core/diplomacy.gd
+    treaty_turns: 30             # open borders and resource deals last this long
+    war_attitude: -40
+    war_memory: 30               # a declared war is remembered (attitude -30)...
+    memory_turns: 50             # ...for this many turns
+    deal_memory: 5               # each deal warms relations a little
+    border_max: 15               # shared borders cost up to this much attitude
+    tech_value_pct: 80           # a tech is worth this share of its cost to the receiver...
+    tech_cost_pct: 50            # ...and costs the giver this share
+    luxury_value: 60
+    strategic_value: 90
+    manufactured_value: 140      # silicon wafers, microchips (core/industry.gd)
+    alliance_attitude: 35        # attitude needed for an alliance
+    refuse_below: -50            # no deals at all below this attitude
+    attitude_weight: 2           # gold per point of attitude when weighing a deal
+    ai_deal_pct: 25              # chance per turn and known civilization that an AI tries a deal
+
+  great_people:                  # core/great_people.gd
+    base_cost: 100               # points for the first great person of a type...
+    cost_growth_pct: 60          # ...each next one of that type costs this much more
+    specialist_points: 2         # per specialist of the matching kind per turn
+    district_points: 1           # per district of the matching kind per turn
+    combat_points: 4             # general points for each won battle
+    sources:                     # type -> specialist and district that feed it
+      scientist: {specialist: scientist, district: campus}
+      engineer: {specialist: engineer, district: industrial}
+      general: {district: encampment}
+      prophet: {specialist: priest, district: holy_site}
+      artist: {specialist: artist, district: theater}
+    units: {scientist: great_scientist, engineer: great_engineer, general: great_general, prophet: great_prophet, artist: great_artist}
+    science_pct: 60              # a breakthrough: this share of the current research cost (at least science_min)
+    science_min: 150
+    hurry_shields: 250           # an engineer adds this many shields (scaled by era)
+    work_culture: 150            # a great work: culture (scaled by era) and support
+    work_support: 15
+    general_pct: 25              # combat bonus next to a great general
+
+  nuclear:
+    radius: 1                    # tiles around the target that are hit
+    fallout_turns: 20            # poisoned land yields nothing this long
+    emissions: 300               # added to global emissions
+    attitude: 40                 # every other civilization's attitude drops this much...
+    memory_turns: 100            # ...for this long
+
+  tourism:                       # core/tourism.gd
+    natural_wonder: 3            # per natural wonder on your land
+    great_work: 2                # per great work
+    open_borders_pct: 10         # +10% per civilization with open borders
+    tech_pct: {the_internet: 50, radio: 20}
+
+  congress:                      # core/congress.gd
+    era: atomic                  # founded when this many civilizations reach this era
+    founders: 2
+    every: 20                    # turns between sessions (game speed scales)
+    duration: 30                 # turns a passed resolution stays in force
+    resolutions:
+      - { id: ban_nukes }
+      - { id: climate_accord, effects: [{kind: yield_pct, yield: shields, value: -5}] }
+      - { id: world_games, effects: [{kind: yield_pct, yield: culture, value: 10}] }
+      - { id: arms_limitation, effects: [{kind: production_pct, target: unit, value: -20}] }
+      - { id: free_trade, effects: [{kind: yield_pct, yield: gold, value: 10}] }
+      - { id: science_cooperation, effects: [{kind: yield_pct, yield: science, value: 10}] }
+
+  climate_change:                # core/climate_change.gd
+    sea_steps: [1.0, 2.0, 3.0]   # global warming (deg C) at which the sea rises a step
+    flood_pct: 35                # chance for each unguarded low coastal tile per step
+
+  victory:                       # core/victory.gd
+    min_turn: 150                # culture, religion and diplomacy only count from here
+    diplomatic_points: 10        # World Congress points for a diplomatic victory
+    culture_ratio_pct: 100       # culture: your total tourism reaches this share of every rival's total culture
+    culture_era: atomic          # ...from this era on
+
+  movement:
+    river_defense_pct: 25        # defense bonus for units standing on a river
+    stream_max_size: 2           # river cells this small (near the source) are streams: no fording
+    ford_cost: 1                 # extra move points to step into a river cell across it without a bridge
+
+  vision:
+    unit_radius: 1
+    elevated_radius: 2           # units on hills/mountains see further
+    elevated_terrain: [hills, mountains]
+    city_radius: 2
+
+  watch:                         # signal fires and watchtowers (see core/watch.gd)
+    elevated_bonus: 1            # extra vision of a post on elevated terrain
+    alert_defense_pct: 25        # units in a city warned by the posts defend better until the next turn
+    ai_spacing: 4                # AI workers keep their posts this far apart
+
+  city:
+    min_distance: 3              # hex distance between city centers
+    work_radius: 3               # max distance of worked tiles and districts
+    base_housing: 6              # max population without housing buildings
+    food_per_citizen: 2
+    food_box_base: 15            # food to grow = base + per_size * size
+    food_box_per_size: 8
+    shrink_on_starvation: true
+    center_min_yields: { food: 1, shields: 1, trade: 1 }
+    content_base: 4              # content citizens per city before unhappiness
+    empire_size_step: 8          # one less content citizen every N cities
+    luxury_per_content: 2
+    border_thresholds: [0, 15, 45, 100, 200]   # culture needed for radius 1..5
+    max_border_radius: 4
+    capture_shrinks_city: true
+    buy_cost_per_shield: 2
+    buy_cost_empty_multiplier: 2 # buying from zero progress costs double
+
+  economy:
+    corruption_distance: 12      # full corruption at this distance from the capital
+    rate_step: 10                # tax/science/luxury slider step, percent
+    default_science_rate: 50
+    default_luxury_rate: 0
+    settlers_food_upkeep: 1
+
+  combat:
+    veteran_bonus_pct: 50
+    fortified_bonus_pct: 50
+    city_defense_bonus_pct: 0    # walls add their own bonus via effects
+    veteran_chance_pct: 50
+    kill_stack_outside_city: true
+
+  science:
+    cost_multiplier_pct: 100
+    diffusion_pct: 10            # a tech is 10% cheaper for each known civilization that has it...
+    diffusion_max_pct: 30        # ...at most this much
+    # Later eras cost more so a standard game reaches them near their years.
+    era_cost_pct: {ancient: 100, classical: 100, medieval: 125, renaissance: 155, industrial: 185, modern: 205, atomic: 215, information: 220, future: 225}
+
+  culture:
+    cost_multiplier_pct: 100
+
+  resources:
+    max_depth: 3                 # 0 surface, 1 shallow (workers), 2 deep, 3 very deep (geologists)
+    survey_turns: 1              # turns a survey takes
+    depletion_per_turn: 1        # amount used each turn a citizen works the tile
+    # New game settings. abundance multiplies deposit amounts (percent);
+    # concealment multiplies the chance of each depth (percent per depth).
+    abundance: {scarce: 50, normal: 100, rich: 200}
+    concealment:
+      shallow: [200, 100, 50, 25]
+      normal: [100, 100, 100, 100]
+      deep: [50, 100, 200, 300]
+
+  support:                       # state support (loyalty) of cities, 0..100
+    radius: 8                    # cities within this distance influence each other
+    step: 5                      # max change per turn toward the target
+    start: 60                    # support of a newly founded city
+    captured: 20                 # support of a captured or defected city
+    culture_weight: 1.0          # influence per point of culture per turn
+    religion_weight: 4.0         # influence of a city's religion
+    war_multiplier: 1.5          # foreign influence while at war
+    disorder_emission: 0.25      # a city in disorder radiates this share of its influence
+    happiness_per_citizen: 4     # (happy - unhappy) * this
+    disorder_penalty: 20
+    neighbor_disorder_penalty: 5
+    religion_match: 10           # city follows the state religion
+    religion_mismatch: 10        # city follows another religion
+    capital_bonus: 15
+    capital_min: 30              # the capital never drops below this
+    garrison_per_unit: 3
+    garrison_max: 10
+    wavering_below: 60           # -wavering_pct to shields, science and gold
+    wavering_pct: 10
+    unrest_below: 30             # -unrest_pct and no growth
+    unrest_pct: 25
+    revolt_below: 10
+    revolt_turns: 5              # turns below revolt_below before the city defects
+    loyal_from: 80               # +1 culture at or above
+    garrison_hold_turns: 10      # a captured city with a garrison cannot defect for this long
+
+  religion:
+    found_cost: 40               # faith needed to found a religion
+    spread_radius: 6
+    base_pressure: 1
+    holy_city_pressure: 3
+    convert_threshold: 20
+    faith_buy_per_shield: 2      # faith can buy buildings (not wonders or projects)
+    # Dogma slots of a religion in the order they open (core/religion.gd). The
+    # first `open_at_founding` open with the religion; each later one needs that
+    # many following cities and costs faith (a prophet opens one for free).
+    # A belief taken by one religion is gone for every other.
+    dogma_slots: [founder, follower, worship, enhancer, follower, enhancer]
+    open_at_founding: 2
+    slot_unlock:
+      - { followers: 2, faith: 60 }
+      - { followers: 4, faith: 120 }
+      - { followers: 6, faith: 200 }
+      - { followers: 9, faith: 300 }
+    spread_adjacent: true        # missionaries act on a city they stand in or next to
+    inquisitor_shield_pct: 50    # foreign pressure on a city guarded by an inquisitor
+    ai_missionaries: 2           # religious units an AI keeps at most
+    ai_faith_reserve: 40
+
+  # Policy cards (core/policies.gd): every civic unlocks a card; a government has
+  # slots by kind (governments policy_slots, plus civics with policy_slot effects).
+  # Wildcard slots take any card. Changing cards is free right after a civic is
+  # adopted or the government changes; otherwise each card put in costs gold.
+  policies:
+    kinds: [military, economic, diplomatic, wildcard]
+    swap_gold: 30
+    swap_gold_per_era: 15
+
+  # Taxation level (core/taxes.gd): how hard the treasury squeezes the people,
+  # on top of the science / luxury / tax split. gold_pct changes all gold,
+  # content and support apply in every city. max_level by government.
+  taxes:
+    default: normal
+    levels:
+      - { id: minimal,  gold_pct: -50, content: 1,  support: 5 }
+      - { id: low,      gold_pct: -20, content: 0,  support: 2 }
+      - { id: normal,   gold_pct: 0,   content: 0,  support: 0 }
+      - { id: high,     gold_pct: 30,  content: -1, support: -5 }
+      - { id: extortionate, gold_pct: 70, content: -2, support: -12 }
+
+  government:
+    anarchy_turns: 2
+    start: despotism
+    anarchy: anarchy
+
+  score:
+    per_citizen: 1
+    per_tech: 2
+    per_wonder: 5
+    per_civic: 1
+    culture_divisor: 50
+
+  tile_loyalty:
+    min_population: 2            # people a tile needs before it can go over or revolt
+    worked_population: 1         # a worked tile
+    improved_population: 1       # + a farm or mine on it
+    district_population: 2       # a district, + its specialists
+    city_weight: 0.25            # share of the city's support in a tile's target
+    neighbor_weight: 0.25        # pull toward the loyalty of populated neighbors
+    step: 10                     # most a tile's loyalty moves per round
+    flip_below: 40               # below this a border tile may go over to its enemy (war only)
+    flip_pct_per_point: 0.2      # chance per round per point below flip_below
+    flip_max_pct: 6
+    garrison_divisor: 3          # an own military unit on or next to the tile divides the chance
+    after_flip: 60               # loyalty of a tile that just changed hands
+
+  revolts:
+    loyalty_below: 15            # a populated tile below this loyalty...
+    city_below: 30               # ...in a city below this support may revolt
+    peace_pct: 3                 # chance per round while the owner is at peace
+    war_pct: 6                   # chance per round while the owner is at war
+    militia_pct: 50              # in a war with the country the tile is loyal to: its militia instead of bandits
+    loyalty_reset: 20            # a revolt lets off steam: loyalty rises by this
+    bandit_turns: 15             # bands scatter after this many turns
+    sack_gold_pct: 25            # gold an undefended city loses when sacked
+    bounty: 25                   # gold for destroying a bandit unit
+
+  ai:
+    defenders_per_city: 2
+    support_alarm: 40            # below this state support the AI garrisons, builds temples, raises luxury
+    max_settlers: 2
+    explore_units: 1
+    quarry_min_depth: 2          # AI workers dig deep quarries on known deep deposits
+    war_chance_pct: 3            # per turn, when stronger than a met neighbor
+    peace_after_turns: 15

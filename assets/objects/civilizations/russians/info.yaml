@@ -1,0 +1,13 @@
+# civilizations: Russians
+order: 40
+name: {en: Russians, ru: Русские}
+leader: {en: Ivan, ru: Иван}
+color: '#ff4a4a'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [pottery]
+city_names: [Moskva, Novgorod, Kiev, Vladimir, Suzdal, Pskov, Tver, Ryazan, Smolensk, Yaroslavl, Kazan, Tula]
+ability:
+  name: {en: 'Mother Russia', ru: 'Матушка-Россия'}
+  description: {en: 'Tundra and taiga tiles +1 production.', ru: 'Клетки тундры и тайги +1 производство.'}
+  effects:
+  - {kind: tile_yield, terrain: [tundra, taiga], yield: shields, value: 1}

@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "units.schema.json",
+  "title": "Units: one object (assets/objects/units/<id>/info.yaml)",
+  "description": "The object id is the folder name.",
+  "type": "object",
+  "required": [
+    "name",
+    "glyph",
+    "domain",
+    "cost",
+    "attack",
+    "defense",
+    "moves"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "order": {
+      "type": "integer",
+      "description": "Sort key within the type (lower first)"
+    },
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "glyph": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2
+    },
+    "domain": {
+      "enum": [
+        "air",
+        "land",
+        "sea"
+      ]
+    },
+    "cost": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "attack": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "defense": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "moves": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "cargo": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "pop_cost": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "abilities": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "amphibious",
+          "anti_air",
+          "build_improvements",
+          "carrier",
+          "found_city",
+          "great_person",
+          "intercept",
+          "lay_pipelines",
+          "missile",
+          "missile_carrier",
+          "nuclear",
+          "paradrop",
+          "sam",
+          "stealth",
+          "submerged",
+          "trade_route",
+          "spread_religion",
+          "remove_heresy",
+          "evangelize"
+        ]
+      }
+    },
+    "requires_tech": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "obsoleted_by": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "survey": {
+      "type": "object",
+      "required": [
+        "depth",
+        "radius"
+      ],
+      "additionalProperties": false,
+      "description": "The unit can survey for hidden deposits down to this depth within the radius",
+      "properties": {
+        "depth": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "radius": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "auto": {
+          "type": "boolean",
+          "description": "The unit starts surveying on its own (auto survey) when a city builds it for a human player"
+        }
+      }
+    },
+    "heavy": {
+      "type": "boolean",
+      "description": "Wheeled or heavy: fording a river without a bridge ends its move"
+    },
+    "coastal": {
+      "type": "boolean",
+      "description": "Sea units that cannot enter deep water"
+    },
+    "unique_to": {
+      "$ref": "common.schema.json#/$defs/id",
+      "description": "Only this civilization builds it"
+    },
+    "replaces": {
+      "$ref": "common.schema.json#/$defs/id",
+      "description": "The common unit this unique unit replaces for its civilization"
+    },
+    "vision": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 4,
+      "description": "Sight radius (default rules.vision.unit_radius)"
+    },
+    "requires_resource": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/id"
+      },
+      "description": "Strategic resources the owner must have to build it"
+    },
+    "buildable": {
+      "type": "boolean",
+      "description": "false: never built in cities"
+    },
+    "fuel": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Air units: turns they may stay away from a base (city, airfield, carrier)"
+    },
+    "work_rate": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Workers: build turns done per turn"
+    },
+    "air_cargo": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Carriers: aircraft it can hold"
+    },
+    "requires_project": {
+      "$ref": "common.schema.json#/$defs/id",
+      "description": "A project someone in the world must have finished (e.g. the Manhattan Project)"
+    },
+    "drop_range": {
+      "type": "integer",
+      "minimum": 2,
+      "description": "Paratroopers: how far from a city they may drop"
+    },
+    "faith_cost": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Faith to buy the unit in a city that follows the buyer's religion"
+    },
+    "charges": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Uses of a religious unit's action before it is spent"
+    },
+    "religious_strength": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Religious pressure one spread adds"
+    }
+  }
+}

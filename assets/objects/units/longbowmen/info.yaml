@@ -1,0 +1,13 @@
+# units: Longbowmen
+order: 435
+name: {en: Longbowmen, ru: Лучники с длинным луком}
+glyph: Lb
+domain: land
+cost: 30
+attack: 3
+defense: 3
+moves: 1
+requires_tech: warrior_code
+obsoleted_by: musketeers
+unique_to: english
+replaces: archers

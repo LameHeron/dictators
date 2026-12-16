@@ -1,0 +1,12 @@
+# improvements: Tidal Power Plant
+order: 76
+name: {en: Tidal Power Plant, ru: Приливная электростанция}
+layer: power
+subsea: true                  # built on water from a ship with lay_pipelines
+build_turns: 6
+requires_tech: renewable_energy
+gold_cost: 40
+power: 5
+terrain: [shallow_sea]
+requires_land_neighbor: true  # a dam across a bay: next to the shore
+color: '#2080a0'

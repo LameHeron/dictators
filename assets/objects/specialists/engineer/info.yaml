@@ -1,0 +1,6 @@
+# specialists: Engineer
+order: 30
+name: {en: Engineer, ru: Инженер}
+yields: {shields: 2}
+glyph: N
+color: '#ff9040'

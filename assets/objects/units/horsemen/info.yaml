@@ -1,0 +1,12 @@
+# units: Horsemen
+order: 60
+name: {en: Horsemen, ru: Всадники}
+glyph: Ho
+domain: land
+cost: 20
+attack: 2
+defense: 1
+moves: 2
+requires_tech: horseback_riding
+obsoleted_by: chariot
+requires_resource: [horses]

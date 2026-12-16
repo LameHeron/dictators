@@ -1,0 +1,14 @@
+# buildings: Great Library
+order: 190
+name: {en: Great Library, ru: Великая библиотека}
+district: city_center
+cost: 220
+upkeep: 0
+wonder: true
+tourism: 2
+tile: {near_district: campus, coastal: true}   # where the wonder stands (own tile)
+sprite_kind: library
+requires_tech: literacy
+effects:
+- {kind: yield_flat, yield: science, value: 4}
+- {kind: yield_flat, yield: culture, value: 2}

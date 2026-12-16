@@ -1,0 +1,10 @@
+# improvements: Canal
+order: 63
+name: {en: Canal, ru: Канал}
+layer: terraform
+terraform: canal
+key: K
+build_turns: 8
+requires_tech: construction
+terrain: [grassland, plains, desert, tundra, steppe, hills, oasis]
+color: '#3a8ae0'

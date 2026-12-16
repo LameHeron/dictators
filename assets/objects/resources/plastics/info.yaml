@@ -1,0 +1,5 @@
+# resources: Plastics
+order: 132
+name: {en: Plastics, ru: Пластик}
+kind: manufactured               # not on the map: made by buildings with produces_resource (core/industry.gd)
+color: '#d8d0b8'

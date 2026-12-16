@@ -1,0 +1,13 @@
+# civilizations: Germans
+order: 130
+name: {en: Germans, ru: Немцы}
+leader: {en: Bismarck, ru: Бисмарк}
+color: '#707070'
+start_units: [settlers, settlers, warriors, workers]
+start_techs: [bronze_working]
+city_names: [Berlin, Hamburg, Munich, Cologne, Frankfurt, Leipzig, Dresden, Nuremberg, Hanover, Bremen, Stuttgart, Aachen]
+ability:
+  name: {en: 'Industrial Might', ru: 'Индустриальная мощь'}
+  description: {en: '+10% production.', ru: '+10% производства.'}
+  effects:
+  - {kind: yield_pct, yield: shields, value: 10}

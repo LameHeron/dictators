@@ -1,0 +1,11 @@
+# buildings: Temple
+order: 50
+name: {en: Temple, ru: Храм}
+district: city_center
+cost: 40
+upkeep: 1
+requires_tech: ceremonial_burial
+effects:
+- {kind: support, value: 5}
+- {kind: content, value: 2}
+- {kind: yield_flat, yield: faith, value: 1}

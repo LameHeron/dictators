@@ -1,0 +1,6 @@
+# techs: Masonry
+order: 50
+name: {en: Masonry, ru: Каменная кладка}
+era: ancient
+cost: 30
+requires: []

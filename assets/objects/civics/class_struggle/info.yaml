@@ -1,0 +1,13 @@
+# civics: Class Struggle
+order: 154
+name: {en: Class Struggle, ru: Классовая борьба}
+era: modern
+cost: 700
+requires: [ideology]
+effects:
+- {kind: production_pct, target: building, value: 10}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: economic
+  name: {en: "Five-Year Plan", ru: "Пятилетка"}
+  effects:
+  - {kind: production_pct, target: building, value: 20}

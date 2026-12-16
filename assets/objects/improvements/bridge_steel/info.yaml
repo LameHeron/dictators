@@ -1,0 +1,12 @@
+# improvements: Steel bridge
+order: 22
+name: {en: Steel bridge, ru: Стальной мост}
+layer: bridge
+key: G
+build_turns: 5
+requires_tech: railroad
+requires_river: true
+upgrades_from: bridge_stone
+max_road: railroad                 # the fastest road that crosses at full speed
+terrain: [grassland, plains, desert, oasis, tundra, forest, jungle, swamp, hills, mountains, arctic, steppe, taiga, palm_grove, canyon, volcano]
+color: '#50586a'

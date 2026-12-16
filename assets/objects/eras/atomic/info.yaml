@@ -1,0 +1,16 @@
+# eras: Atomic Era
+order: 70
+name: {en: Atomic Era, ru: Атомная эпоха}
+start_year: 1945
+color: "#5ab0a0"
+# Highlights listed on the new era screen.
+features:
+  - {en: "The atom: nuclear power plants and nuclear weapons.", ru: "Атом: атомные станции и ядерное оружие."}
+  - {en: "The space race: spaceports, rockets, the Moon landing.", ru: "Космическая гонка: космодромы, ракеты, высадка на Луну."}
+  - {en: "Semiconductors: wafer plants and chip fabs make microchips.", ru: "Полупроводники: заводы пластин и микросхем выпускают чипы."}
+  - {en: "The World Congress gathers, and a culture victory becomes possible.", ru: "Собирается Всемирный конгресс, становится возможной культурная победа."}
+# Moving parts of scene.png (scene pixels, speeds in pixels per second).
+scene_anim:
+  - {kind: smoke, x: 91, y: 43, color: "#f0f0f0", size: 6, rise: 34, drift: 10, puffs: 8}
+  - {kind: smoke, x: 121, y: 49, color: "#f0f0f0", size: 5, rise: 30, drift: 10, puffs: 8, period: 3.4}
+  - {kind: move, sprite: jet, x: 64, y: 16, speed: 16, trail: "#f0f0f0"}

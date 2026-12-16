@@ -1,0 +1,15 @@
+# terrain: Palm grove
+order: 65
+name: {en: Palm grove, ru: Пальмовая роща}
+domain: land
+yields: {food: 2, shields: 1, trade: 0}
+move_cost: 1
+defense: 25
+climate: {temp: [18, 40], humidity: [30, 80]}   # envelope: deg C, humidity 0..100
+pattern: forest
+color: '#58a848'
+blend_priority: 21            # higher spreads a ragged edge onto lower neighbors
+features: {kind: trees, sprites: 2, density: 0.3}   # drawn over the seamless ground (feature_<i>.png)
+soil: sand
+drifts: [desert, grassland]   # becomes one of these when the climate no longer fits
+wild: true                    # grows by itself; drift never makes it on farmed tiles

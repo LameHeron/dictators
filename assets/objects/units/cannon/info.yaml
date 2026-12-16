@@ -1,0 +1,13 @@
+# units: Cannon
+order: 130
+name: {en: Cannon, ru: Пушка}
+glyph: Cn
+domain: land
+cost: 50
+attack: 8
+defense: 1
+moves: 1
+requires_tech: metallurgy
+obsoleted_by: artillery
+heavy: true                  # stops after fording a river
+requires_resource: [iron, niter]

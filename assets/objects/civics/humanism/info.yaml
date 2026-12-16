@@ -1,0 +1,14 @@
+# civics: Humanism
+order: 110
+name: {en: Humanism, ru: Гуманизм}
+era: renaissance
+cost: 180
+requires: [political_philosophy, theology]
+effects:
+- {kind: yield_pct, yield: science, value: 10}
+- {kind: specialist_yield, specialist: artist, yield: culture, value: 1}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: wildcard
+  name: {en: "Rationalism", ru: "Рационализм"}
+  effects:
+  - {kind: yield_pct, yield: science, value: 15}

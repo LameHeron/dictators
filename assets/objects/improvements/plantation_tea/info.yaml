@@ -1,0 +1,9 @@
+# improvements: Tea plantation
+order: 85
+name: {en: Tea plantation, ru: "Плантация: чай"}
+layer: land
+plantation: tea
+build_turns: 5
+requires_tech: mysticism
+terrain: [hills]
+color: '#3a8a4a'

@@ -1,0 +1,11 @@
+# resources: Tobacco
+order: 340
+name: {en: Tobacco, ru: Табак}
+kind: luxury
+terrain: [plains, grassland]
+bonus: {gold: 2}
+frequency: 1
+color: '#a07040'
+climate: {temp: [15, 28]}   # outside this the crop yields half
+plantation: {terrain: [plains, grassland], turns: 6, tech: navigation}
+deposit: {renewable: true, depth: {min: 0, max: 0}}

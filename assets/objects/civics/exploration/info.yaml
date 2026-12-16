@@ -1,0 +1,13 @@
+# civics: Exploration
+order: 112
+name: {en: Exploration, ru: Эпоха открытий}
+era: renaissance
+cost: 380
+requires: [naval_tradition, humanism]
+effects:
+- {kind: unit_moves, domain: sea, value: 1}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: military
+  name: {en: "Press Gangs", ru: "Вербовка во флот"}
+  effects:
+  - {kind: unit_moves, domain: sea, value: 1}

@@ -1,0 +1,13 @@
+# buildings: Sydney Opera House
+order: 388
+name: {en: "Sydney Opera House", ru: "Сиднейский оперный театр"}
+district: city_center
+cost: 640
+upkeep: 0
+wonder: true
+tile: {coastal: true, terrain: [grassland, plains, hills], zones: [subtropical, temperate]}   # where the wonder stands (own tile)
+sprite_kind: dome
+tourism: 5
+requires_tech: computers
+effects:
+- {kind: yield_flat, yield: culture, value: 6}

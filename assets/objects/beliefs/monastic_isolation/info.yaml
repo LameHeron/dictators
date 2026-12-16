@@ -1,0 +1,7 @@
+# beliefs: Monastic Isolation
+order: 130
+name: {en: Monastic Isolation, ru: Монашеское уединение}
+kind: follower
+effects:
+- {kind: yield_flat, yield: faith, value: 2}
+- {kind: yield_flat, yield: culture, value: 1}

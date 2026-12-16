@@ -1,0 +1,6 @@
+# techs: Steam Engine
+order: 400
+name: {en: Steam Engine, ru: Паровой двигатель}
+era: industrial
+cost: 450
+requires: [physics, invention]

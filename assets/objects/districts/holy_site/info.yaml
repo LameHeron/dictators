@@ -1,0 +1,15 @@
+# districts: Holy Site
+order: 60
+name: {en: Holy Site, ru: Священное место}
+glyph: Hs
+color: '#e0e0ff'
+cost: 50
+requires_tech: ceremonial_burial
+terrain: [grassland, plains, desert, tundra, hills, forest, jungle, steppe, taiga, palm_grove]
+yields: {faith: 2}
+adjacency:
+- {match: terrain, id: mountains, yield: faith, amount: 1}
+- {match: terrain, id: forest, yield: faith, amount: 1, per: 2}
+specialists: {priest: 1}
+effects:
+- {kind: religion_pressure, value: 2}

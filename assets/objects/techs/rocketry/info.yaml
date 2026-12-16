@@ -1,0 +1,6 @@
+# techs: Rocketry
+order: 500
+name: {en: Rocketry, ru: Ракетостроение}
+era: atomic
+cost: 1100
+requires: [advanced_flight, electronics]

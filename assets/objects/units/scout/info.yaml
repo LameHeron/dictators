@@ -1,0 +1,10 @@
+# units: Scout
+order: 15
+name: {en: Scout, ru: Разведчик}
+glyph: Sc
+domain: land
+cost: 15
+attack: 0
+defense: 1
+moves: 2
+vision: 2

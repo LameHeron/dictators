@@ -1,0 +1,14 @@
+# civics: Political Philosophy
+order: 70
+name: {en: Political Philosophy, ru: Политическая философия}
+era: classical
+cost: 90
+requires: [early_empire, drama_and_poetry]
+effects:
+- {kind: policy_slot, slot: wildcard, value: 1}
+- {kind: corruption_reduction, value: 10}
+card:                             # policy card for a government slot (core/policies.gd)
+  slot: diplomatic
+  name: {en: "Charismatic Leader", ru: "Харизматичный лидер"}
+  effects:
+  - {kind: support, value: 5}
