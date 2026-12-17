@@ -49,25 +49,25 @@ media:
     - ../docs/screenshots/infopedia.jpg
   accentColor: "#e0b03a"
 
-# Assets of the GitHub Release made by .github/workflows/release.yml for tag v0.1.0
+# Assets of the GitHub Release made by .github/workflows/release.yml for tag v0.2.0
 # (tools/build_release.sh). They exist only after that tag is pushed.
 builds:
   - platform: windows
     arch: x64
-    version: "0.1.0"
-    url: https://github.com/LameHeron/dictators/releases/download/v0.1.0/Dictators-0.1.0-windows-x86_64.zip
+    version: "0.2.0"
+    url: https://github.com/LameHeron/dictators/releases/download/v0.2.0/Dictators-0.2.0-windows-x86_64.zip
     executable: Dictators.exe
     install: archive
   - platform: macos
     arch: universal
-    version: "0.1.0"
-    url: https://github.com/LameHeron/dictators/releases/download/v0.1.0/Dictators-0.1.0-macos-universal.zip
+    version: "0.2.0"
+    url: https://github.com/LameHeron/dictators/releases/download/v0.2.0/Dictators-0.2.0-macos-universal.zip
     executable: Dictators.app
     install: archive
   - platform: linux
     arch: x64
-    version: "0.1.0"
-    url: https://github.com/LameHeron/dictators/releases/download/v0.1.0/Dictators-0.1.0-linux-x86_64.tar.gz
+    version: "0.2.0"
+    url: https://github.com/LameHeron/dictators/releases/download/v0.2.0/Dictators-0.2.0-linux-x86_64.tar.gz
     executable: linux/Dictators.x86_64
     install: archive
 
