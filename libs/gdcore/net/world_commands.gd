@@ -189,8 +189,8 @@ func answer_peace(from: int, accept: bool) -> void:
 func propose_deal(from: int, to: int, give: Array, get: Array) -> bool:
 	return _ok(run("propose_deal", [from, to, give, get]))
 
-func answer_deal(index: int, accept: bool) -> void:
-	run("answer_deal", [index, accept])
+func answer_deal(index: int, accept: bool, snooze: bool = false) -> void:
+	run("answer_deal", [index, accept, snooze] if snooze else [index, accept])
 
 func congress_vote(pid: int, id: String, yes: bool) -> void:
 	run("congress_vote", [pid, id, yes])

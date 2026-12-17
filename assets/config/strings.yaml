@@ -183,6 +183,7 @@ strings:
   dip_offer_from:    { en: "%s of the %s proposes a deal", ru: "%s (%s) предлагает сделку" }
   dip_accept:        { en: Accept, ru: Принять }
   dip_decline:       { en: Decline, ru: Отказать }
+  dip_decline_snooze: { en: "No for %d turns", ru: "Нет на %d ходов" }
   dip_item_gold:     { en: Gold, ru: Золото }
   dip_item_gold_n:   { en: "%d gold", ru: "%d золота" }
   dip_item_tech:     { en: Technology, ru: Технология }
@@ -369,6 +370,7 @@ strings:
   act_auto_explore:  { en: Explore (X), ru: Разведка (X) }
 
   hud_capture:       { en: "Capture without a fight", ru: "Похитить без боя" }
+  hud_not_met:       { en: Not met yet, ru: Ещё не встречались }
   hud_battle_chance: { en: "Win chance %d%% (%.1f vs %.1f)", ru: "Шанс победы %d%% (%.1f против %.1f)" }
   dep_depth_0:       { en: on the surface, ru: на поверхности }
   dep_depth_1:       { en: shallow, ru: неглубоко }

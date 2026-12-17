@@ -25,6 +25,9 @@ var _discoveries: Array = []   # [kind, id] shown at the start of the human turn
 var _new_era: String = ""       # era entered during the last round, shown at the start of the human turn
 var _tile_panel: PanelContainer
 var _tile_box: HBoxContainer
+var _unit_tip: PanelContainer      # who owns the foreign units under the mouse
+var _unit_tip_box: VBoxContainer
+var _unit_tip_cell := Vector2i(-1, -1)
 var _max_strength: float = 1.0
 var _unit_box: VBoxContainer
 var _log: RichTextLabel
@@ -225,6 +228,13 @@ func _build_hud() -> void:
 	_tile_box = UiKit.hbox(10)
 	_tile_panel.add_child(_tile_box)
 	_tile_label = UiKit.label("", 13, UiKit.TEXT)
+	_unit_tip = UiKit.panel()
+	_unit_tip.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_unit_tip.visible = false
+	hud.add_child(_unit_tip)
+	_unit_tip_box = UiKit.vbox(2)
+	_unit_tip_box.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_unit_tip.add_child(_unit_tip_box)
 
 	_busy_label = UiKit.label(Data.t("hud_ai_thinking"), 18, UiKit.ACCENT)
 	_busy_label.set_anchors_and_offsets_preset(Control.PRESET_CENTER)
@@ -339,6 +349,7 @@ func _process(delta: float) -> void:
 	if _dirty:
 		_dirty = false
 		_refresh()
+	_place_unit_tip()
 	_minimap_timer -= delta
 	if _minimap_timer <= 0.0:
 		_minimap_timer = 1.0
@@ -953,6 +964,7 @@ func _on_cell_pressed(cell: Vector2i, button: int) -> void:
 
 
 func _on_cell_hovered(cell: Vector2i) -> void:
+	_update_unit_tip(cell)
 	UiKit.clear(_tile_box)
 	if not world.map.in_bounds(cell) or not world.is_explored(human, cell):
 		_tile_panel.visible = false
@@ -1001,6 +1013,82 @@ func _on_cell_hovered(cell: Vector2i) -> void:
 		_tile_box.add_child(UiKit.progress(chance * 100.0, 100.0, col, Data.t("hud_battle_chance", [int(roundf(chance * 100.0)),
 			Combat.attack_strength(world, u), Combat.defense_strength(world, defender, u)]), 230, 18))
 	_tile_panel.visible = hud.size.x >= 1000.0
+
+
+## Foreign units on the hovered cell: whose they are (civilization, leader,
+## war or peace with us) and which units stand there.
+func _update_unit_tip(cell: Vector2i) -> void:
+	_unit_tip_cell = cell
+	UiKit.clear(_unit_tip_box)
+	_unit_tip.visible = false
+	if not world.map.in_bounds(cell) or not world.is_visible(human, cell):
+		return
+	var by_owner: Dictionary = {}   # owner -> { unit type -> count }
+	for u: Unit in world.units_at(cell):
+		if u.owner == human or u.transport >= 0 or not world.unit_seen_by(u, human):
+			continue
+		var counts: Dictionary = by_owner.get(u.owner, {})
+		counts[u.type] = int(counts.get(u.type, 0)) + 1
+		by_owner[u.owner] = counts
+	if by_owner.is_empty():
+		return
+	for pid: int in by_owner:
+		var o: Player = world.player(pid)
+		var civ: Dictionary = world.data.find("civilizations", o.civ)
+		var head := UiKit.hbox(6)
+		head.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		var sw := ColorRect.new()
+		sw.color = o.color
+		sw.custom_minimum_size = Vector2(12, 12)
+		sw.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+		sw.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		head.add_child(sw)
+		var who: String = Data.text(civ)
+		var leader: String = Data.text(civ, "leader") if civ.has("leader") else ""
+		if not leader.is_empty() and not o.barbarian:
+			who = "%s (%s)" % [who, leader]
+		head.add_child(UiKit.label(who, 14, o.color.lightened(0.35)))
+		_unit_tip_box.add_child(head)
+		var rel: Array = _relation_to(pid)
+		_unit_tip_box.add_child(UiKit.label(str(rel[0]), 12, rel[1]))
+		var names: PackedStringArray = []
+		for t: String in by_owner[pid]:
+			var n: int = int(by_owner[pid][t])
+			names.append(Data.name_of("units", t) + ("" if n == 1 else " ×%d" % n))
+		_unit_tip_box.add_child(UiKit.label(", ".join(names), 12, UiKit.MUTED))
+	_unit_tip.reset_size()
+	_unit_tip.visible = true
+	_place_unit_tip()
+
+
+## [text, color] of our relation with another player for the unit tooltip.
+func _relation_to(pid: int) -> Array:
+	var me: Player = world.player(human)
+	if world.player(pid).barbarian or me.is_at_war(pid):
+		return [Data.t("dip_war"), Color("#ff7060")]
+	if not me.met.has(pid):
+		return [Data.t("hud_not_met"), UiKit.MUTED]
+	if Diplomacy.has_treaty(world, human, pid, "alliance"):
+		return [Data.t("dip_item_alliance"), Color("#80c0ff")]
+	return [Data.t("dip_peace"), Color("#7cd04a")]
+
+
+## Keeps the unit tooltip next to the mouse and inside the screen; hides it
+## while a dialog is open or the mouse has left the hovered cell.
+func _place_unit_tip() -> void:
+	if _unit_tip == null or not _unit_tip.visible:
+		return
+	if dialogs.get_child_count() > 0 or renderer.hovered != _unit_tip_cell:
+		_unit_tip.visible = false
+		return
+	var m: Vector2 = hud.get_local_mouse_position()
+	var sz: Vector2 = _unit_tip.get_combined_minimum_size()
+	var pos: Vector2 = m + Vector2(18, 18)
+	if pos.x + sz.x > hud.size.x - 4.0:
+		pos.x = m.x - sz.x - 12.0
+	if pos.y + sz.y > hud.size.y - 4.0:
+		pos.y = m.y - sz.y - 12.0
+	_unit_tip.position = pos.max(Vector2(4, 4))
 
 
 ## Temperature, climate zone and humidity of the tile; in the climate mode

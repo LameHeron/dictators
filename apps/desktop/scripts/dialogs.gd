@@ -587,6 +587,9 @@ static func deal_offer(game: GameScreen, index: int) -> void:
 		box.add_child(UiKit.label("• " + _item_text(world, it2), 13))
 	var row := UiKit.hbox(8)
 	row.alignment = BoxContainer.ALIGNMENT_END
+	row.add_child(UiKit.button(Data.t("dip_decline_snooze", [Diplomacy.snooze_turns(world)]), func() -> void:
+		world.cmd.answer_deal(index, false, true)
+		game.close_dialogs()))
 	row.add_child(UiKit.button(Data.t("dip_decline"), func() -> void:
 		world.cmd.answer_deal(index, false)
 		game.close_dialogs()))
