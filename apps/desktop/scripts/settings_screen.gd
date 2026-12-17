@@ -6,7 +6,6 @@ extends Node
 ## saved at once (Prefs, Data, UiScale); Close or Esc shuts the dialog.
 
 const TABS: Array[String] = ["set_tab_graphics", "set_tab_sound", "set_tab_game", "set_tab_gameplay"]
-const LANGUAGES: Array[Array] = [["ru", "Русский"], ["en", "English"]]
 
 var game: Node = null          # the GameScreen when opened in a game
 var _root: Control             # the modal (dim + panel) this dialog lives in
@@ -118,16 +117,16 @@ func _sound(page: VBoxContainer) -> void:
 
 
 func _game(page: VBoxContainer) -> void:
-	var names: Array[String] = []
-	var current := 0
-	for i: int in LANGUAGES.size():
-		names.append(str(LANGUAGES[i][1]))
-		if LANGUAGES[i][0] == Data.language:
-			current = i
-	_choice(page, "set_language", names, current, func(i: int) -> void:
-		var lang: String = str(LANGUAGES[i][0])
-		if lang != Data.language:
-			Data.set_language.call_deferred(lang))
+	# First "System (<its name>)", then every language of languages.yaml in its own name.
+	var ids: Array[String] = [Data.AUTO_LANGUAGE]
+	var names: Array[String] = [Data.t("set_language_auto", [_language_name(Data.system_language())])]
+	for l: Variant in Data.data.languages():
+		var d: Dictionary = l
+		ids.append(str(d["id"]))
+		names.append(str(d["name"]))
+	_choice(page, "set_language", names, maxi(0, ids.find(Data.language_setting)), func(i: int) -> void:
+		if ids[i] != Data.language_setting:
+			Data.set_language.call_deferred(ids[i]))
 	_box_divider(page)
 	_pref(page, "set_advisor", "advisor")
 	var labels: Array[String] = []
@@ -253,3 +252,10 @@ func _unhandled_key_input(event: InputEvent) -> void:
 	if key != null and key.pressed and not key.echo and key.keycode == KEY_ESCAPE:
 		close()
 		get_viewport().set_input_as_handled()
+
+
+static func _language_name(lang: String) -> String:
+	for l: Variant in Data.data.languages():
+		if str((l as Dictionary).get("id", "")) == lang:
+			return str((l as Dictionary).get("name", lang))
+	return lang

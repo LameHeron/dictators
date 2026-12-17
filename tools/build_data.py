@@ -9,6 +9,7 @@ What it does:
   * checks unique ids, cross references (unit -> tech, building -> district, ...)
     and cycles in the tech and civic trees;
   * reads assets/sounds/*.yaml and object sounds (FM) and resolves note names;
+  * merges the translations of assets/locales/<lang>/*.yaml (see tools/locales.py);
   * reads maps/**/*.yaml (maps) and maps/generators/*.yaml (generator presets);
   * writes assets/build/data.json, sounds.json, maps/**.json and generators/*.json.
 
@@ -36,6 +37,8 @@ from jsonschema import Draft202012Validator
 from referencing import Registry, Resource
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import locales  # noqa: E402
 OBJECTS_DIR = ROOT / "assets" / "objects"
 CONFIG_DIR = ROOT / "assets" / "config"
 SOUNDS_DIR = ROOT / "assets" / "sounds"
@@ -601,6 +604,12 @@ def run(check_only: bool) -> bool:
     data = build_data(registry, schemas, report, object_sounds)
     sounds = build_sounds(registry, schemas, report, object_sounds)
     generators = build_generators(registry, schemas, report)
+    if report.ok:
+        langs = [str(lang["id"]) for lang in data["config"].get("languages", [])]
+        errors, warnings = locales.apply(data, generators, langs)
+        report.errors.extend(errors)
+        for w in warnings:
+            print(f"WARNING {w}", file=sys.stderr)
     maps = build_maps(registry, schemas, data, report) if report.ok else {}
     if not report.ok:
         for e in report.errors:
@@ -631,7 +640,7 @@ def run(check_only: bool) -> bool:
 
 def snapshot() -> dict[Path, float]:
     files: list[Path] = []
-    for base, pattern in ((OBJECTS_DIR, "**/*"), (CONFIG_DIR, "*.yaml"), (SOUNDS_DIR, "*.yaml"), (SCHEMA_DIR, "*.json"), (MAPS_DIR, "**/*.yaml")):
+    for base, pattern in ((OBJECTS_DIR, "**/*"), (CONFIG_DIR, "*.yaml"), (SOUNDS_DIR, "*.yaml"), (SCHEMA_DIR, "*.json"), (MAPS_DIR, "**/*.yaml"), (locales.LOCALES_DIR, "*/*.yaml")):
         files.extend(base.glob(pattern))
     return {f: f.stat().st_mtime for f in files if f.is_file()}
 
@@ -644,7 +653,7 @@ def main() -> int:
     ok = run(args.check)
     if not args.watch:
         return 0 if ok else 1
-    print("Watching assets/objects, assets/config, assets/sounds, assets/schemas, maps (Ctrl+C to stop)")
+    print("Watching assets/objects, assets/config, assets/locales, assets/sounds, assets/schemas, maps (Ctrl+C to stop)")
     last = snapshot()
     try:
         while True:

@@ -1,0 +1,655 @@
+# Korean names of game objects (see tools/locales.py for the keys).
+beliefs:
+  tithe: {name: "십일조"}
+  world_church: {name: "세계 교회"}
+  pilgrimage: {name: "순례"}
+  church_property: {name: "교회 재산"}
+  lay_ministry: {name: "평신도 사역"}
+  holy_order: {name: "성직 수도회"}
+  scripture: {name: "경전"}
+  stewardship: {name: "청지기 정신"}
+  choral_music: {name: "합창 음악"}
+  feed_the_world: {name: "세계를 먹여라"}
+  work_ethic: {name: "근로 윤리"}
+  scholarship: {name: "학문"}
+  monastic_isolation: {name: "수도원의 고립"}
+  religious_community: {name: "종교 공동체"}
+  warrior_monks: {name: "전사 수도승"}
+  zeal: {name: "열정"}
+  pagoda: {name: "탑"}
+  meeting_house: {name: "집회소"}
+  minaret: {name: "미너렛"}
+  stupa: {name: "스투파"}
+  great_cathedral: {name: "대성당"}
+  missionary_zeal: {name: "선교 열정"}
+  itinerant_preachers: {name: "순회 설교자"}
+  religious_unity: {name: "종교 통합"}
+  defender_of_the_faith: {name: "신앙의 수호자"}
+  crusade: {name: "십자군"}
+buildings:
+  palace: {name: "궁전"}
+  monument: {name: "기념비"}
+  granary: {name: "곡창"}
+  watermill: {name: "물레방아"}
+  windmill: {name: "풍차"}
+  park: {name: "공원"}
+  apartment_block: {name: "아파트 단지"}
+  railway_station: {name: "기차역"}
+  hospital: {name: "병원"}
+  sewer_system: {name: "하수도"}
+  flood_barrier: {name: "방조제"}
+  arcology: {name: "아콜로지"}
+  city_walls: {name: "성벽"}
+  sdi_shield: {name: "미사일 방어"}
+  castle: {name: "성"}
+  temple: {name: "신전"}
+  aqueduct: {name: "수도교"}
+  barracks: {name: "병영"}
+  arsenal: {name: "병기창"}
+  military_academy: {name: "사관학교"}
+  museum: {name: "박물관"}
+  stadium: {name: "경기장"}
+  archaeological_museum: {name: "고고학 박물관"}
+  cinema: {name: "영화관"}
+  library: {name: "도서관"}
+  university: {name: "대학"}
+  workshop: {name: "작업장"}
+  factory: {name: "공장"}
+  industrial_warehouse: {name: "산업 창고"}
+  steel_mill: {name: "제철소"}
+  coal_power_plant: {name: "석탄 발전소"}
+  oil_power_plant: {name: "석유 발전소"}
+  solar_farm: {name: "태양광 단지"}
+  fusion_plant: {name: "핵융합 발전소"}
+  gas_power_plant: {name: "가스 발전소"}
+  nuclear_plant: {name: "원자력 발전소"}
+  carbon_capture: {name: "탄소 포집 시설"}
+  wafer_plant: {name: "실리콘 웨이퍼 공장"}
+  chip_fab: {name: "반도체 공장"}
+  marketplace: {name: "시장"}
+  petrochemical_plant: {name: "석유화학 공장"}
+  airport: {name: "공항"}
+  printing_house: {name: "인쇄소"}
+  observatory: {name: "천문대"}
+  research_lab: {name: "연구소"}
+  bank: {name: "은행"}
+  stock_exchange: {name: "증권 거래소"}
+  shopping_mall: {name: "쇼핑몰"}
+  shrine: {name: "사당"}
+  monastery: {name: "수도원"}
+  cathedral: {name: "대성당"}
+  amphitheater: {name: "원형 극장"}
+  lighthouse: {name: "등대"}
+  oil_terminal: {name: "석유 터미널"}
+  seaport: {name: "항만"}
+  lng_terminal: {name: "LNG 터미널"}
+  pyramids: {name: "피라미드"}
+  stonehenge: {name: "스톤헨지"}
+  ziggurat: {name: "대지구라트"}
+  great_library: {name: "대도서관"}
+  colossus: {name: "거상"}
+  oracle: {name: "신탁소"}
+  parthenon: {name: "파르테논"}
+  great_wall: {name: "만리장성"}
+  pharos: {name: "알렉산드리아 등대"}
+  hanging_gardens: {name: "공중 정원"}
+  triumphal_arch: {name: "개선문"}
+  academy_of_sciences: {name: "과학 아카데미"}
+  grand_opera: {name: "그랜드 오페라"}
+  motherland_monument: {name: "조국의 어머니상"}
+  palace_of_science: {name: "과학 궁전"}
+  palace_of_the_people: {name: "인민 궁전"}
+  hagia_sophia: {name: "하기아 소피아"}
+  angkor_wat: {name: "앙코르 와트"}
+  machu_picchu: {name: "마추픽추"}
+  himeji_castle: {name: "히메지성"}
+  sistine_chapel: {name: "시스티나 성당"}
+  taj_mahal: {name: "타지마할"}
+  st_basils: {name: "성 바실리 대성당"}
+  porcelain_tower: {name: "도자기 탑"}
+  manhattan_project: {name: "맨해튼 계획"}
+  satellite_launch: {name: "인공위성 발사"}
+  moon_landing: {name: "달 착륙"}
+  space_colony: {name: "화성 식민지"}
+  eiffel_tower: {name: "에펠탑"}
+  big_ben: {name: "빅 벤"}
+  statue_of_liberty: {name: "자유의 여신상"}
+  trans_siberian: {name: "시베리아 횡단 철도"}
+  panama_canal: {name: "파나마 운하"}
+  empire_state: {name: "엠파이어 스테이트 빌딩"}
+  hoover_dam: {name: "후버 댐"}
+  kola_borehole: {name: "콜라 초심층 시추공"}
+  sydney_opera: {name: "시드니 오페라 하우스"}
+  apollo_program: {name: "아폴로 계획"}
+  internet_hub: {name: "인터넷"}
+  large_hadron_collider: {name: "대형 강입자 충돌기"}
+  burj_khalifa: {name: "부르즈 할리파"}
+  iss: {name: "국제 우주 정거장"}
+  space_elevator: {name: "우주 엘리베이터"}
+  fusion_reactor: {name: "ITER 핵융합로"}
+  arcology_city: {name: "아콜로지 도시"}
+  film_studio: {name: "영화 스튜디오"}
+  madrasa: {name: "마드라사"}
+  tlachtli: {name: "틀라츠틀리"}
+  examination_hall: {name: "과거 시험장"}
+  sphinx: {name: "스핑크스"}
+  royal_dockyard: {name: "왕립 조선소"}
+  chateau: {name: "샤토"}
+  hansa: {name: "한자"}
+  agora: {name: "아고라"}
+  stepwell: {name: "계단식 우물"}
+  dojo: {name: "도장"}
+  ordu: {name: "오르두"}
+  thermae: {name: "공중 목욕탕"}
+  lavra: {name: "라브라"}
+  mission: {name: "선교 거점"}
+  ikanda: {name: "이칸다"}
+  sambadrome: {name: "삼보드로무"}
+  qullqa: {name: "콜카"}
+  marae: {name: "마라에"}
+civics:
+  oral_tradition: {name: "구전 전통", card: {name: "이야기꾼"}}
+  craftsmanship: {name: "장인 정신", card: {name: "부역"}}
+  early_empire: {name: "초기 제국", card: {name: "측량사"}}
+  military_tradition: {name: "군사 전통", card: {name: "아고게"}}
+  drama_and_poetry: {name: "연극과 시", card: {name: "후원"}}
+  state_workforce: {name: "국가 노동력", card: {name: "공공 사업"}}
+  political_philosophy: {name: "정치 철학", card: {name: "카리스마 있는 지도자"}}
+  theology: {name: "신학", card: {name: "왕권신수설"}}
+  naval_tradition: {name: "해군 전통", card: {name: "해양 산업"}}
+  guilds: {name: "길드", card: {name: "도시 헌장"}}
+  humanism: {name: "인문주의", card: {name: "합리주의"}}
+  exploration: {name: "탐험", card: {name: "강제 징집"}}
+  mercantilism: {name: "중상주의", card: {name: "무역 연합"}}
+  the_enlightenment: {name: "계몽주의", card: {name: "자유로운 탐구"}}
+  civil_engineering: {name: "토목 공학", card: {name: "도시 계획"}}
+  nationalism: {name: "민족주의", card: {name: "국민 총동원"}}
+  colonialism: {name: "식민주의", card: {name: "식민청"}}
+  civil_service: {name: "공무원 제도", card: {name: "관료제"}}
+  urbanization: {name: "도시화", card: {name: "공공 주택"}}
+  ideology: {name: "이념", card: {name: "선전"}}
+  suffrage: {name: "참정권", card: {name: "보통 선거"}}
+  class_struggle: {name: "계급 투쟁", card: {name: "5개년 계획"}}
+  totalitarianism: {name: "전체주의", card: {name: "계엄령"}}
+  mobilization: {name: "동원", card: {name: "징병제"}}
+  cold_war: {name: "냉전", card: {name: "군사 연구"}}
+  cultural_heritage: {name: "문화 유산", card: {name: "유산 관광"}}
+  professional_sports: {name: "프로 스포츠", card: {name: "스포츠 미디어"}}
+  rapid_deployment: {name: "신속 배치", card: {name: "전략 항공"}}
+  globalization: {name: "세계화", card: {name: "시장 경제"}}
+  environmentalism: {name: "환경주의", card: {name: "생태 관광"}}
+  social_media: {name: "소셜 미디어", card: {name: "온라인 커뮤니티"}}
+  digital_democracy: {name: "디지털 민주주의", card: {name: "전자 정부"}}
+  corporate_libertarianism: {name: "기업 자유지상주의", card: {name: "규제 완화"}}
+  post_scarcity: {name: "탈희소성", card: {name: "자동화 경제"}}
+civilizations:
+  romans: {name: "로마", leader: "카이사르", ability: {name: "로마의 정신", description: "특수지구 건설 속도 20% 증가."}}
+  egyptians: {name: "이집트", leader: "람세스", ability: {name: "나일의 건설자", description: "불가사의 건설 속도 20% 증가."}}
+  greeks: {name: "그리스", leader: "알렉산드로스", ability: {name: "플라톤의 국가", description: "문화 +15%."}}
+  russians: {name: "러시아", leader: "이반", ability: {name: "어머니 러시아", description: "툰드라와 타이가 타일 생산 +1."}}
+  chinese: {name: "중국", leader: "진시황", ability: {name: "왕조 순환", description: "과학 +10%."}}
+  mongols: {name: "몽골", leader: "테무진", ability: {name: "초원의 기병", description: "모든 유닛 공격 +10%."}}
+  aztecs: {name: "아즈텍", leader: "몬테수마", ability: {name: "다섯 태양의 전설", description: "신앙 +20%."}}
+  english: {name: "잉글랜드", leader: "엘리자베스", ability: {name: "세계의 공장", description: "배 이동력 +1."}}
+  japanese: {name: "일본", leader: "도쿠가와", ability: {name: "무사도", description: "모든 유닛 방어 +15%."}}
+  indians: {name: "인도", leader: "아소카", ability: {name: "다르마", description: "모든 도시 만족 시민 +1, 신앙 +10%."}}
+  arabs: {name: "아라비아", leader: "살라딘", ability: {name: "지혜의 집", description: "과학 +10%, 신앙 +10%."}}
+  french: {name: "프랑스", leader: "나폴레옹", ability: {name: "그랜드 투어", description: "불가사의 건설 속도 15% 증가, 문화 +10%."}}
+  germans: {name: "독일", leader: "비스마르크", ability: {name: "산업 강국", description: "생산 +10%."}}
+  spanish: {name: "스페인", leader: "이사벨", ability: {name: "보물 함대", description: "금 +15%, 배 이동력 +1."}}
+  americans: {name: "미국", leader: "링컨", ability: {name: "건국의 아버지들", description: "모든 곳에서 국가 지지 +5, 금 +10%."}}
+  zulus: {name: "줄루", leader: "샤카", ability: {name: "아마부토", description: "모든 유닛 공격 +15%."}}
+  brazilians: {name: "브라질", leader: "페드루 2세", ability: {name: "아마존", description: "정글 타일 식량 +1, 문화 +10%."}}
+  incas: {name: "잉카", leader: "파차쿠텍", ability: {name: "계단식 농업", description: "언덕 식량 +1."}}
+  polynesians: {name: "폴리네시아", leader: "쿠페", ability: {name: "전통 항법", description: "해군 유닛 이동력 +1, 대양 타일 식량 +1."}}
+  barbarians: {name: "도적", leader: "도적 두목"}
+districts:
+  city_center: {name: "도심"}
+  residential: {name: "주거 구역"}
+  campus: {name: "캠퍼스"}
+  industrial: {name: "산업구역"}
+  commercial: {name: "상업 중심지"}
+  holy_site: {name: "성지"}
+  theater: {name: "극장가"}
+  encampment: {name: "주둔지"}
+  harbor: {name: "항구"}
+  spaceport: {name: "우주 기지"}
+  hydro_station: {name: "수력 발전소"}
+  wonder: {name: "불가사의"}
+eras:
+  ancient:
+    name: "고대"
+    features:
+      0: "도시가 첫 특수지구를 세웁니다: 캠퍼스, 성지, 주둔지, 항구."
+      1: "최초의 세계 불가사의: 피라미드, 스톤헨지, 거상."
+      2: "청동과 철이 최초의 군대를 무장시킵니다: 팔랑크스, 궁수, 전차."
+      3: "사당과 신전이 신앙을 모아 판테온을 이룹니다."
+  classical:
+    name: "고전 시대"
+    features:
+      0: "군주제: 최초의 진정한 정부."
+      1: "포장도로, 다리, 운하가 지도를 바꿉니다."
+      2: "극장가와 대도서관이 문화를 퍼뜨립니다."
+      3: "지질학자가 땅을 탐사하고, 깊은 채석장이 숨은 매장지에 닿습니다."
+  medieval:
+    name: "중세"
+    features:
+      0: "공화제: 칼보다 교역과 과학."
+      1: "유일신교: 대성당, 이단 심문관, 신앙의 교리."
+      2: "화약이 머스킷병을 낳고, 성이 도시를 지킵니다."
+      3: "항해술: 캐러벨과 갤리온이 대양을 건넙니다."
+  renaissance:
+    name: "르네상스"
+    features:
+      0: "민주주의가 가능해집니다."
+      1: "인쇄기, 박물관, 천문대가 과학과 문화를 가속합니다."
+      2: "대포와 프리깃이 육지와 바다를 지배합니다."
+      3: "대항해와 중상주의의 시대."
+  industrial:
+    name: "산업 시대"
+    features:
+      0: "철도가 군대와 물자를 대륙 곳곳으로 실어 나릅니다."
+      1: "공장, 제철소, 석탄·석유 발전소."
+      2: "파이프라인, 댐, 수력 발전소."
+      3: "민족주의와 식민주의: 소총병, 포병, 전함."
+  modern:
+    name: "현대"
+    features:
+      0: "항공: 공항, 전투기, 폭격기."
+      1: "대량 생산: 전차, 가스 파이프라인, 모든 도시에 전기."
+      2: "이념: 공산주의와 파시즘이 정부에 합류합니다."
+      3: "병원과 하수도가 도시의 성장을 가능하게 합니다."
+  atomic:
+    name: "원자력 시대"
+    features:
+      0: "원자: 원자력 발전소와 핵무기."
+      1: "우주 경쟁: 우주 기지, 로켓, 달 착륙."
+      2: "반도체: 웨이퍼 공장과 반도체 공장이 마이크로칩을 만듭니다."
+      3: "세계 회의가 열리고 문화 승리가 가능해집니다."
+  information:
+    name: "정보 시대"
+    features:
+      0: "인터넷과 소셜 미디어가 세계를 연결합니다."
+      1: "전장의 로봇과 드론."
+      2: "재생 에너지: 태양광, 풍력, 조력 발전소."
+      3: "인공위성과 화성을 향한 첫걸음."
+  future:
+    name: "가까운 미래"
+    features:
+      0: "핵융합 에너지와 초전도체."
+      1: "아콜로지: 건물 하나에 담긴 도시 전체."
+      2: "기후 공학: 탄소 포집과 방조제."
+      3: "우주 엘리베이터와 탈희소성 사회."
+features:
+  river: {name: "강"}
+  delta: {name: "삼각주"}
+governments:
+  anarchy: {name: "무정부"}
+  despotism: {name: "전제정"}
+  monarchy: {name: "군주제"}
+  republic: {name: "공화제"}
+  democracy: {name: "민주주의"}
+  communism: {name: "공산주의"}
+  fascism: {name: "파시즘"}
+great_people:
+  imhotep: {name: "임호텝"}
+  sun_tzu: {name: "손자"}
+  zoroaster: {name: "조로아스터"}
+  laozi: {name: "노자"}
+  homer: {name: "호메로스"}
+  archimedes: {name: "아르키메데스"}
+  hypatia: {name: "히파티아"}
+  vitruvius: {name: "비트루비우스"}
+  hannibal: {name: "한니발 바르카"}
+  sappho: {name: "사포"}
+  avicenna: {name: "이븐 시나"}
+  el_cid: {name: "엘 시드"}
+  joan_of_arc: {name: "잔 다르크"}
+  adi_shankara: {name: "아디 샹카라"}
+  francis: {name: "아시시의 프란치스코"}
+  sergius: {name: "라도네시의 세르기우스"}
+  li_bai: {name: "이백"}
+  galileo: {name: "갈릴레오 갈릴레이"}
+  newton: {name: "아이작 뉴턴"}
+  brunelleschi: {name: "필리포 브루넬레스키"}
+  luther: {name: "마르틴 루터"}
+  leonardo: {name: "레오나르도 다 빈치"}
+  shakespeare: {name: "윌리엄 셰익스피어"}
+  lomonosov: {name: "미하일 로모노소프"}
+  mendeleev: {name: "드미트리 멘델레예프"}
+  watt: {name: "제임스 와트"}
+  eiffel: {name: "귀스타브 에펠"}
+  suvorov: {name: "알렉산드르 수보로프"}
+  napoleon: {name: "나폴레옹 보나파르트"}
+  beethoven: {name: "루트비히 판 베토벤"}
+  tolstoy: {name: "레프 톨스토이"}
+  curie: {name: "마리 퀴리"}
+  einstein: {name: "알베르트 아인슈타인"}
+  tesla: {name: "니콜라 테슬라"}
+  zhukov: {name: "게오르기 주코프"}
+  picasso: {name: "파블로 피카소"}
+  turing: {name: "앨런 튜링"}
+  korolev: {name: "세르게이 코롤료프"}
+improvements:
+  road: {name: "흙길"}
+  road_stone: {name: "포장도로"}
+  road_asphalt: {name: "아스팔트 도로"}
+  railroad: {name: "철도"}
+  bridge_wood: {name: "나무다리"}
+  farm: {name: "관개"}
+  bridge_stone: {name: "돌다리"}
+  bridge_steel: {name: "철교"}
+  mine: {name: "광산"}
+  deep_quarry: {name: "깊은 채석장"}
+  clear_forest: {name: "숲 개간"}
+  plant_forest: {name: "숲 조성"}
+  drain_swamp: {name: "습지 배수"}
+  canal: {name: "운하"}
+  divert: {name: "강 물길 돌리기"}
+  dam: {name: "댐"}
+  saplings: {name: "묘목"}
+  dam_works: {name: "댐"}
+  airfield: {name: "비행장"}
+  wind_farm: {name: "풍력 단지"}
+  solar_plant: {name: "태양광 발전소"}
+  nuclear_station: {name: "원자력 발전소"}
+  tidal_plant: {name: "조력 발전소"}
+  power_line: {name: "송전선"}
+  oil_pipeline: {name: "석유 파이프라인"}
+  plantation_grapes: {name: "포도원"}
+  gas_pipeline: {name: "가스 파이프라인"}
+  plantation_olives: {name: "올리브 농원"}
+  oil_pipeline_subsea: {name: "해저 석유 파이프라인"}
+  plantation_bananas: {name: "바나나 농장"}
+  gas_pipeline_subsea: {name: "해저 가스 파이프라인"}
+  plantation_sugar: {name: "사탕수수 농장"}
+  plantation_cotton: {name: "목화 농장"}
+  plantation_tea: {name: "차 농장"}
+  plantation_coffee: {name: "커피·카카오 농장"}
+  plantation_spices: {name: "향신료 농장"}
+  plantation_tobacco: {name: "담배 농장"}
+  plantation_silk: {name: "양잠장"}
+  signal_fire: {name: "봉화대"}
+  watchtower: {name: "망루"}
+natural_wonders:
+  everest: {name: "에베레스트산"}
+  fuji: {name: "후지산"}
+  mariana_trench: {name: "마리아나 해구"}
+  grand_canyon: {name: "그랜드 캐니언"}
+  baikal: {name: "바이칼호"}
+  victoria_falls: {name: "빅토리아 폭포"}
+  great_barrier_reef: {name: "그레이트 배리어 리프"}
+  kilimanjaro: {name: "킬리만자로"}
+  siwa_oasis: {name: "시와 오아시스"}
+  uluru: {name: "울루루"}
+  valley_of_geysers: {name: "간헐천 계곡"}
+  dead_sea: {name: "사해"}
+  amazon: {name: "아마존 열대우림"}
+resources:
+  fish: {name: "물고기"}
+  wheat: {name: "밀"}
+  game: {name: "사냥감"}
+  horses: {name: "말"}
+  coal: {name: "석탄"}
+  gold: {name: "금"}
+  gems: {name: "보석"}
+  diamonds: {name: "다이아몬드"}
+  furs: {name: "모피"}
+  oil: {name: "석유"}
+  natural_gas: {name: "천연가스"}
+  iron: {name: "철"}
+  niter: {name: "초석"}
+  rubber: {name: "고무"}
+  uranium: {name: "우라늄"}
+  aluminum: {name: "알루미늄"}
+  quartz: {name: "석영"}
+  copper: {name: "구리"}
+  lithium: {name: "리튬"}
+  silicon_wafers: {name: "실리콘 웨이퍼"}
+  stone: {name: "석재"}
+  microchips: {name: "마이크로칩"}
+  plastics: {name: "플라스틱"}
+  marble: {name: "대리석"}
+  salt: {name: "소금"}
+  sheep: {name: "양"}
+  pearls: {name: "진주"}
+  grapes: {name: "포도"}
+  olives: {name: "올리브"}
+  bananas: {name: "바나나"}
+  sugar: {name: "설탕"}
+  cotton: {name: "목화"}
+  tea: {name: "차"}
+  coffee: {name: "커피와 카카오"}
+  spices: {name: "향신료"}
+  tobacco: {name: "담배"}
+  silk: {name: "비단"}
+soils:
+  chernozem: {name: "체르노젬"}
+  loam: {name: "양토"}
+  clay: {name: "점토"}
+  sand: {name: "모래"}
+  rock: {name: "암반"}
+  volcanic: {name: "화산토"}
+  peat: {name: "이탄"}
+  permafrost: {name: "영구 동토"}
+specialists:
+  entertainer: {name: "연예인"}
+  scientist: {name: "과학자"}
+  engineer: {name: "기술자"}
+  merchant: {name: "상인"}
+  priest: {name: "성직자"}
+  artist: {name: "예술가"}
+techs:
+  alphabet: {name: "알파벳"}
+  bronze_working: {name: "청동 기술"}
+  ceremonial_burial: {name: "장례 의식"}
+  horseback_riding: {name: "기마술"}
+  masonry: {name: "석조 기술"}
+  pottery: {name: "도기"}
+  warrior_code: {name: "전사의 규율"}
+  the_wheel: {name: "바퀴"}
+  iron_working: {name: "철기 기술"}
+  map_making: {name: "지도 제작"}
+  writing: {name: "문자"}
+  code_of_laws: {name: "법전"}
+  mathematics: {name: "수학"}
+  currency: {name: "화폐"}
+  mysticism: {name: "신비주의"}
+  monarchy: {name: "군주제"}
+  literacy: {name: "문해력"}
+  trade: {name: "교역"}
+  philosophy: {name: "철학"}
+  history: {name: "역사"}
+  astronomy: {name: "천문학"}
+  construction: {name: "건축"}
+  seafaring: {name: "연안 항해"}
+  bridge_building: {name: "교량 건설"}
+  geology: {name: "지질학"}
+  mining: {name: "채광"}
+  feudalism: {name: "봉건제"}
+  crop_rotation: {name: "윤작"}
+  forestry: {name: "임업"}
+  the_republic: {name: "공화제"}
+  medicine: {name: "의학"}
+  banking: {name: "은행업"}
+  university: {name: "대학"}
+  chivalry: {name: "기사도"}
+  monotheism: {name: "유일신교"}
+  navigation: {name: "항해술"}
+  invention: {name: "발명"}
+  gunpowder: {name: "화약"}
+  physics: {name: "물리학"}
+  theory_of_gravity: {name: "중력 이론"}
+  scientific_theory: {name: "과학 이론"}
+  printing_press: {name: "인쇄기"}
+  democracy: {name: "민주주의"}
+  metallurgy: {name: "야금학"}
+  chemistry: {name: "화학"}
+  magnetism: {name: "자기학"}
+  economics: {name: "경제학"}
+  steam_engine: {name: "증기 기관"}
+  railroad: {name: "철도"}
+  industrialization: {name: "산업화"}
+  vulcanization: {name: "가황"}
+  conscription: {name: "징병제"}
+  seismology: {name: "지진학"}
+  electricity: {name: "전기"}
+  archaeology: {name: "고고학"}
+  steel: {name: "강철"}
+  refining: {name: "정제"}
+  the_corporation: {name: "기업"}
+  electronics: {name: "전자 공학"}
+  atomic_theory: {name: "원자론"}
+  combustion: {name: "내연 기관"}
+  replaceable_parts: {name: "호환 부품"}
+  sanitation: {name: "위생"}
+  automobile: {name: "자동차"}
+  offshore_engineering: {name: "해양 공학"}
+  plastics: {name: "플라스틱"}
+  flight: {name: "비행"}
+  radio: {name: "무선"}
+  mass_production: {name: "대량 생산"}
+  advanced_flight: {name: "고등 비행"}
+  rocketry: {name: "로켓 공학"}
+  semiconductors: {name: "반도체"}
+  integrated_circuits: {name: "집적 회로"}
+  nuclear_fission: {name: "핵분열"}
+  computers: {name: "컴퓨터"}
+  jet_propulsion: {name: "제트 추진"}
+  space_flight: {name: "우주 비행"}
+  combined_arms: {name: "제병 협동"}
+  nuclear_power: {name: "원자력"}
+  recycling: {name: "재활용"}
+  satellites: {name: "인공위성"}
+  the_internet: {name: "인터넷"}
+  robotics: {name: "로봇 공학"}
+  lasers: {name: "레이저"}
+  genetic_engineering: {name: "유전 공학"}
+  renewable_energy: {name: "재생 에너지"}
+  stealth: {name: "스텔스"}
+  drones: {name: "드론"}
+  artificial_intelligence: {name: "인공지능"}
+  mars_colonization: {name: "화성 식민지화"}
+  superconductors: {name: "초전도체"}
+  nanotechnology: {name: "나노 기술"}
+  fusion_power: {name: "핵융합 에너지"}
+  climate_engineering: {name: "기후 공학"}
+  advanced_robotics: {name: "전투 로봇 공학"}
+  arcology: {name: "아콜로지"}
+terrain:
+  deep_ocean: {name: "심해"}
+  ocean: {name: "대양"}
+  shallow_sea: {name: "얕은 바다"}
+  lake: {name: "호수"}
+  grassland: {name: "초원"}
+  plains: {name: "평원"}
+  steppe: {name: "스텝"}
+  desert: {name: "사막"}
+  oasis: {name: "오아시스"}
+  tundra: {name: "툰드라"}
+  arctic: {name: "극지"}
+  palm_grove: {name: "야자나무 숲"}
+  forest: {name: "숲"}
+  taiga: {name: "타이가"}
+  jungle: {name: "정글"}
+  swamp: {name: "습지"}
+  hills: {name: "언덕"}
+  mountains: {name: "산"}
+  canyon: {name: "협곡"}
+  volcano: {name: "화산"}
+  lava: {name: "용암"}
+  basalt: {name: "용암 지대"}
+  snow_mountains: {name: "설산"}
+units:
+  settlers: {name: "개척자"}
+  scout: {name: "정찰병"}
+  workers: {name: "일꾼"}
+  engineers: {name: "공병"}
+  robot_engineer: {name: "로봇 공병"}
+  geologist: {name: "지질학자"}
+  caravan: {name: "대상"}
+  warriors: {name: "전사"}
+  missionary: {name: "선교사"}
+  phalanx: {name: "팔랑크스"}
+  inquisitor: {name: "이단 심문관"}
+  prophet: {name: "예언자"}
+  archers: {name: "궁수"}
+  crossbowmen: {name: "석궁병"}
+  warakaq: {name: "와라카크"}
+  horsemen: {name: "기마병"}
+  chariot: {name: "전차"}
+  trebuchet: {name: "트레뷰셋"}
+  legion: {name: "군단"}
+  catapult: {name: "투석기"}
+  pikemen: {name: "창병"}
+  knights: {name: "기사"}
+  conquistadors: {name: "콘키스타도르"}
+  musketeers: {name: "머스킷병"}
+  cannon: {name: "대포"}
+  infantry: {name: "보병"}
+  mech_infantry: {name: "기계화 보병"}
+  marines: {name: "해병대"}
+  paratroopers: {name: "공수부대"}
+  riflemen: {name: "소총병"}
+  cavalry: {name: "기병대"}
+  tank: {name: "탱크"}
+  modern_armor: {name: "현대 기갑"}
+  anti_aircraft: {name: "대공포"}
+  unmanned_tank: {name: "무인 탱크"}
+  sam: {name: "지대공 미사일"}
+  rocket_artillery: {name: "로켓 포병"}
+  artillery: {name: "포병"}
+  combat_robot: {name: "전투 로봇"}
+  helicopter: {name: "헬리콥터"}
+  trireme: {name: "트라이림"}
+  waka: {name: "와카"}
+  caravel: {name: "캐러벨"}
+  trade_ship: {name: "상선"}
+  galleon: {name: "갤리온"}
+  transport: {name: "수송선"}
+  pipelayer: {name: "파이프 부설선"}
+  destroyer: {name: "구축함"}
+  frigate: {name: "프리깃"}
+  battleship: {name: "전함"}
+  minas_geraes: {name: "미나스 제라이스"}
+  ironclad: {name: "철갑선"}
+  submarine: {name: "잠수함"}
+  nuclear_submarine: {name: "핵잠수함"}
+  carrier: {name: "항공모함"}
+  missile_cruiser: {name: "미사일 순양함"}
+  fighter: {name: "전투기"}
+  jet_fighter: {name: "제트 전투기"}
+  ai_interceptor: {name: "AI 요격기"}
+  bomber: {name: "폭격기"}
+  stealth_bomber: {name: "스텔스 폭격기"}
+  cruise_missile: {name: "순항 미사일"}
+  drone: {name: "드론"}
+  strike_drone: {name: "공격 드론"}
+  nuclear_missile: {name: "핵미사일"}
+  ballistic_missile: {name: "탄도 미사일"}
+  icbm: {name: "ICBM"}
+  praetorians: {name: "근위대"}
+  hoplites: {name: "호플리테스"}
+  war_chariot: {name: "전투 마차"}
+  chu_ko_nu: {name: "제갈노"}
+  keshig: {name: "케식"}
+  jaguar_warriors: {name: "재규어 전사"}
+  longbowmen: {name: "장궁병"}
+  cossacks: {name: "코사크"}
+  samurai: {name: "사무라이"}
+  great_scientist: {name: "위대한 과학자"}
+  war_elephant: {name: "전투 코끼리"}
+  great_engineer: {name: "위대한 기술자"}
+  great_general: {name: "위대한 장군"}
+  great_prophet: {name: "위대한 예언자"}
+  great_artist: {name: "위대한 예술가"}
+  mamluks: {name: "맘루크"}
+  garde_imperiale: {name: "황실 근위대"}
+  panzer: {name: "판처"}
+  tercio: {name: "테르시오"}
+  p51_mustang: {name: "P-51 머스탱"}
+  impi: {name: "임피"}
+generators:
+  archipelago: {name: "군도"}
+  continents: {name: "대륙"}
+  pangaea: {name: "판게아"}

@@ -12,11 +12,16 @@ const SOUNDS_PATH: String = "res://assets/build/sounds.json"
 const INDEX_PATH: String = "res://assets/build/index.json"
 const SETTINGS_PATH: String = "user://settings.cfg"
 const POLL_SECONDS: float = 1.0
+const AUTO_LANGUAGE: String = "auto"
+const DEFAULT_LANGUAGE: String = "en"
 
 var data: GameData = GameData.new()
 var sounds: Dictionary = {}
 var index: Dictionary = {}
-var language: String = "ru"
+## Language setting as saved: AUTO_LANGUAGE (follow the system) or a language id.
+var language_setting: String = AUTO_LANGUAGE
+## The language texts are shown in (resolved from language_setting).
+var language: String = DEFAULT_LANGUAGE
 var sound_enabled: bool = true
 var auto_reload: bool = true
 
@@ -27,9 +32,10 @@ var _poll_left: float = POLL_SECONDS
 func _ready() -> void:
 	var cfg := ConfigFile.new()
 	if cfg.load(SETTINGS_PATH) == OK:
-		language = str(cfg.get_value("ui", "language", language))
+		language_setting = str(cfg.get_value("ui", "language", language_setting))
 		sound_enabled = bool(cfg.get_value("ui", "sound", sound_enabled))
 	reload()
+	language = resolve_language(language_setting)
 
 
 func _process(delta: float) -> void:
@@ -69,15 +75,31 @@ func reload() -> bool:
 func save_settings() -> void:
 	var cfg := ConfigFile.new()
 	cfg.load(SETTINGS_PATH)
-	cfg.set_value("ui", "language", language)
+	cfg.set_value("ui", "language", language_setting)
 	cfg.set_value("ui", "sound", sound_enabled)
 	cfg.save(SETTINGS_PATH)
 
 
+## Sets and saves the language: a language id, or AUTO_LANGUAGE for the system one.
 func set_language(lang: String) -> void:
-	language = lang
+	language_setting = lang
+	language = resolve_language(lang)
 	save_settings()
 	language_changed.emit()
+
+
+## The language id shown for a setting: the system language for AUTO_LANGUAGE
+## when the game has it, else English; an unknown id also falls back to English.
+func resolve_language(setting: String) -> String:
+	if setting == AUTO_LANGUAGE:
+		return system_language()
+	return setting if data.has_language(setting) else DEFAULT_LANGUAGE
+
+
+## The OS interface language when the game has it, else English.
+func system_language() -> String:
+	var lang: String = OS.get_locale_language()
+	return lang if data.has_language(lang) else DEFAULT_LANGUAGE
 
 
 ## Localized name (or another localized field) of a data item.

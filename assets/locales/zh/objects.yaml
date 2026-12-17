@@ -1,0 +1,655 @@
+# Chinese (Simplified) names of game objects (see tools/locales.py for the keys).
+beliefs:
+  tithe: {name: "什一税"}
+  world_church: {name: "世界教会"}
+  pilgrimage: {name: "朝圣"}
+  church_property: {name: "教会财产"}
+  lay_ministry: {name: "平信徒事工"}
+  holy_order: {name: "神圣修会"}
+  scripture: {name: "经文"}
+  stewardship: {name: "管家精神"}
+  choral_music: {name: "合唱音乐"}
+  feed_the_world: {name: "养育世界"}
+  work_ethic: {name: "职业道德"}
+  scholarship: {name: "学术"}
+  monastic_isolation: {name: "隐修"}
+  religious_community: {name: "宗教社区"}
+  warrior_monks: {name: "武僧"}
+  zeal: {name: "狂热"}
+  pagoda: {name: "佛塔"}
+  meeting_house: {name: "礼拜堂"}
+  minaret: {name: "宣礼塔"}
+  stupa: {name: "窣堵坡"}
+  great_cathedral: {name: "宏伟大教堂"}
+  missionary_zeal: {name: "传教热忱"}
+  itinerant_preachers: {name: "巡回传道者"}
+  religious_unity: {name: "宗教统一"}
+  defender_of_the_faith: {name: "信仰守护者"}
+  crusade: {name: "十字军"}
+buildings:
+  palace: {name: "宫殿"}
+  monument: {name: "纪念碑"}
+  granary: {name: "粮仓"}
+  watermill: {name: "水磨"}
+  windmill: {name: "风车"}
+  park: {name: "公园"}
+  apartment_block: {name: "公寓楼"}
+  railway_station: {name: "火车站"}
+  hospital: {name: "医院"}
+  sewer_system: {name: "下水道"}
+  flood_barrier: {name: "防洪堤"}
+  arcology: {name: "生态建筑"}
+  city_walls: {name: "城墙"}
+  sdi_shield: {name: "导弹防御"}
+  castle: {name: "城堡"}
+  temple: {name: "神庙"}
+  aqueduct: {name: "引水渠"}
+  barracks: {name: "兵营"}
+  arsenal: {name: "兵工厂"}
+  military_academy: {name: "军事学院"}
+  museum: {name: "博物馆"}
+  stadium: {name: "体育场"}
+  archaeological_museum: {name: "考古博物馆"}
+  cinema: {name: "电影院"}
+  library: {name: "图书馆"}
+  university: {name: "大学"}
+  workshop: {name: "工坊"}
+  factory: {name: "工厂"}
+  industrial_warehouse: {name: "工业仓库"}
+  steel_mill: {name: "钢铁厂"}
+  coal_power_plant: {name: "燃煤电厂"}
+  oil_power_plant: {name: "燃油电厂"}
+  solar_farm: {name: "太阳能电站"}
+  fusion_plant: {name: "聚变电厂"}
+  gas_power_plant: {name: "燃气电厂"}
+  nuclear_plant: {name: "核电站"}
+  carbon_capture: {name: "碳捕集厂"}
+  wafer_plant: {name: "硅晶圆厂"}
+  chip_fab: {name: "芯片厂"}
+  marketplace: {name: "市场"}
+  petrochemical_plant: {name: "石化厂"}
+  airport: {name: "机场"}
+  printing_house: {name: "印刷所"}
+  observatory: {name: "天文台"}
+  research_lab: {name: "研究实验室"}
+  bank: {name: "银行"}
+  stock_exchange: {name: "证券交易所"}
+  shopping_mall: {name: "购物中心"}
+  shrine: {name: "神祠"}
+  monastery: {name: "修道院"}
+  cathedral: {name: "大教堂"}
+  amphitheater: {name: "圆形剧场"}
+  lighthouse: {name: "灯塔"}
+  oil_terminal: {name: "石油码头"}
+  seaport: {name: "海港"}
+  lng_terminal: {name: "液化天然气码头"}
+  pyramids: {name: "金字塔"}
+  stonehenge: {name: "巨石阵"}
+  ziggurat: {name: "大金字形神塔"}
+  great_library: {name: "大图书馆"}
+  colossus: {name: "巨像"}
+  oracle: {name: "神谕"}
+  parthenon: {name: "帕特农神庙"}
+  great_wall: {name: "长城"}
+  pharos: {name: "亚历山大灯塔"}
+  hanging_gardens: {name: "空中花园"}
+  triumphal_arch: {name: "凯旋门"}
+  academy_of_sciences: {name: "科学院"}
+  grand_opera: {name: "大歌剧院"}
+  motherland_monument: {name: "祖国母亲雕像"}
+  palace_of_science: {name: "科学宫"}
+  palace_of_the_people: {name: "人民宫"}
+  hagia_sophia: {name: "圣索菲亚大教堂"}
+  angkor_wat: {name: "吴哥窟"}
+  machu_picchu: {name: "马丘比丘"}
+  himeji_castle: {name: "姬路城"}
+  sistine_chapel: {name: "西斯廷礼拜堂"}
+  taj_mahal: {name: "泰姬陵"}
+  st_basils: {name: "圣瓦西里大教堂"}
+  porcelain_tower: {name: "大报恩寺琉璃塔"}
+  manhattan_project: {name: "曼哈顿计划"}
+  satellite_launch: {name: "卫星发射"}
+  moon_landing: {name: "登月"}
+  space_colony: {name: "火星殖民地"}
+  eiffel_tower: {name: "埃菲尔铁塔"}
+  big_ben: {name: "大本钟"}
+  statue_of_liberty: {name: "自由女神像"}
+  trans_siberian: {name: "西伯利亚大铁路"}
+  panama_canal: {name: "巴拿马运河"}
+  empire_state: {name: "帝国大厦"}
+  hoover_dam: {name: "胡佛水坝"}
+  kola_borehole: {name: "科拉超深钻孔"}
+  sydney_opera: {name: "悉尼歌剧院"}
+  apollo_program: {name: "阿波罗计划"}
+  internet_hub: {name: "互联网"}
+  large_hadron_collider: {name: "大型强子对撞机"}
+  burj_khalifa: {name: "哈利法塔"}
+  iss: {name: "国际空间站"}
+  space_elevator: {name: "太空电梯"}
+  fusion_reactor: {name: "ITER 聚变反应堆"}
+  arcology_city: {name: "生态建筑城市"}
+  film_studio: {name: "电影制片厂"}
+  madrasa: {name: "伊斯兰学校"}
+  tlachtli: {name: "球场"}
+  examination_hall: {name: "贡院"}
+  sphinx: {name: "狮身人面像"}
+  royal_dockyard: {name: "皇家船坞"}
+  chateau: {name: "酒庄"}
+  hansa: {name: "汉萨"}
+  agora: {name: "阿哥拉"}
+  stepwell: {name: "阶梯井"}
+  dojo: {name: "道场"}
+  ordu: {name: "斡耳朵"}
+  thermae: {name: "公共浴场"}
+  lavra: {name: "大修道院"}
+  mission: {name: "传教站"}
+  ikanda: {name: "伊坎达"}
+  sambadrome: {name: "桑巴大道"}
+  qullqa: {name: "库尔卡"}
+  marae: {name: "会堂"}
+civics:
+  oral_tradition: {name: "口述传统", card: {name: "说书人"}}
+  craftsmanship: {name: "技艺", card: {name: "徭役"}}
+  early_empire: {name: "早期帝国", card: {name: "测量员"}}
+  military_tradition: {name: "军事传统", card: {name: "斯巴达教育"}}
+  drama_and_poetry: {name: "戏剧与诗歌", card: {name: "赞助"}}
+  state_workforce: {name: "国家劳动力", card: {name: "公共工程"}}
+  political_philosophy: {name: "政治哲学", card: {name: "魅力领袖"}}
+  theology: {name: "神学", card: {name: "君权神授"}}
+  naval_tradition: {name: "海军传统", card: {name: "海洋产业"}}
+  guilds: {name: "行会", card: {name: "城市特许状"}}
+  humanism: {name: "人文主义", card: {name: "理性主义"}}
+  exploration: {name: "探险", card: {name: "强征入伍"}}
+  mercantilism: {name: "重商主义", card: {name: "贸易联盟"}}
+  the_enlightenment: {name: "启蒙运动", card: {name: "自由探索"}}
+  civil_engineering: {name: "土木工程", card: {name: "城市规划"}}
+  nationalism: {name: "民族主义", card: {name: "全民征召"}}
+  colonialism: {name: "殖民主义", card: {name: "殖民事务局"}}
+  civil_service: {name: "文官制度", card: {name: "官僚制"}}
+  urbanization: {name: "城市化", card: {name: "公共住房"}}
+  ideology: {name: "意识形态", card: {name: "宣传"}}
+  suffrage: {name: "选举权", card: {name: "普选"}}
+  class_struggle: {name: "阶级斗争", card: {name: "五年计划"}}
+  totalitarianism: {name: "极权主义", card: {name: "戒严"}}
+  mobilization: {name: "动员", card: {name: "征兵"}}
+  cold_war: {name: "冷战", card: {name: "军事研究"}}
+  cultural_heritage: {name: "文化遗产", card: {name: "遗产旅游"}}
+  professional_sports: {name: "职业体育", card: {name: "体育传媒"}}
+  rapid_deployment: {name: "快速部署", card: {name: "战略空军"}}
+  globalization: {name: "全球化", card: {name: "市场经济"}}
+  environmentalism: {name: "环保主义", card: {name: "生态旅游"}}
+  social_media: {name: "社交媒体", card: {name: "网络社区"}}
+  digital_democracy: {name: "数字民主", card: {name: "电子政务"}}
+  corporate_libertarianism: {name: "企业自由意志主义", card: {name: "放松管制"}}
+  post_scarcity: {name: "后稀缺", card: {name: "自动化经济"}}
+civilizations:
+  romans: {name: "罗马", leader: "凯撒", ability: {name: "罗马精神", description: "区域建造速度提高 20%。"}}
+  egyptians: {name: "埃及", leader: "拉美西斯", ability: {name: "尼罗河建造者", description: "奇观建造速度提高 20%。"}}
+  greeks: {name: "希腊", leader: "亚历山大", ability: {name: "柏拉图的理想国", description: "文化 +15%。"}}
+  russians: {name: "俄罗斯", leader: "伊凡", ability: {name: "俄罗斯母亲", description: "冻土和针叶林地块生产力 +1。"}}
+  chinese: {name: "中国", leader: "秦始皇", ability: {name: "王朝更替", description: "科研 +10%。"}}
+  mongols: {name: "蒙古", leader: "铁木真", ability: {name: "草原骑兵", description: "所有单位攻击 +10%。"}}
+  aztecs: {name: "阿兹特克", leader: "蒙特祖玛", ability: {name: "五个太阳的传说", description: "信仰 +20%。"}}
+  english: {name: "英格兰", leader: "伊丽莎白", ability: {name: "世界工厂", description: "船只移动力 +1。"}}
+  japanese: {name: "日本", leader: "德川", ability: {name: "武士道", description: "所有单位防御 +15%。"}}
+  indians: {name: "印度", leader: "阿育王", ability: {name: "达摩", description: "每座城市满意市民 +1；信仰 +10%。"}}
+  arabs: {name: "阿拉伯", leader: "萨拉丁", ability: {name: "智慧宫", description: "科研 +10%，信仰 +10%。"}}
+  french: {name: "法国", leader: "拿破仑", ability: {name: "壮游", description: "奇观建造速度提高 15%；文化 +10%。"}}
+  germans: {name: "德国", leader: "俾斯麦", ability: {name: "工业强国", description: "生产力 +10%。"}}
+  spanish: {name: "西班牙", leader: "伊莎贝拉", ability: {name: "珍宝船队", description: "金币 +15%；船只移动力 +1。"}}
+  americans: {name: "美国", leader: "林肯", ability: {name: "开国元勋", description: "各地国家支持 +5；金币 +10%。"}}
+  zulus: {name: "祖鲁", leader: "恰卡", ability: {name: "阿马布托", description: "所有单位攻击 +15%。"}}
+  brazilians: {name: "巴西", leader: "佩德罗二世", ability: {name: "亚马孙", description: "雨林地块食物 +1；文化 +10%。"}}
+  incas: {name: "印加", leader: "帕查库特克", ability: {name: "梯田农业", description: "丘陵食物 +1。"}}
+  polynesians: {name: "波利尼西亚", leader: "库佩", ability: {name: "传统航海术", description: "海军单位移动力 +1；海洋地块食物 +1。"}}
+  barbarians: {name: "强盗", leader: "强盗头目"}
+districts:
+  city_center: {name: "市中心"}
+  residential: {name: "住宅区"}
+  campus: {name: "学院"}
+  industrial: {name: "工业区"}
+  commercial: {name: "商业中心"}
+  holy_site: {name: "圣地"}
+  theater: {name: "剧院广场"}
+  encampment: {name: "军营"}
+  harbor: {name: "港口"}
+  spaceport: {name: "航天中心"}
+  hydro_station: {name: "水电站"}
+  wonder: {name: "奇观"}
+eras:
+  ancient:
+    name: "远古时代"
+    features:
+      0: "城市规划出第一批区域：学院、圣地、军营、港口。"
+      1: "最早的世界奇观：金字塔、巨石阵、巨像。"
+      2: "青铜与铁武装起第一批军队：方阵、弓箭手、战车。"
+      3: "神祠与神庙汇聚信仰，形成万神殿。"
+  classical:
+    name: "古典时代"
+    features:
+      0: "君主制：第一个真正的政府。"
+      1: "石板路、桥梁和运河改变地图。"
+      2: "剧院广场和大图书馆传播文化。"
+      3: "地质学家勘探大地；深层采石场触及隐藏矿藏。"
+  medieval:
+    name: "中世纪"
+    features:
+      0: "共和制：贸易与科学先于刀剑。"
+      1: "一神教：大教堂、宗教审判官和信仰教义。"
+      2: "火药带来火枪手；城堡加固城市。"
+      3: "航海术：轻快帆船和大帆船横渡大洋。"
+  renaissance:
+    name: "文艺复兴"
+    features:
+      0: "民主制成为可能。"
+      1: "印刷机、博物馆和天文台加速科学与文化。"
+      2: "大炮和护卫舰统治陆地与海洋。"
+      3: "大航海与重商主义的时代。"
+  industrial:
+    name: "工业时代"
+    features:
+      0: "铁路将军队和货物运往大陆各处。"
+      1: "工厂、钢铁厂、燃煤和燃油电厂。"
+      2: "管道、水坝和水电站。"
+      3: "民族主义与殖民主义：线膛枪兵、火炮、战列舰。"
+  modern:
+    name: "现代"
+    features:
+      0: "航空：机场、战斗机和轰炸机。"
+      1: "大规模生产：坦克、天然气管道、每座城市都通电。"
+      2: "意识形态：共产主义和法西斯主义加入政府选项。"
+      3: "医院和下水道让城市得以成长。"
+  atomic:
+    name: "原子时代"
+    features:
+      0: "原子：核电站与核武器。"
+      1: "太空竞赛：航天中心、火箭、登月。"
+      2: "半导体：晶圆厂和芯片厂生产微芯片。"
+      3: "世界议会召开，文化胜利成为可能。"
+  information:
+    name: "信息时代"
+    features:
+      0: "互联网和社交媒体连接世界。"
+      1: "战场上的机器人与无人机。"
+      2: "可再生能源：太阳能、风能和潮汐电站。"
+      3: "卫星与迈向火星的第一步。"
+  future:
+    name: "近未来"
+    features:
+      0: "聚变能源与超导体。"
+      1: "生态建筑：整座城市容纳于一栋建筑中。"
+      2: "气候工程：碳捕集与防洪堤。"
+      3: "太空电梯与后稀缺社会。"
+features:
+  river: {name: "河流"}
+  delta: {name: "三角洲"}
+governments:
+  anarchy: {name: "无政府"}
+  despotism: {name: "专制"}
+  monarchy: {name: "君主制"}
+  republic: {name: "共和制"}
+  democracy: {name: "民主制"}
+  communism: {name: "共产主义"}
+  fascism: {name: "法西斯主义"}
+great_people:
+  imhotep: {name: "伊姆霍特普"}
+  sun_tzu: {name: "孙子"}
+  zoroaster: {name: "琐罗亚斯德"}
+  laozi: {name: "老子"}
+  homer: {name: "荷马"}
+  archimedes: {name: "阿基米德"}
+  hypatia: {name: "希帕提娅"}
+  vitruvius: {name: "维特鲁威"}
+  hannibal: {name: "汉尼拔·巴卡"}
+  sappho: {name: "萨福"}
+  avicenna: {name: "伊本·西那"}
+  el_cid: {name: "熙德"}
+  joan_of_arc: {name: "圣女贞德"}
+  adi_shankara: {name: "商羯罗"}
+  francis: {name: "亚西西的方济各"}
+  sergius: {name: "拉多涅日的谢尔盖"}
+  li_bai: {name: "李白"}
+  galileo: {name: "伽利略·伽利雷"}
+  newton: {name: "艾萨克·牛顿"}
+  brunelleschi: {name: "菲利波·布鲁内莱斯基"}
+  luther: {name: "马丁·路德"}
+  leonardo: {name: "列奥纳多·达·芬奇"}
+  shakespeare: {name: "威廉·莎士比亚"}
+  lomonosov: {name: "米哈伊尔·罗蒙诺索夫"}
+  mendeleev: {name: "德米特里·门捷列夫"}
+  watt: {name: "詹姆斯·瓦特"}
+  eiffel: {name: "古斯塔夫·埃菲尔"}
+  suvorov: {name: "亚历山大·苏沃洛夫"}
+  napoleon: {name: "拿破仑·波拿巴"}
+  beethoven: {name: "路德维希·凡·贝多芬"}
+  tolstoy: {name: "列夫·托尔斯泰"}
+  curie: {name: "玛丽·居里"}
+  einstein: {name: "阿尔伯特·爱因斯坦"}
+  tesla: {name: "尼古拉·特斯拉"}
+  zhukov: {name: "格奥尔吉·朱可夫"}
+  picasso: {name: "巴勃罗·毕加索"}
+  turing: {name: "艾伦·图灵"}
+  korolev: {name: "谢尔盖·科罗廖夫"}
+improvements:
+  road: {name: "土路"}
+  road_stone: {name: "石板路"}
+  road_asphalt: {name: "柏油路"}
+  railroad: {name: "铁路"}
+  bridge_wood: {name: "木桥"}
+  farm: {name: "灌溉"}
+  bridge_stone: {name: "石桥"}
+  bridge_steel: {name: "钢桥"}
+  mine: {name: "矿山"}
+  deep_quarry: {name: "深层采石场"}
+  clear_forest: {name: "砍伐森林"}
+  plant_forest: {name: "植树造林"}
+  drain_swamp: {name: "排干沼泽"}
+  canal: {name: "运河"}
+  divert: {name: "河流改道"}
+  dam: {name: "水坝"}
+  saplings: {name: "幼苗"}
+  dam_works: {name: "水坝"}
+  airfield: {name: "机场跑道"}
+  wind_farm: {name: "风电场"}
+  solar_plant: {name: "太阳能电站"}
+  nuclear_station: {name: "核电站"}
+  tidal_plant: {name: "潮汐电站"}
+  power_line: {name: "输电线"}
+  oil_pipeline: {name: "石油管道"}
+  plantation_grapes: {name: "葡萄园"}
+  gas_pipeline: {name: "天然气管道"}
+  plantation_olives: {name: "橄榄园"}
+  oil_pipeline_subsea: {name: "海底石油管道"}
+  plantation_bananas: {name: "香蕉种植园"}
+  gas_pipeline_subsea: {name: "海底天然气管道"}
+  plantation_sugar: {name: "甘蔗种植园"}
+  plantation_cotton: {name: "棉花种植园"}
+  plantation_tea: {name: "茶园"}
+  plantation_coffee: {name: "咖啡与可可种植园"}
+  plantation_spices: {name: "香料种植园"}
+  plantation_tobacco: {name: "烟草种植园"}
+  plantation_silk: {name: "养蚕场"}
+  signal_fire: {name: "烽火台"}
+  watchtower: {name: "瞭望塔"}
+natural_wonders:
+  everest: {name: "珠穆朗玛峰"}
+  fuji: {name: "富士山"}
+  mariana_trench: {name: "马里亚纳海沟"}
+  grand_canyon: {name: "科罗拉多大峡谷"}
+  baikal: {name: "贝加尔湖"}
+  victoria_falls: {name: "维多利亚瀑布"}
+  great_barrier_reef: {name: "大堡礁"}
+  kilimanjaro: {name: "乞力马扎罗山"}
+  siwa_oasis: {name: "锡瓦绿洲"}
+  uluru: {name: "乌鲁鲁"}
+  valley_of_geysers: {name: "间歇泉谷"}
+  dead_sea: {name: "死海"}
+  amazon: {name: "亚马孙雨林"}
+resources:
+  fish: {name: "鱼"}
+  wheat: {name: "小麦"}
+  game: {name: "猎物"}
+  horses: {name: "马"}
+  coal: {name: "煤"}
+  gold: {name: "黄金"}
+  gems: {name: "宝石"}
+  diamonds: {name: "钻石"}
+  furs: {name: "毛皮"}
+  oil: {name: "石油"}
+  natural_gas: {name: "天然气"}
+  iron: {name: "铁"}
+  niter: {name: "硝石"}
+  rubber: {name: "橡胶"}
+  uranium: {name: "铀"}
+  aluminum: {name: "铝"}
+  quartz: {name: "石英"}
+  copper: {name: "铜"}
+  lithium: {name: "锂"}
+  silicon_wafers: {name: "硅晶圆"}
+  stone: {name: "石料"}
+  microchips: {name: "微芯片"}
+  plastics: {name: "塑料"}
+  marble: {name: "大理石"}
+  salt: {name: "盐"}
+  sheep: {name: "羊"}
+  pearls: {name: "珍珠"}
+  grapes: {name: "葡萄"}
+  olives: {name: "橄榄"}
+  bananas: {name: "香蕉"}
+  sugar: {name: "糖"}
+  cotton: {name: "棉花"}
+  tea: {name: "茶叶"}
+  coffee: {name: "咖啡与可可"}
+  spices: {name: "香料"}
+  tobacco: {name: "烟草"}
+  silk: {name: "丝绸"}
+soils:
+  chernozem: {name: "黑钙土"}
+  loam: {name: "壤土"}
+  clay: {name: "黏土"}
+  sand: {name: "沙土"}
+  rock: {name: "岩石"}
+  volcanic: {name: "火山土"}
+  peat: {name: "泥炭"}
+  permafrost: {name: "永久冻土"}
+specialists:
+  entertainer: {name: "艺人"}
+  scientist: {name: "科学家"}
+  engineer: {name: "工程师"}
+  merchant: {name: "商人"}
+  priest: {name: "祭司"}
+  artist: {name: "艺术家"}
+techs:
+  alphabet: {name: "字母"}
+  bronze_working: {name: "青铜器"}
+  ceremonial_burial: {name: "丧葬仪式"}
+  horseback_riding: {name: "骑术"}
+  masonry: {name: "石工术"}
+  pottery: {name: "制陶术"}
+  warrior_code: {name: "武士准则"}
+  the_wheel: {name: "车轮"}
+  iron_working: {name: "铁器"}
+  map_making: {name: "制图术"}
+  writing: {name: "书写"}
+  code_of_laws: {name: "法典"}
+  mathematics: {name: "数学"}
+  currency: {name: "货币"}
+  mysticism: {name: "神秘主义"}
+  monarchy: {name: "君主制"}
+  literacy: {name: "读写能力"}
+  trade: {name: "贸易"}
+  philosophy: {name: "哲学"}
+  history: {name: "历史"}
+  astronomy: {name: "天文学"}
+  construction: {name: "建筑学"}
+  seafaring: {name: "近海航行"}
+  bridge_building: {name: "桥梁建造"}
+  geology: {name: "地质学"}
+  mining: {name: "采矿"}
+  feudalism: {name: "封建制度"}
+  crop_rotation: {name: "轮作"}
+  forestry: {name: "林业"}
+  the_republic: {name: "共和制"}
+  medicine: {name: "医学"}
+  banking: {name: "银行业"}
+  university: {name: "大学"}
+  chivalry: {name: "骑士精神"}
+  monotheism: {name: "一神教"}
+  navigation: {name: "航海术"}
+  invention: {name: "发明"}
+  gunpowder: {name: "火药"}
+  physics: {name: "物理学"}
+  theory_of_gravity: {name: "万有引力"}
+  scientific_theory: {name: "科学理论"}
+  printing_press: {name: "印刷机"}
+  democracy: {name: "民主制"}
+  metallurgy: {name: "冶金学"}
+  chemistry: {name: "化学"}
+  magnetism: {name: "磁学"}
+  economics: {name: "经济学"}
+  steam_engine: {name: "蒸汽机"}
+  railroad: {name: "铁路"}
+  industrialization: {name: "工业化"}
+  vulcanization: {name: "硫化"}
+  conscription: {name: "征兵制"}
+  seismology: {name: "地震学"}
+  electricity: {name: "电力"}
+  archaeology: {name: "考古学"}
+  steel: {name: "钢铁"}
+  refining: {name: "炼油"}
+  the_corporation: {name: "公司"}
+  electronics: {name: "电子学"}
+  atomic_theory: {name: "原子论"}
+  combustion: {name: "内燃机"}
+  replaceable_parts: {name: "可替换零件"}
+  sanitation: {name: "卫生设施"}
+  automobile: {name: "汽车"}
+  offshore_engineering: {name: "海洋工程"}
+  plastics: {name: "塑料"}
+  flight: {name: "飞行"}
+  radio: {name: "无线电"}
+  mass_production: {name: "大规模生产"}
+  advanced_flight: {name: "高级飞行"}
+  rocketry: {name: "火箭技术"}
+  semiconductors: {name: "半导体"}
+  integrated_circuits: {name: "集成电路"}
+  nuclear_fission: {name: "核裂变"}
+  computers: {name: "计算机"}
+  jet_propulsion: {name: "喷气推进"}
+  space_flight: {name: "航天"}
+  combined_arms: {name: "合成兵种"}
+  nuclear_power: {name: "核能"}
+  recycling: {name: "回收利用"}
+  satellites: {name: "卫星"}
+  the_internet: {name: "互联网"}
+  robotics: {name: "机器人学"}
+  lasers: {name: "激光"}
+  genetic_engineering: {name: "基因工程"}
+  renewable_energy: {name: "可再生能源"}
+  stealth: {name: "隐形技术"}
+  drones: {name: "无人机"}
+  artificial_intelligence: {name: "人工智能"}
+  mars_colonization: {name: "火星殖民"}
+  superconductors: {name: "超导体"}
+  nanotechnology: {name: "纳米技术"}
+  fusion_power: {name: "聚变能"}
+  climate_engineering: {name: "气候工程"}
+  advanced_robotics: {name: "战斗机器人学"}
+  arcology: {name: "生态建筑"}
+terrain:
+  deep_ocean: {name: "深海"}
+  ocean: {name: "海洋"}
+  shallow_sea: {name: "浅海"}
+  lake: {name: "湖泊"}
+  grassland: {name: "草原"}
+  plains: {name: "平原"}
+  steppe: {name: "草原荒漠"}
+  desert: {name: "沙漠"}
+  oasis: {name: "绿洲"}
+  tundra: {name: "冻土"}
+  arctic: {name: "极地"}
+  palm_grove: {name: "棕榈林"}
+  forest: {name: "森林"}
+  taiga: {name: "针叶林"}
+  jungle: {name: "雨林"}
+  swamp: {name: "沼泽"}
+  hills: {name: "丘陵"}
+  mountains: {name: "山脉"}
+  canyon: {name: "峡谷"}
+  volcano: {name: "火山"}
+  lava: {name: "熔岩"}
+  basalt: {name: "熔岩原"}
+  snow_mountains: {name: "雪山"}
+units:
+  settlers: {name: "开拓者"}
+  scout: {name: "侦察兵"}
+  workers: {name: "工人"}
+  engineers: {name: "工兵"}
+  robot_engineer: {name: "机器人工兵"}
+  geologist: {name: "地质学家"}
+  caravan: {name: "商队"}
+  warriors: {name: "勇士"}
+  missionary: {name: "传教士"}
+  phalanx: {name: "方阵"}
+  inquisitor: {name: "宗教审判官"}
+  prophet: {name: "先知"}
+  archers: {name: "弓箭手"}
+  crossbowmen: {name: "弩手"}
+  warakaq: {name: "瓦拉卡克"}
+  horsemen: {name: "骑手"}
+  chariot: {name: "战车"}
+  trebuchet: {name: "投石机"}
+  legion: {name: "军团"}
+  catapult: {name: "弩炮"}
+  pikemen: {name: "长矛兵"}
+  knights: {name: "骑士"}
+  conquistadors: {name: "征服者"}
+  musketeers: {name: "火枪手"}
+  cannon: {name: "加农炮"}
+  infantry: {name: "步兵"}
+  mech_infantry: {name: "机械化步兵"}
+  marines: {name: "海军陆战队"}
+  paratroopers: {name: "伞兵"}
+  riflemen: {name: "线膛枪兵"}
+  cavalry: {name: "骑兵"}
+  tank: {name: "坦克"}
+  modern_armor: {name: "现代装甲"}
+  anti_aircraft: {name: "高射炮"}
+  unmanned_tank: {name: "无人坦克"}
+  sam: {name: "防空导弹"}
+  rocket_artillery: {name: "火箭炮"}
+  artillery: {name: "火炮"}
+  combat_robot: {name: "战斗机器人"}
+  helicopter: {name: "直升机"}
+  trireme: {name: "三列桨座战船"}
+  waka: {name: "瓦卡独木舟"}
+  caravel: {name: "轻快帆船"}
+  trade_ship: {name: "商船"}
+  galleon: {name: "大帆船"}
+  transport: {name: "运输船"}
+  pipelayer: {name: "铺管船"}
+  destroyer: {name: "驱逐舰"}
+  frigate: {name: "护卫舰"}
+  battleship: {name: "战列舰"}
+  minas_geraes: {name: "米纳斯吉拉斯号"}
+  ironclad: {name: "铁甲舰"}
+  submarine: {name: "潜艇"}
+  nuclear_submarine: {name: "核潜艇"}
+  carrier: {name: "航空母舰"}
+  missile_cruiser: {name: "导弹巡洋舰"}
+  fighter: {name: "战斗机"}
+  jet_fighter: {name: "喷气式战斗机"}
+  ai_interceptor: {name: "AI 拦截机"}
+  bomber: {name: "轰炸机"}
+  stealth_bomber: {name: "隐形轰炸机"}
+  cruise_missile: {name: "巡航导弹"}
+  drone: {name: "无人机"}
+  strike_drone: {name: "攻击无人机"}
+  nuclear_missile: {name: "核导弹"}
+  ballistic_missile: {name: "弹道导弹"}
+  icbm: {name: "洲际弹道导弹"}
+  praetorians: {name: "禁卫军"}
+  hoplites: {name: "重装步兵"}
+  war_chariot: {name: "战争马车"}
+  chu_ko_nu: {name: "诸葛连弩"}
+  keshig: {name: "怯薛"}
+  jaguar_warriors: {name: "美洲豹战士"}
+  longbowmen: {name: "长弓手"}
+  cossacks: {name: "哥萨克"}
+  samurai: {name: "武士"}
+  great_scientist: {name: "大科学家"}
+  war_elephant: {name: "战象"}
+  great_engineer: {name: "大工程师"}
+  great_general: {name: "大将军"}
+  great_prophet: {name: "大先知"}
+  great_artist: {name: "大艺术家"}
+  mamluks: {name: "马穆鲁克"}
+  garde_imperiale: {name: "帝国近卫军"}
+  panzer: {name: "装甲车"}
+  tercio: {name: "西班牙方阵"}
+  p51_mustang: {name: "P-51 野马"}
+  impi: {name: "因皮"}
+generators:
+  archipelago: {name: "群岛"}
+  continents: {name: "大陆"}
+  pangaea: {name: "盘古大陆"}

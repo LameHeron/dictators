@@ -1,0 +1,655 @@
+# Vietnamese names of game objects (see tools/locales.py for the keys).
+beliefs:
+  tithe: {name: "Thuế thập phân"}
+  world_church: {name: "Giáo hội thế giới"}
+  pilgrimage: {name: "Hành hương"}
+  church_property: {name: "Tài sản giáo hội"}
+  lay_ministry: {name: "Mục vụ giáo dân"}
+  holy_order: {name: "Dòng tu thánh"}
+  scripture: {name: "Kinh sách"}
+  stewardship: {name: "Quản gia"}
+  choral_music: {name: "Thánh ca"}
+  feed_the_world: {name: "Nuôi thế giới"}
+  work_ethic: {name: "Đạo đức lao động"}
+  scholarship: {name: "Học thuật"}
+  monastic_isolation: {name: "Tu viện ẩn dật"}
+  religious_community: {name: "Cộng đồng tôn giáo"}
+  warrior_monks: {name: "Võ tăng"}
+  zeal: {name: "Nhiệt thành"}
+  pagoda: {name: "Chùa tháp"}
+  meeting_house: {name: "Nhà hội"}
+  minaret: {name: "Tháp giáo đường"}
+  stupa: {name: "Bảo tháp"}
+  great_cathedral: {name: "Đại thánh đường"}
+  missionary_zeal: {name: "Nhiệt huyết truyền giáo"}
+  itinerant_preachers: {name: "Nhà giảng đạo lưu động"}
+  religious_unity: {name: "Thống nhất tôn giáo"}
+  defender_of_the_faith: {name: "Người bảo vệ đức tin"}
+  crusade: {name: "Thập tự chinh"}
+buildings:
+  palace: {name: "Cung điện"}
+  monument: {name: "Đài tưởng niệm"}
+  granary: {name: "Kho thóc"}
+  watermill: {name: "Cối xay nước"}
+  windmill: {name: "Cối xay gió"}
+  park: {name: "Công viên"}
+  apartment_block: {name: "Chung cư"}
+  railway_station: {name: "Nhà ga"}
+  hospital: {name: "Bệnh viện"}
+  sewer_system: {name: "Hệ thống cống"}
+  flood_barrier: {name: "Đê chắn lũ"}
+  arcology: {name: "Tòa nhà sinh thái"}
+  city_walls: {name: "Tường thành"}
+  sdi_shield: {name: "Phòng thủ tên lửa"}
+  castle: {name: "Lâu đài"}
+  temple: {name: "Đền thờ"}
+  aqueduct: {name: "Cầu dẫn nước"}
+  barracks: {name: "Trại lính"}
+  arsenal: {name: "Kho vũ khí"}
+  military_academy: {name: "Học viện quân sự"}
+  museum: {name: "Bảo tàng"}
+  stadium: {name: "Sân vận động"}
+  archaeological_museum: {name: "Bảo tàng khảo cổ"}
+  cinema: {name: "Rạp chiếu phim"}
+  library: {name: "Thư viện"}
+  university: {name: "Đại học"}
+  workshop: {name: "Xưởng"}
+  factory: {name: "Nhà máy"}
+  industrial_warehouse: {name: "Kho công nghiệp"}
+  steel_mill: {name: "Nhà máy thép"}
+  coal_power_plant: {name: "Nhà máy nhiệt điện than"}
+  oil_power_plant: {name: "Nhà máy nhiệt điện dầu"}
+  solar_farm: {name: "Trang trại điện mặt trời"}
+  fusion_plant: {name: "Nhà máy nhiệt hạch"}
+  gas_power_plant: {name: "Nhà máy điện khí"}
+  nuclear_plant: {name: "Nhà máy điện hạt nhân"}
+  carbon_capture: {name: "Nhà máy thu giữ carbon"}
+  wafer_plant: {name: "Nhà máy tấm silicon"}
+  chip_fab: {name: "Nhà máy chip"}
+  marketplace: {name: "Chợ"}
+  petrochemical_plant: {name: "Nhà máy hóa dầu"}
+  airport: {name: "Sân bay"}
+  printing_house: {name: "Nhà in"}
+  observatory: {name: "Đài thiên văn"}
+  research_lab: {name: "Phòng thí nghiệm"}
+  bank: {name: "Ngân hàng"}
+  stock_exchange: {name: "Sở giao dịch chứng khoán"}
+  shopping_mall: {name: "Trung tâm mua sắm"}
+  shrine: {name: "Miếu"}
+  monastery: {name: "Tu viện"}
+  cathedral: {name: "Nhà thờ lớn"}
+  amphitheater: {name: "Đấu trường"}
+  lighthouse: {name: "Ngọn hải đăng"}
+  oil_terminal: {name: "Bến dầu"}
+  seaport: {name: "Hải cảng"}
+  lng_terminal: {name: "Bến LNG"}
+  pyramids: {name: "Kim tự tháp"}
+  stonehenge: {name: "Stonehenge"}
+  ziggurat: {name: "Đại Ziggurat"}
+  great_library: {name: "Đại thư viện"}
+  colossus: {name: "Tượng khổng lồ"}
+  oracle: {name: "Nhà tiên tri"}
+  parthenon: {name: "Đền Parthenon"}
+  great_wall: {name: "Vạn Lý Trường Thành"}
+  pharos: {name: "Hải đăng Alexandria"}
+  hanging_gardens: {name: "Vườn treo"}
+  triumphal_arch: {name: "Khải hoàn môn"}
+  academy_of_sciences: {name: "Viện Hàn lâm Khoa học"}
+  grand_opera: {name: "Nhà hát lớn"}
+  motherland_monument: {name: "Tượng Mẹ Tổ quốc"}
+  palace_of_science: {name: "Cung khoa học"}
+  palace_of_the_people: {name: "Cung nhân dân"}
+  hagia_sophia: {name: "Hagia Sophia"}
+  angkor_wat: {name: "Angkor Wat"}
+  machu_picchu: {name: "Machu Picchu"}
+  himeji_castle: {name: "Thành Himeji"}
+  sistine_chapel: {name: "Nhà nguyện Sistine"}
+  taj_mahal: {name: "Taj Mahal"}
+  st_basils: {name: "Nhà thờ Thánh Basil"}
+  porcelain_tower: {name: "Tháp sứ"}
+  manhattan_project: {name: "Dự án Manhattan"}
+  satellite_launch: {name: "Phóng vệ tinh"}
+  moon_landing: {name: "Đổ bộ Mặt Trăng"}
+  space_colony: {name: "Thuộc địa sao Hỏa"}
+  eiffel_tower: {name: "Tháp Eiffel"}
+  big_ben: {name: "Big Ben"}
+  statue_of_liberty: {name: "Tượng Nữ thần Tự do"}
+  trans_siberian: {name: "Đường sắt xuyên Siberia"}
+  panama_canal: {name: "Kênh đào Panama"}
+  empire_state: {name: "Tòa nhà Empire State"}
+  hoover_dam: {name: "Đập Hoover"}
+  kola_borehole: {name: "Giếng khoan siêu sâu Kola"}
+  sydney_opera: {name: "Nhà hát Opera Sydney"}
+  apollo_program: {name: "Chương trình Apollo"}
+  internet_hub: {name: "Internet"}
+  large_hadron_collider: {name: "Máy gia tốc hạt lớn"}
+  burj_khalifa: {name: "Burj Khalifa"}
+  iss: {name: "Trạm Vũ trụ Quốc tế"}
+  space_elevator: {name: "Thang máy vũ trụ"}
+  fusion_reactor: {name: "Lò phản ứng nhiệt hạch ITER"}
+  arcology_city: {name: "Thành phố sinh thái"}
+  film_studio: {name: "Xưởng phim"}
+  madrasa: {name: "Madrasa"}
+  tlachtli: {name: "Tlachtli"}
+  examination_hall: {name: "Trường thi"}
+  sphinx: {name: "Tượng Nhân sư"}
+  royal_dockyard: {name: "Xưởng đóng tàu hoàng gia"}
+  chateau: {name: "Lâu đài Pháp"}
+  hansa: {name: "Hansa"}
+  agora: {name: "Agora"}
+  stepwell: {name: "Giếng bậc thang"}
+  dojo: {name: "Võ đường"}
+  ordu: {name: "Ordu"}
+  thermae: {name: "Nhà tắm công cộng"}
+  lavra: {name: "Đại tu viện"}
+  mission: {name: "Trạm truyền giáo"}
+  ikanda: {name: "Ikanda"}
+  sambadrome: {name: "Sambódromo"}
+  qullqa: {name: "Qullqa"}
+  marae: {name: "Marae"}
+civics:
+  oral_tradition: {name: "Truyền khẩu", card: {name: "Người kể chuyện"}}
+  craftsmanship: {name: "Nghề thủ công", card: {name: "Lao dịch"}}
+  early_empire: {name: "Đế chế sơ khai", card: {name: "Người đo đạc"}}
+  military_tradition: {name: "Truyền thống quân sự", card: {name: "Agoge"}}
+  drama_and_poetry: {name: "Kịch và thơ", card: {name: "Bảo trợ nghệ thuật"}}
+  state_workforce: {name: "Lao động nhà nước", card: {name: "Công trình công cộng"}}
+  political_philosophy: {name: "Triết học chính trị", card: {name: "Lãnh tụ lôi cuốn"}}
+  theology: {name: "Thần học", card: {name: "Thiên mệnh"}}
+  naval_tradition: {name: "Truyền thống hải quân", card: {name: "Công nghiệp hàng hải"}}
+  guilds: {name: "Phường hội", card: {name: "Hiến chương đô thị"}}
+  humanism: {name: "Chủ nghĩa nhân văn", card: {name: "Chủ nghĩa duy lý"}}
+  exploration: {name: "Thám hiểm", card: {name: "Bắt lính"}}
+  mercantilism: {name: "Chủ nghĩa trọng thương", card: {name: "Liên minh thương mại"}}
+  the_enlightenment: {name: "Thời Khai sáng", card: {name: "Tự do tìm tòi"}}
+  civil_engineering: {name: "Kỹ thuật dân dụng", card: {name: "Quy hoạch đô thị"}}
+  nationalism: {name: "Chủ nghĩa dân tộc", card: {name: "Tổng tuyển quân"}}
+  colonialism: {name: "Chủ nghĩa thực dân", card: {name: "Sở thuộc địa"}}
+  civil_service: {name: "Công vụ", card: {name: "Bộ máy quan liêu"}}
+  urbanization: {name: "Đô thị hóa", card: {name: "Nhà ở xã hội"}}
+  ideology: {name: "Hệ tư tưởng", card: {name: "Tuyên truyền"}}
+  suffrage: {name: "Quyền bầu cử", card: {name: "Phổ thông đầu phiếu"}}
+  class_struggle: {name: "Đấu tranh giai cấp", card: {name: "Kế hoạch 5 năm"}}
+  totalitarianism: {name: "Chủ nghĩa toàn trị", card: {name: "Thiết quân luật"}}
+  mobilization: {name: "Động viên", card: {name: "Nghĩa vụ quân sự"}}
+  cold_war: {name: "Chiến tranh Lạnh", card: {name: "Nghiên cứu quân sự"}}
+  cultural_heritage: {name: "Di sản văn hóa", card: {name: "Du lịch di sản"}}
+  professional_sports: {name: "Thể thao chuyên nghiệp", card: {name: "Truyền thông thể thao"}}
+  rapid_deployment: {name: "Triển khai nhanh", card: {name: "Không quân chiến lược"}}
+  globalization: {name: "Toàn cầu hóa", card: {name: "Kinh tế thị trường"}}
+  environmentalism: {name: "Chủ nghĩa môi trường", card: {name: "Du lịch sinh thái"}}
+  social_media: {name: "Mạng xã hội", card: {name: "Cộng đồng trực tuyến"}}
+  digital_democracy: {name: "Dân chủ số", card: {name: "Chính phủ điện tử"}}
+  corporate_libertarianism: {name: "Tự do doanh nghiệp", card: {name: "Bãi bỏ quy định"}}
+  post_scarcity: {name: "Hậu khan hiếm", card: {name: "Kinh tế tự động hóa"}}
+civilizations:
+  romans: {name: "La Mã", leader: "Caesar", ability: {name: "Tinh thần La Mã", description: "Khu vực xây nhanh hơn 20%."}}
+  egyptians: {name: "Ai Cập", leader: "Ramesses", ability: {name: "Thợ xây sông Nile", description: "Kỳ quan xây nhanh hơn 20%."}}
+  greeks: {name: "Hy Lạp", leader: "Alexandros", ability: {name: "Cộng hòa của Plato", description: "+15% văn hóa."}}
+  russians: {name: "Nga", leader: "Ivan", ability: {name: "Mẹ Nga", description: "Ô lãnh nguyên và rừng taiga +1 sản xuất."}}
+  chinese: {name: "Trung Hoa", leader: "Tần Thủy Hoàng", ability: {name: "Chu kỳ triều đại", description: "+10% khoa học."}}
+  mongols: {name: "Mông Cổ", leader: "Thiết Mộc Chân", ability: {name: "Kỵ binh thảo nguyên", description: "+10% tấn công cho mọi đơn vị."}}
+  aztecs: {name: "Aztec", leader: "Moctezuma", ability: {name: "Truyền thuyết năm mặt trời", description: "+20% đức tin."}}
+  english: {name: "Anh", leader: "Elizabeth", ability: {name: "Công xưởng thế giới", description: "Tàu +1 di chuyển."}}
+  japanese: {name: "Nhật Bản", leader: "Tokugawa", ability: {name: "Võ sĩ đạo", description: "+15% phòng thủ cho mọi đơn vị."}}
+  indians: {name: "Ấn Độ", leader: "Ashoka", ability: {name: "Dharma", description: "+1 dân hài lòng ở mỗi thành phố; +10% đức tin."}}
+  arabs: {name: "Ả Rập", leader: "Saladin", ability: {name: "Nhà Thông thái", description: "+10% khoa học, +10% đức tin."}}
+  french: {name: "Pháp", leader: "Napoléon", ability: {name: "Đại du hành", description: "Kỳ quan xây nhanh hơn 15%; +10% văn hóa."}}
+  germans: {name: "Đức", leader: "Bismarck", ability: {name: "Cường quốc công nghiệp", description: "+10% sản xuất."}}
+  spanish: {name: "Tây Ban Nha", leader: "Isabel", ability: {name: "Hạm đội kho báu", description: "+15% vàng; tàu +1 di chuyển."}}
+  americans: {name: "Mỹ", leader: "Lincoln", ability: {name: "Các nhà lập quốc", description: "+5 ủng hộ nhà nước khắp nơi; +10% vàng."}}
+  zulus: {name: "Zulu", leader: "Shaka", ability: {name: "Amabutho", description: "+15% tấn công cho mọi đơn vị."}}
+  brazilians: {name: "Brazil", leader: "Pedro II", ability: {name: "Amazon", description: "+1 lương thực trên ô rừng rậm; +10% văn hóa."}}
+  incas: {name: "Inca", leader: "Pachacuti", ability: {name: "Ruộng bậc thang", description: "+1 lương thực trên đồi."}}
+  polynesians: {name: "Polynesia", leader: "Kupe", ability: {name: "Đi biển truyền thống", description: "+1 di chuyển cho đơn vị hải quân; +1 lương thực trên ô đại dương."}}
+  barbarians: {name: "Thổ phỉ", leader: "Thủ lĩnh thổ phỉ"}
+districts:
+  city_center: {name: "Trung tâm thành phố"}
+  residential: {name: "Khu dân cư"}
+  campus: {name: "Khuôn viên học thuật"}
+  industrial: {name: "Khu công nghiệp"}
+  commercial: {name: "Trung tâm thương mại"}
+  holy_site: {name: "Thánh địa"}
+  theater: {name: "Quảng trường nhà hát"}
+  encampment: {name: "Doanh trại"}
+  harbor: {name: "Bến cảng"}
+  spaceport: {name: "Sân bay vũ trụ"}
+  hydro_station: {name: "Nhà máy thủy điện"}
+  wonder: {name: "Kỳ quan"}
+eras:
+  ancient:
+    name: "Thời cổ đại"
+    features:
+      0: "Các thành phố vạch ra khu vực đầu tiên: khuôn viên, thánh địa, doanh trại, bến cảng."
+      1: "Những kỳ quan thế giới đầu tiên: Kim tự tháp, Stonehenge, Tượng khổng lồ."
+      2: "Đồng và sắt trang bị cho những đội quân đầu tiên: phalanx, cung thủ, chiến xa."
+      3: "Miếu và đền thờ quy tụ đức tin thành một điện thần."
+  classical:
+    name: "Thời cổ điển"
+    features:
+      0: "Quân chủ: chính phủ thực sự đầu tiên."
+      1: "Đường lát đá, cầu và kênh đào thay đổi bản đồ."
+      2: "Quảng trường nhà hát và Đại thư viện lan tỏa văn hóa."
+      3: "Nhà địa chất thăm dò đất đai; mỏ đá sâu chạm tới mỏ ẩn."
+  medieval:
+    name: "Trung cổ"
+    features:
+      0: "Cộng hòa: thương mại và khoa học trước gươm giáo."
+      1: "Độc thần giáo: nhà thờ lớn, thẩm tra viên và giáo điều."
+      2: "Thuốc súng mang đến lính ngự lâm; lâu đài củng cố thành phố."
+      3: "Hàng hải: caravel và galleon vượt đại dương."
+  renaissance:
+    name: "Phục Hưng"
+    features:
+      0: "Dân chủ trở nên khả thi."
+      1: "Máy in, bảo tàng và đài thiên văn tăng tốc khoa học và văn hóa."
+      2: "Đại bác và khinh hạm thống trị đất liền và biển cả."
+      3: "Thời đại khám phá và chủ nghĩa trọng thương."
+  industrial:
+    name: "Thời công nghiệp"
+    features:
+      0: "Đường sắt chở quân và hàng hóa khắp lục địa."
+      1: "Nhà máy, nhà máy thép, nhiệt điện than và dầu."
+      2: "Đường ống, đập và nhà máy thủy điện."
+      3: "Chủ nghĩa dân tộc và thực dân: lính súng trường, pháo binh, thiết giáp hạm."
+  modern:
+    name: "Thời hiện đại"
+    features:
+      0: "Hàng không: sân bay, tiêm kích và máy bay ném bom."
+      1: "Sản xuất hàng loạt: xe tăng, đường ống khí và điện cho mọi thành phố."
+      2: "Hệ tư tưởng: cộng sản và phát xít gia nhập các chính thể."
+      3: "Bệnh viện và hệ thống cống giúp thành phố lớn lên."
+  atomic:
+    name: "Thời nguyên tử"
+    features:
+      0: "Nguyên tử: điện hạt nhân và vũ khí hạt nhân."
+      1: "Cuộc đua vũ trụ: sân bay vũ trụ, tên lửa, đổ bộ Mặt Trăng."
+      2: "Bán dẫn: nhà máy tấm silicon và nhà máy chip làm ra vi mạch."
+      3: "Đại hội Thế giới nhóm họp và chiến thắng văn hóa trở nên khả thi."
+  information:
+    name: "Thời thông tin"
+    features:
+      0: "Internet và mạng xã hội kết nối thế giới."
+      1: "Robot và máy bay không người lái trên chiến trường."
+      2: "Năng lượng tái tạo: điện mặt trời, gió và thủy triều."
+      3: "Vệ tinh và những bước đầu tiên tới sao Hỏa."
+  future:
+    name: "Tương lai gần"
+    features:
+      0: "Năng lượng nhiệt hạch và siêu dẫn."
+      1: "Tòa nhà sinh thái: cả thành phố trong một công trình."
+      2: "Kỹ thuật khí hậu: thu giữ carbon và đê chắn lũ."
+      3: "Thang máy vũ trụ và xã hội hậu khan hiếm."
+features:
+  river: {name: "Sông"}
+  delta: {name: "Châu thổ"}
+governments:
+  anarchy: {name: "Vô chính phủ"}
+  despotism: {name: "Chuyên chế"}
+  monarchy: {name: "Quân chủ"}
+  republic: {name: "Cộng hòa"}
+  democracy: {name: "Dân chủ"}
+  communism: {name: "Cộng sản"}
+  fascism: {name: "Phát xít"}
+great_people:
+  imhotep: {name: "Imhotep"}
+  sun_tzu: {name: "Tôn Tử"}
+  zoroaster: {name: "Zoroaster"}
+  laozi: {name: "Lão Tử"}
+  homer: {name: "Homer"}
+  archimedes: {name: "Archimedes"}
+  hypatia: {name: "Hypatia"}
+  vitruvius: {name: "Vitruvius"}
+  hannibal: {name: "Hannibal Barca"}
+  sappho: {name: "Sappho"}
+  avicenna: {name: "Avicenna"}
+  el_cid: {name: "El Cid"}
+  joan_of_arc: {name: "Jeanne d'Arc"}
+  adi_shankara: {name: "Adi Shankara"}
+  francis: {name: "Phanxicô Assisi"}
+  sergius: {name: "Sergius thành Radonezh"}
+  li_bai: {name: "Lý Bạch"}
+  galileo: {name: "Galileo Galilei"}
+  newton: {name: "Isaac Newton"}
+  brunelleschi: {name: "Filippo Brunelleschi"}
+  luther: {name: "Martin Luther"}
+  leonardo: {name: "Leonardo da Vinci"}
+  shakespeare: {name: "William Shakespeare"}
+  lomonosov: {name: "Mikhail Lomonosov"}
+  mendeleev: {name: "Dmitri Mendeleev"}
+  watt: {name: "James Watt"}
+  eiffel: {name: "Gustave Eiffel"}
+  suvorov: {name: "Alexander Suvorov"}
+  napoleon: {name: "Napoléon Bonaparte"}
+  beethoven: {name: "Ludwig van Beethoven"}
+  tolstoy: {name: "Lev Tolstoy"}
+  curie: {name: "Marie Curie"}
+  einstein: {name: "Albert Einstein"}
+  tesla: {name: "Nikola Tesla"}
+  zhukov: {name: "Georgy Zhukov"}
+  picasso: {name: "Pablo Picasso"}
+  turing: {name: "Alan Turing"}
+  korolev: {name: "Sergei Korolev"}
+improvements:
+  road: {name: "Đường đất"}
+  road_stone: {name: "Đường lát đá"}
+  road_asphalt: {name: "Đường nhựa"}
+  railroad: {name: "Đường sắt"}
+  bridge_wood: {name: "Cầu gỗ"}
+  farm: {name: "Thủy lợi"}
+  bridge_stone: {name: "Cầu đá"}
+  bridge_steel: {name: "Cầu thép"}
+  mine: {name: "Mỏ"}
+  deep_quarry: {name: "Mỏ đá sâu"}
+  clear_forest: {name: "Phát rừng"}
+  plant_forest: {name: "Trồng rừng"}
+  drain_swamp: {name: "Tiêu nước đầm lầy"}
+  canal: {name: "Kênh đào"}
+  divert: {name: "Nắn dòng sông"}
+  dam: {name: "Đập"}
+  saplings: {name: "Cây non"}
+  dam_works: {name: "Đập"}
+  airfield: {name: "Sân bay dã chiến"}
+  wind_farm: {name: "Trang trại gió"}
+  solar_plant: {name: "Nhà máy điện mặt trời"}
+  nuclear_station: {name: "Nhà máy điện hạt nhân"}
+  tidal_plant: {name: "Nhà máy điện thủy triều"}
+  power_line: {name: "Đường dây điện"}
+  oil_pipeline: {name: "Đường ống dầu"}
+  plantation_grapes: {name: "Vườn nho"}
+  gas_pipeline: {name: "Đường ống khí"}
+  plantation_olives: {name: "Vườn ô liu"}
+  oil_pipeline_subsea: {name: "Đường ống dầu dưới biển"}
+  plantation_bananas: {name: "Đồn điền chuối"}
+  gas_pipeline_subsea: {name: "Đường ống khí dưới biển"}
+  plantation_sugar: {name: "Đồn điền mía"}
+  plantation_cotton: {name: "Đồn điền bông"}
+  plantation_tea: {name: "Đồi chè"}
+  plantation_coffee: {name: "Đồn điền cà phê và ca cao"}
+  plantation_spices: {name: "Đồn điền gia vị"}
+  plantation_tobacco: {name: "Đồn điền thuốc lá"}
+  plantation_silk: {name: "Trại nuôi tằm"}
+  signal_fire: {name: "Đài lửa hiệu"}
+  watchtower: {name: "Tháp canh"}
+natural_wonders:
+  everest: {name: "Đỉnh Everest"}
+  fuji: {name: "Núi Phú Sĩ"}
+  mariana_trench: {name: "Rãnh Mariana"}
+  grand_canyon: {name: "Hẻm núi Lớn"}
+  baikal: {name: "Hồ Baikal"}
+  victoria_falls: {name: "Thác Victoria"}
+  great_barrier_reef: {name: "Rạn san hô Great Barrier"}
+  kilimanjaro: {name: "Kilimanjaro"}
+  siwa_oasis: {name: "Ốc đảo Siwa"}
+  uluru: {name: "Uluru"}
+  valley_of_geysers: {name: "Thung lũng mạch nước phun"}
+  dead_sea: {name: "Biển Chết"}
+  amazon: {name: "Rừng mưa Amazon"}
+resources:
+  fish: {name: "Cá"}
+  wheat: {name: "Lúa mì"}
+  game: {name: "Thú săn"}
+  horses: {name: "Ngựa"}
+  coal: {name: "Than"}
+  gold: {name: "Vàng"}
+  gems: {name: "Đá quý"}
+  diamonds: {name: "Kim cương"}
+  furs: {name: "Lông thú"}
+  oil: {name: "Dầu mỏ"}
+  natural_gas: {name: "Khí thiên nhiên"}
+  iron: {name: "Sắt"}
+  niter: {name: "Diêm tiêu"}
+  rubber: {name: "Cao su"}
+  uranium: {name: "Urani"}
+  aluminum: {name: "Nhôm"}
+  quartz: {name: "Thạch anh"}
+  copper: {name: "Đồng"}
+  lithium: {name: "Liti"}
+  silicon_wafers: {name: "Tấm silicon"}
+  stone: {name: "Đá"}
+  microchips: {name: "Vi mạch"}
+  plastics: {name: "Nhựa"}
+  marble: {name: "Cẩm thạch"}
+  salt: {name: "Muối"}
+  sheep: {name: "Cừu"}
+  pearls: {name: "Ngọc trai"}
+  grapes: {name: "Nho"}
+  olives: {name: "Ô liu"}
+  bananas: {name: "Chuối"}
+  sugar: {name: "Đường"}
+  cotton: {name: "Bông"}
+  tea: {name: "Chè"}
+  coffee: {name: "Cà phê và ca cao"}
+  spices: {name: "Gia vị"}
+  tobacco: {name: "Thuốc lá"}
+  silk: {name: "Tơ lụa"}
+soils:
+  chernozem: {name: "Đất đen"}
+  loam: {name: "Đất thịt"}
+  clay: {name: "Đất sét"}
+  sand: {name: "Cát"}
+  rock: {name: "Đá"}
+  volcanic: {name: "Đất núi lửa"}
+  peat: {name: "Than bùn"}
+  permafrost: {name: "Băng vĩnh cửu"}
+specialists:
+  entertainer: {name: "Người giải trí"}
+  scientist: {name: "Nhà khoa học"}
+  engineer: {name: "Kỹ sư"}
+  merchant: {name: "Thương nhân"}
+  priest: {name: "Tu sĩ"}
+  artist: {name: "Nghệ sĩ"}
+techs:
+  alphabet: {name: "Chữ cái"}
+  bronze_working: {name: "Đúc đồng"}
+  ceremonial_burial: {name: "Nghi lễ mai táng"}
+  horseback_riding: {name: "Cưỡi ngựa"}
+  masonry: {name: "Nề"}
+  pottery: {name: "Đồ gốm"}
+  warrior_code: {name: "Luật chiến binh"}
+  the_wheel: {name: "Bánh xe"}
+  iron_working: {name: "Rèn sắt"}
+  map_making: {name: "Vẽ bản đồ"}
+  writing: {name: "Chữ viết"}
+  code_of_laws: {name: "Bộ luật"}
+  mathematics: {name: "Toán học"}
+  currency: {name: "Tiền tệ"}
+  mysticism: {name: "Thần bí học"}
+  monarchy: {name: "Quân chủ"}
+  literacy: {name: "Biết chữ"}
+  trade: {name: "Thương mại"}
+  philosophy: {name: "Triết học"}
+  history: {name: "Lịch sử"}
+  astronomy: {name: "Thiên văn học"}
+  construction: {name: "Xây dựng"}
+  seafaring: {name: "Đi biển ven bờ"}
+  bridge_building: {name: "Xây cầu"}
+  geology: {name: "Địa chất học"}
+  mining: {name: "Khai mỏ"}
+  feudalism: {name: "Chế độ phong kiến"}
+  crop_rotation: {name: "Luân canh"}
+  forestry: {name: "Lâm nghiệp"}
+  the_republic: {name: "Cộng hòa"}
+  medicine: {name: "Y học"}
+  banking: {name: "Ngân hàng"}
+  university: {name: "Đại học"}
+  chivalry: {name: "Hiệp sĩ đạo"}
+  monotheism: {name: "Độc thần giáo"}
+  navigation: {name: "Hàng hải"}
+  invention: {name: "Phát minh"}
+  gunpowder: {name: "Thuốc súng"}
+  physics: {name: "Vật lý"}
+  theory_of_gravity: {name: "Thuyết hấp dẫn"}
+  scientific_theory: {name: "Lý thuyết khoa học"}
+  printing_press: {name: "Máy in"}
+  democracy: {name: "Dân chủ"}
+  metallurgy: {name: "Luyện kim"}
+  chemistry: {name: "Hóa học"}
+  magnetism: {name: "Từ học"}
+  economics: {name: "Kinh tế học"}
+  steam_engine: {name: "Động cơ hơi nước"}
+  railroad: {name: "Đường sắt"}
+  industrialization: {name: "Công nghiệp hóa"}
+  vulcanization: {name: "Lưu hóa"}
+  conscription: {name: "Nghĩa vụ quân sự"}
+  seismology: {name: "Địa chấn học"}
+  electricity: {name: "Điện"}
+  archaeology: {name: "Khảo cổ học"}
+  steel: {name: "Thép"}
+  refining: {name: "Lọc dầu"}
+  the_corporation: {name: "Tập đoàn"}
+  electronics: {name: "Điện tử"}
+  atomic_theory: {name: "Thuyết nguyên tử"}
+  combustion: {name: "Đốt trong"}
+  replaceable_parts: {name: "Linh kiện thay thế"}
+  sanitation: {name: "Vệ sinh"}
+  automobile: {name: "Ô tô"}
+  offshore_engineering: {name: "Kỹ thuật ngoài khơi"}
+  plastics: {name: "Nhựa"}
+  flight: {name: "Bay"}
+  radio: {name: "Vô tuyến"}
+  mass_production: {name: "Sản xuất hàng loạt"}
+  advanced_flight: {name: "Bay nâng cao"}
+  rocketry: {name: "Tên lửa học"}
+  semiconductors: {name: "Bán dẫn"}
+  integrated_circuits: {name: "Mạch tích hợp"}
+  nuclear_fission: {name: "Phân hạch hạt nhân"}
+  computers: {name: "Máy tính"}
+  jet_propulsion: {name: "Động cơ phản lực"}
+  space_flight: {name: "Bay vũ trụ"}
+  combined_arms: {name: "Hiệp đồng binh chủng"}
+  nuclear_power: {name: "Điện hạt nhân"}
+  recycling: {name: "Tái chế"}
+  satellites: {name: "Vệ tinh"}
+  the_internet: {name: "Internet"}
+  robotics: {name: "Người máy học"}
+  lasers: {name: "Laser"}
+  genetic_engineering: {name: "Kỹ thuật di truyền"}
+  renewable_energy: {name: "Năng lượng tái tạo"}
+  stealth: {name: "Tàng hình"}
+  drones: {name: "Máy bay không người lái"}
+  artificial_intelligence: {name: "Trí tuệ nhân tạo"}
+  mars_colonization: {name: "Thuộc địa hóa sao Hỏa"}
+  superconductors: {name: "Siêu dẫn"}
+  nanotechnology: {name: "Công nghệ nano"}
+  fusion_power: {name: "Năng lượng nhiệt hạch"}
+  climate_engineering: {name: "Kỹ thuật khí hậu"}
+  advanced_robotics: {name: "Robot chiến đấu"}
+  arcology: {name: "Tòa nhà sinh thái"}
+terrain:
+  deep_ocean: {name: "Biển sâu"}
+  ocean: {name: "Đại dương"}
+  shallow_sea: {name: "Biển nông"}
+  lake: {name: "Hồ"}
+  grassland: {name: "Đồng cỏ"}
+  plains: {name: "Đồng bằng"}
+  steppe: {name: "Thảo nguyên"}
+  desert: {name: "Sa mạc"}
+  oasis: {name: "Ốc đảo"}
+  tundra: {name: "Lãnh nguyên"}
+  arctic: {name: "Băng giá"}
+  palm_grove: {name: "Rừng cọ"}
+  forest: {name: "Rừng"}
+  taiga: {name: "Rừng taiga"}
+  jungle: {name: "Rừng rậm"}
+  swamp: {name: "Đầm lầy"}
+  hills: {name: "Đồi"}
+  mountains: {name: "Núi"}
+  canyon: {name: "Hẻm núi"}
+  volcano: {name: "Núi lửa"}
+  lava: {name: "Dung nham"}
+  basalt: {name: "Bãi dung nham"}
+  snow_mountains: {name: "Núi tuyết"}
+units:
+  settlers: {name: "Người khai hoang"}
+  scout: {name: "Trinh sát"}
+  workers: {name: "Thợ"}
+  engineers: {name: "Công binh"}
+  robot_engineer: {name: "Công binh robot"}
+  geologist: {name: "Nhà địa chất"}
+  caravan: {name: "Đoàn buôn"}
+  warriors: {name: "Chiến binh"}
+  missionary: {name: "Nhà truyền giáo"}
+  phalanx: {name: "Phalanx"}
+  inquisitor: {name: "Thẩm tra viên"}
+  prophet: {name: "Nhà tiên tri"}
+  archers: {name: "Cung thủ"}
+  crossbowmen: {name: "Nỏ thủ"}
+  warakaq: {name: "Warak'aq"}
+  horsemen: {name: "Kỵ sĩ"}
+  chariot: {name: "Chiến xa"}
+  trebuchet: {name: "Máy bắn đá"}
+  legion: {name: "Quân đoàn"}
+  catapult: {name: "Máy phóng"}
+  pikemen: {name: "Lính giáo dài"}
+  knights: {name: "Hiệp sĩ"}
+  conquistadors: {name: "Conquistador"}
+  musketeers: {name: "Lính ngự lâm"}
+  cannon: {name: "Đại bác"}
+  infantry: {name: "Bộ binh"}
+  mech_infantry: {name: "Bộ binh cơ giới"}
+  marines: {name: "Thủy quân lục chiến"}
+  paratroopers: {name: "Lính dù"}
+  riflemen: {name: "Lính súng trường"}
+  cavalry: {name: "Kỵ binh"}
+  tank: {name: "Xe tăng"}
+  modern_armor: {name: "Thiết giáp hiện đại"}
+  anti_aircraft: {name: "Pháo phòng không"}
+  unmanned_tank: {name: "Xe tăng không người lái"}
+  sam: {name: "Tên lửa đất đối không"}
+  rocket_artillery: {name: "Pháo phản lực"}
+  artillery: {name: "Pháo binh"}
+  combat_robot: {name: "Robot chiến đấu"}
+  helicopter: {name: "Trực thăng"}
+  trireme: {name: "Thuyền ba tầng chèo"}
+  waka: {name: "Waka"}
+  caravel: {name: "Caravel"}
+  trade_ship: {name: "Thuyền buôn"}
+  galleon: {name: "Galleon"}
+  transport: {name: "Tàu vận tải"}
+  pipelayer: {name: "Tàu rải ống"}
+  destroyer: {name: "Khu trục hạm"}
+  frigate: {name: "Khinh hạm"}
+  battleship: {name: "Thiết giáp hạm"}
+  minas_geraes: {name: "Minas Geraes"}
+  ironclad: {name: "Tàu bọc sắt"}
+  submarine: {name: "Tàu ngầm"}
+  nuclear_submarine: {name: "Tàu ngầm hạt nhân"}
+  carrier: {name: "Tàu sân bay"}
+  missile_cruiser: {name: "Tuần dương hạm tên lửa"}
+  fighter: {name: "Tiêm kích"}
+  jet_fighter: {name: "Tiêm kích phản lực"}
+  ai_interceptor: {name: "Máy bay đánh chặn AI"}
+  bomber: {name: "Máy bay ném bom"}
+  stealth_bomber: {name: "Máy bay ném bom tàng hình"}
+  cruise_missile: {name: "Tên lửa hành trình"}
+  drone: {name: "Drone"}
+  strike_drone: {name: "Drone tấn công"}
+  nuclear_missile: {name: "Tên lửa hạt nhân"}
+  ballistic_missile: {name: "Tên lửa đạn đạo"}
+  icbm: {name: "ICBM"}
+  praetorians: {name: "Cận vệ La Mã"}
+  hoplites: {name: "Hoplite"}
+  war_chariot: {name: "Xe chiến"}
+  chu_ko_nu: {name: "Gia Cát Nỏ"}
+  keshig: {name: "Keshig"}
+  jaguar_warriors: {name: "Chiến binh Báo đốm"}
+  longbowmen: {name: "Cung thủ cung dài"}
+  cossacks: {name: "Cozak"}
+  samurai: {name: "Samurai"}
+  great_scientist: {name: "Nhà khoa học vĩ đại"}
+  war_elephant: {name: "Voi chiến"}
+  great_engineer: {name: "Kỹ sư vĩ đại"}
+  great_general: {name: "Tướng vĩ đại"}
+  great_prophet: {name: "Nhà tiên tri vĩ đại"}
+  great_artist: {name: "Nghệ sĩ vĩ đại"}
+  mamluks: {name: "Mamluk"}
+  garde_imperiale: {name: "Vệ binh Hoàng gia"}
+  panzer: {name: "Panzer"}
+  tercio: {name: "Tercio"}
+  p51_mustang: {name: "P-51 Mustang"}
+  impi: {name: "Impi"}
+generators:
+  archipelago: {name: "Quần đảo"}
+  continents: {name: "Lục địa"}
+  pangaea: {name: "Pangaea"}

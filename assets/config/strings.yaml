@@ -37,6 +37,7 @@ strings:
   set_music:         { en: Music, ru: Музыка }
   set_music_volume:  { en: Music volume, ru: Громкость музыки }
   set_language:      { en: Language, ru: Язык }
+  set_language_auto: { en: "System (%s)", ru: "Системный (%s)" }
   set_advisor:       { en: Advisor tips, ru: Подсказки советника }
   set_autosave:      { en: Autosave, ru: Автосохранение }
   set_autosave_each: { en: Every turn, ru: Каждый ход }

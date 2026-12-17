@@ -109,7 +109,21 @@ func index_of(type_name: String, id: String) -> int:
 
 
 func config(key: String) -> Dictionary:
-	return _config.get(key, {})
+	var v: Variant = _config.get(key, {})
+	return v if v is Dictionary else {}
+
+
+## Interface languages from assets/config/languages.yaml: [{id, name}, ...].
+func languages() -> Array:
+	var v: Variant = _config.get("languages", [])
+	return v if v is Array else []
+
+
+func has_language(lang: String) -> bool:
+	for l: Variant in languages():
+		if l is Dictionary and str((l as Dictionary).get("id", "")) == lang:
+			return true
+	return false
 
 
 ## Rule value by dotted path, e.g. rule("city.min_distance").

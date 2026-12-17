@@ -1,0 +1,655 @@
+# Italian names of game objects (see tools/locales.py for the keys).
+beliefs:
+  tithe: {name: "Decima"}
+  world_church: {name: "Chiesa universale"}
+  pilgrimage: {name: "Pellegrinaggio"}
+  church_property: {name: "Beni ecclesiastici"}
+  lay_ministry: {name: "Ministero laico"}
+  holy_order: {name: "Ordine sacro"}
+  scripture: {name: "Sacre Scritture"}
+  stewardship: {name: "Amministrazione"}
+  choral_music: {name: "Musica corale"}
+  feed_the_world: {name: "Sfamare il mondo"}
+  work_ethic: {name: "Etica del lavoro"}
+  scholarship: {name: "Erudizione"}
+  monastic_isolation: {name: "Isolamento monastico"}
+  religious_community: {name: "Comunità religiosa"}
+  warrior_monks: {name: "Monaci guerrieri"}
+  zeal: {name: "Zelo"}
+  pagoda: {name: "Pagoda"}
+  meeting_house: {name: "Casa di riunione"}
+  minaret: {name: "Minareto"}
+  stupa: {name: "Stupa"}
+  great_cathedral: {name: "Grande cattedrale"}
+  missionary_zeal: {name: "Zelo missionario"}
+  itinerant_preachers: {name: "Predicatori itineranti"}
+  religious_unity: {name: "Unità religiosa"}
+  defender_of_the_faith: {name: "Difensore della fede"}
+  crusade: {name: "Crociata"}
+buildings:
+  palace: {name: "Palazzo"}
+  monument: {name: "Monumento"}
+  granary: {name: "Granaio"}
+  watermill: {name: "Mulino ad acqua"}
+  windmill: {name: "Mulino a vento"}
+  park: {name: "Parco"}
+  apartment_block: {name: "Condominio"}
+  railway_station: {name: "Stazione ferroviaria"}
+  hospital: {name: "Ospedale"}
+  sewer_system: {name: "Fognature"}
+  flood_barrier: {name: "Barriera anti-inondazione"}
+  arcology: {name: "Arcologia"}
+  city_walls: {name: "Mura cittadine"}
+  sdi_shield: {name: "Difesa missilistica"}
+  castle: {name: "Castello"}
+  temple: {name: "Tempio"}
+  aqueduct: {name: "Acquedotto"}
+  barracks: {name: "Caserma"}
+  arsenal: {name: "Arsenale"}
+  military_academy: {name: "Accademia militare"}
+  museum: {name: "Museo"}
+  stadium: {name: "Stadio"}
+  archaeological_museum: {name: "Museo archeologico"}
+  cinema: {name: "Cinema"}
+  library: {name: "Biblioteca"}
+  university: {name: "Università"}
+  workshop: {name: "Laboratorio artigiano"}
+  factory: {name: "Fabbrica"}
+  industrial_warehouse: {name: "Magazzino industriale"}
+  steel_mill: {name: "Acciaieria"}
+  coal_power_plant: {name: "Centrale a carbone"}
+  oil_power_plant: {name: "Centrale a petrolio"}
+  solar_farm: {name: "Parco solare"}
+  fusion_plant: {name: "Centrale a fusione"}
+  gas_power_plant: {name: "Centrale a gas"}
+  nuclear_plant: {name: "Centrale nucleare"}
+  carbon_capture: {name: "Impianto di cattura del carbonio"}
+  wafer_plant: {name: "Impianto di wafer di silicio"}
+  chip_fab: {name: "Fabbrica di microchip"}
+  marketplace: {name: "Mercato"}
+  petrochemical_plant: {name: "Impianto petrolchimico"}
+  airport: {name: "Aeroporto"}
+  printing_house: {name: "Tipografia"}
+  observatory: {name: "Osservatorio"}
+  research_lab: {name: "Laboratorio di ricerca"}
+  bank: {name: "Banca"}
+  stock_exchange: {name: "Borsa valori"}
+  shopping_mall: {name: "Centro commerciale"}
+  shrine: {name: "Santuario"}
+  monastery: {name: "Monastero"}
+  cathedral: {name: "Cattedrale"}
+  amphitheater: {name: "Anfiteatro"}
+  lighthouse: {name: "Faro"}
+  oil_terminal: {name: "Terminale petrolifero"}
+  seaport: {name: "Porto marittimo"}
+  lng_terminal: {name: "Terminale GNL"}
+  pyramids: {name: "Piramidi"}
+  stonehenge: {name: "Stonehenge"}
+  ziggurat: {name: "Grande Ziggurat"}
+  great_library: {name: "Grande Biblioteca"}
+  colossus: {name: "Colosso"}
+  oracle: {name: "Oracolo"}
+  parthenon: {name: "Partenone"}
+  great_wall: {name: "Grande Muraglia"}
+  pharos: {name: "Faro di Alessandria"}
+  hanging_gardens: {name: "Giardini pensili"}
+  triumphal_arch: {name: "Arco di trionfo"}
+  academy_of_sciences: {name: "Accademia delle Scienze"}
+  grand_opera: {name: "Grande Teatro dell'Opera"}
+  motherland_monument: {name: "Monumento alla Madre Patria"}
+  palace_of_science: {name: "Palazzo della Scienza"}
+  palace_of_the_people: {name: "Palazzo del Popolo"}
+  hagia_sophia: {name: "Santa Sofia"}
+  angkor_wat: {name: "Angkor Wat"}
+  machu_picchu: {name: "Machu Picchu"}
+  himeji_castle: {name: "Castello di Himeji"}
+  sistine_chapel: {name: "Cappella Sistina"}
+  taj_mahal: {name: "Taj Mahal"}
+  st_basils: {name: "Cattedrale di San Basilio"}
+  porcelain_tower: {name: "Torre di porcellana"}
+  manhattan_project: {name: "Progetto Manhattan"}
+  satellite_launch: {name: "Lancio del satellite"}
+  moon_landing: {name: "Allunaggio"}
+  space_colony: {name: "Colonia su Marte"}
+  eiffel_tower: {name: "Torre Eiffel"}
+  big_ben: {name: "Big Ben"}
+  statue_of_liberty: {name: "Statua della Libertà"}
+  trans_siberian: {name: "Transiberiana"}
+  panama_canal: {name: "Canale di Panama"}
+  empire_state: {name: "Empire State Building"}
+  hoover_dam: {name: "Diga di Hoover"}
+  kola_borehole: {name: "Pozzo superprofondo di Kola"}
+  sydney_opera: {name: "Opera House di Sydney"}
+  apollo_program: {name: "Programma Apollo"}
+  internet_hub: {name: "Internet"}
+  large_hadron_collider: {name: "Large Hadron Collider"}
+  burj_khalifa: {name: "Burj Khalifa"}
+  iss: {name: "Stazione Spaziale Internazionale"}
+  space_elevator: {name: "Ascensore spaziale"}
+  fusion_reactor: {name: "Reattore a fusione ITER"}
+  arcology_city: {name: "Città arcologia"}
+  film_studio: {name: "Studio cinematografico"}
+  madrasa: {name: "Madrasa"}
+  tlachtli: {name: "Tlachtli"}
+  examination_hall: {name: "Sala degli esami"}
+  sphinx: {name: "Sfinge"}
+  royal_dockyard: {name: "Cantiere reale"}
+  chateau: {name: "Château"}
+  hansa: {name: "Hansa"}
+  agora: {name: "Agorà"}
+  stepwell: {name: "Pozzo a gradini"}
+  dojo: {name: "Dojo"}
+  ordu: {name: "Ordu"}
+  thermae: {name: "Terme"}
+  lavra: {name: "Lavra"}
+  mission: {name: "Missione"}
+  ikanda: {name: "Ikanda"}
+  sambadrome: {name: "Sambodromo"}
+  qullqa: {name: "Qullqa"}
+  marae: {name: "Marae"}
+civics:
+  oral_tradition: {name: "Tradizione orale", card: {name: "Cantastorie"}}
+  craftsmanship: {name: "Artigianato", card: {name: "Corvée"}}
+  early_empire: {name: "Primo impero", card: {name: "Agrimensori"}}
+  military_tradition: {name: "Tradizione militare", card: {name: "Agoghé"}}
+  drama_and_poetry: {name: "Teatro e poesia", card: {name: "Mecenatismo"}}
+  state_workforce: {name: "Manodopera statale", card: {name: "Opere pubbliche"}}
+  political_philosophy: {name: "Filosofia politica", card: {name: "Leader carismatico"}}
+  theology: {name: "Teologia", card: {name: "Diritto divino"}}
+  naval_tradition: {name: "Tradizione navale", card: {name: "Industrie marittime"}}
+  guilds: {name: "Corporazioni", card: {name: "Statuti cittadini"}}
+  humanism: {name: "Umanesimo", card: {name: "Razionalismo"}}
+  exploration: {name: "Esplorazione", card: {name: "Arruolamento forzato"}}
+  mercantilism: {name: "Mercantilismo", card: {name: "Confederazione commerciale"}}
+  the_enlightenment: {name: "L'Illuminismo", card: {name: "Libera ricerca"}}
+  civil_engineering: {name: "Ingegneria civile", card: {name: "Urbanistica"}}
+  nationalism: {name: "Nazionalismo", card: {name: "Levée en masse"}}
+  colonialism: {name: "Colonialismo", card: {name: "Uffici coloniali"}}
+  civil_service: {name: "Pubblica amministrazione", card: {name: "Burocrazia"}}
+  urbanization: {name: "Urbanizzazione", card: {name: "Edilizia popolare"}}
+  ideology: {name: "Ideologia", card: {name: "Propaganda"}}
+  suffrage: {name: "Suffragio", card: {name: "Suffragio universale"}}
+  class_struggle: {name: "Lotta di classe", card: {name: "Piano quinquennale"}}
+  totalitarianism: {name: "Totalitarismo", card: {name: "Legge marziale"}}
+  mobilization: {name: "Mobilitazione", card: {name: "Coscrizione"}}
+  cold_war: {name: "Guerra fredda", card: {name: "Ricerca militare"}}
+  cultural_heritage: {name: "Patrimonio culturale", card: {name: "Turismo culturale"}}
+  professional_sports: {name: "Sport professionistico", card: {name: "Media sportivi"}}
+  rapid_deployment: {name: "Schieramento rapido", card: {name: "Aeronautica strategica"}}
+  globalization: {name: "Globalizzazione", card: {name: "Economia di mercato"}}
+  environmentalism: {name: "Ambientalismo", card: {name: "Ecoturismo"}}
+  social_media: {name: "Social media", card: {name: "Comunità online"}}
+  digital_democracy: {name: "Democrazia digitale", card: {name: "E-government"}}
+  corporate_libertarianism: {name: "Libertarismo aziendale", card: {name: "Deregolamentazione"}}
+  post_scarcity: {name: "Post-scarsità", card: {name: "Economia automatizzata"}}
+civilizations:
+  romans: {name: "Romani", leader: "Cesare", ability: {name: "Ingegneria romana", description: "I distretti si costruiscono il 20% più in fretta."}}
+  egyptians: {name: "Egizi", leader: "Ramses", ability: {name: "Costruttori del Nilo", description: "Le meraviglie si costruiscono il 20% più in fretta."}}
+  greeks: {name: "Greci", leader: "Alessandro", ability: {name: "La Repubblica di Platone", description: "+15% di cultura."}}
+  russians: {name: "Russi", leader: "Ivan", ability: {name: "Madre Russia", description: "Caselle di tundra e taiga +1 produzione."}}
+  chinese: {name: "Cinesi", leader: "Qin Shi Huang", ability: {name: "Ciclo dinastico", description: "+10% di scienza."}}
+  mongols: {name: "Mongoli", leader: "Temujin", ability: {name: "Cavalieri della steppa", description: "+10% di attacco per tutte le unità."}}
+  aztecs: {name: "Aztechi", leader: "Montezuma", ability: {name: "Leggenda dei Cinque Soli", description: "+20% di fede."}}
+  english: {name: "Inglesi", leader: "Elisabetta", ability: {name: "Officina del mondo", description: "Navi +1 movimento."}}
+  japanese: {name: "Giapponesi", leader: "Tokugawa", ability: {name: "Bushidō", description: "+15% di difesa per tutte le unità."}}
+  indians: {name: "Indiani", leader: "Ashoka", ability: {name: "Dharma", description: "+1 cittadino contento in ogni città; +10% di fede."}}
+  arabs: {name: "Arabi", leader: "Saladino", ability: {name: "Casa della Saggezza", description: "+10% di scienza, +10% di fede."}}
+  french: {name: "Francesi", leader: "Napoleone", ability: {name: "Grand Tour", description: "Le meraviglie si costruiscono il 15% più in fretta; +10% di cultura."}}
+  germans: {name: "Tedeschi", leader: "Bismarck", ability: {name: "Potenza industriale", description: "+10% di produzione."}}
+  spanish: {name: "Spagnoli", leader: "Isabella", ability: {name: "Flotte del tesoro", description: "+15% di oro; navi +1 movimento."}}
+  americans: {name: "Americani", leader: "Lincoln", ability: {name: "Padri fondatori", description: "+5 di sostegno allo Stato ovunque; +10% di oro."}}
+  zulus: {name: "Zulu", leader: "Shaka", ability: {name: "Amabutho", description: "+15% di attacco per tutte le unità."}}
+  brazilians: {name: "Brasiliani", leader: "Pedro II", ability: {name: "Amazzonia", description: "+1 cibo dalle caselle di giungla; +10% di cultura."}}
+  incas: {name: "Inca", leader: "Pachacútec", ability: {name: "Terrazzamenti", description: "+1 cibo dalle colline."}}
+  polynesians: {name: "Polinesiani", leader: "Kupe", ability: {name: "Navigazione ancestrale", description: "+1 movimento per le unità navali; +1 cibo dalle caselle di oceano."}}
+  barbarians: {name: "Banditi", leader: "Capo dei banditi"}
+districts:
+  city_center: {name: "Centro cittadino"}
+  residential: {name: "Quartiere residenziale"}
+  campus: {name: "Campus"}
+  industrial: {name: "Zona industriale"}
+  commercial: {name: "Polo commerciale"}
+  holy_site: {name: "Luogo sacro"}
+  theater: {name: "Piazza del teatro"}
+  encampment: {name: "Accampamento"}
+  harbor: {name: "Porto"}
+  spaceport: {name: "Spazioporto"}
+  hydro_station: {name: "Centrale idroelettrica"}
+  wonder: {name: "Meraviglia"}
+eras:
+  ancient:
+    name: "Era antica"
+    features:
+      0: "Le città tracciano i primi distretti: campus, luogo sacro, accampamento, porto."
+      1: "Le prime meraviglie del mondo: le Piramidi, Stonehenge, il Colosso."
+      2: "Bronzo e ferro armano i primi eserciti: falangi, arcieri, carri."
+      3: "Santuari e templi raccolgono fede per un pantheon."
+  classical:
+    name: "Era classica"
+    features:
+      0: "La monarchia: il primo vero governo."
+      1: "Strade lastricate, ponti e canali cambiano la mappa."
+      2: "I distretti teatrali e la Grande Biblioteca diffondono la cultura."
+      3: "I geologi esplorano il terreno; le cave profonde raggiungono giacimenti nascosti."
+  medieval:
+    name: "Medioevo"
+    features:
+      0: "La Repubblica: commercio e scienza prima della spada."
+      1: "Monoteismo: cattedrali, inquisitori e i dogmi della fede."
+      2: "La polvere da sparo porta i moschettieri; i castelli rafforzano le città."
+      3: "Navigazione: caravelle e galeoni attraversano l'oceano aperto."
+  renaissance:
+    name: "Rinascimento"
+    features:
+      0: "La democrazia diventa possibile."
+      1: "Stampa, musei e osservatori accelerano scienza e cultura."
+      2: "Cannoni e fregate dominano terra e mare."
+      3: "L'età delle esplorazioni e del mercantilismo."
+  industrial:
+    name: "Era industriale"
+    features:
+      0: "Le ferrovie muovono eserciti e merci attraverso il continente."
+      1: "Fabbriche, acciaierie e centrali a carbone e a petrolio."
+      2: "Oleodotti, dighe e centrali idroelettriche."
+      3: "Nazionalismo e colonialismo: fucilieri, artiglieria, corazzate."
+  modern:
+    name: "Era moderna"
+    features:
+      0: "Il volo: aeroporti, caccia e bombardieri."
+      1: "Produzione di massa: carri armati, gasdotti ed elettricità per ogni città."
+      2: "Ideologie: comunismo e fascismo si aggiungono ai governi."
+      3: "Ospedali e fognature fanno crescere le città."
+  atomic:
+    name: "Era atomica"
+    features:
+      0: "L'atomo: centrali nucleari e armi nucleari."
+      1: "La corsa allo spazio: spazioporti, razzi, l'allunaggio."
+      2: "Semiconduttori: impianti di wafer e fabbriche di chip producono microchip."
+      3: "Si riunisce il Congresso mondiale e la vittoria culturale diventa possibile."
+  information:
+    name: "Era dell'informazione"
+    features:
+      0: "Internet e i social media collegano il mondo."
+      1: "Robot e droni sul campo di battaglia."
+      2: "Energie rinnovabili: centrali solari, eoliche e mareomotrici."
+      3: "Satelliti e i primi passi verso Marte."
+  future:
+    name: "Futuro prossimo"
+    features:
+      0: "Energia da fusione e superconduttori."
+      1: "Arcologie: intere città in un solo edificio."
+      2: "Ingegneria climatica: cattura del carbonio e barriere anti-inondazione."
+      3: "L'ascensore spaziale e una società post-scarsità."
+features:
+  river: {name: "Fiume"}
+  delta: {name: "Delta fluviale"}
+governments:
+  anarchy: {name: "Anarchia"}
+  despotism: {name: "Dispotismo"}
+  monarchy: {name: "Monarchia"}
+  republic: {name: "Repubblica"}
+  democracy: {name: "Democrazia"}
+  communism: {name: "Comunismo"}
+  fascism: {name: "Fascismo"}
+great_people:
+  imhotep: {name: "Imhotep"}
+  sun_tzu: {name: "Sun Tzu"}
+  zoroaster: {name: "Zoroastro"}
+  laozi: {name: "Laozi"}
+  homer: {name: "Omero"}
+  archimedes: {name: "Archimede"}
+  hypatia: {name: "Ipazia"}
+  vitruvius: {name: "Vitruvio"}
+  hannibal: {name: "Annibale Barca"}
+  sappho: {name: "Saffo"}
+  avicenna: {name: "Avicenna"}
+  el_cid: {name: "El Cid"}
+  joan_of_arc: {name: "Giovanna d'Arco"}
+  adi_shankara: {name: "Adi Shankara"}
+  francis: {name: "Francesco d'Assisi"}
+  sergius: {name: "Sergio di Radonež"}
+  li_bai: {name: "Li Bai"}
+  galileo: {name: "Galileo Galilei"}
+  newton: {name: "Isaac Newton"}
+  brunelleschi: {name: "Filippo Brunelleschi"}
+  luther: {name: "Martin Lutero"}
+  leonardo: {name: "Leonardo da Vinci"}
+  shakespeare: {name: "William Shakespeare"}
+  lomonosov: {name: "Michail Lomonosov"}
+  mendeleev: {name: "Dmitrij Mendeleev"}
+  watt: {name: "James Watt"}
+  eiffel: {name: "Gustave Eiffel"}
+  suvorov: {name: "Aleksandr Suvorov"}
+  napoleon: {name: "Napoleone Bonaparte"}
+  beethoven: {name: "Ludwig van Beethoven"}
+  tolstoy: {name: "Lev Tolstoj"}
+  curie: {name: "Marie Curie"}
+  einstein: {name: "Albert Einstein"}
+  tesla: {name: "Nikola Tesla"}
+  zhukov: {name: "Georgij Žukov"}
+  picasso: {name: "Pablo Picasso"}
+  turing: {name: "Alan Turing"}
+  korolev: {name: "Sergej Korolëv"}
+improvements:
+  road: {name: "Strada sterrata"}
+  road_stone: {name: "Strada lastricata"}
+  road_asphalt: {name: "Strada asfaltata"}
+  railroad: {name: "Ferrovia"}
+  bridge_wood: {name: "Ponte di legno"}
+  farm: {name: "Irrigazione"}
+  bridge_stone: {name: "Ponte di pietra"}
+  bridge_steel: {name: "Ponte d'acciaio"}
+  mine: {name: "Miniera"}
+  deep_quarry: {name: "Cava profonda"}
+  clear_forest: {name: "Abbatti la foresta"}
+  plant_forest: {name: "Pianta una foresta"}
+  drain_swamp: {name: "Bonifica la palude"}
+  canal: {name: "Canale"}
+  divert: {name: "Devia il fiume"}
+  dam: {name: "Diga"}
+  saplings: {name: "Piantine"}
+  dam_works: {name: "Diga"}
+  airfield: {name: "Aeroporto da campo"}
+  wind_farm: {name: "Parco eolico"}
+  solar_plant: {name: "Impianto solare"}
+  nuclear_station: {name: "Centrale nucleare"}
+  tidal_plant: {name: "Centrale mareomotrice"}
+  power_line: {name: "Elettrodotto"}
+  oil_pipeline: {name: "Oleodotto"}
+  plantation_grapes: {name: "Vigneto"}
+  gas_pipeline: {name: "Gasdotto"}
+  plantation_olives: {name: "Uliveto"}
+  oil_pipeline_subsea: {name: "Oleodotto sottomarino"}
+  plantation_bananas: {name: "Piantagione di banane"}
+  gas_pipeline_subsea: {name: "Gasdotto sottomarino"}
+  plantation_sugar: {name: "Piantagione di canna da zucchero"}
+  plantation_cotton: {name: "Piantagione di cotone"}
+  plantation_tea: {name: "Piantagione di tè"}
+  plantation_coffee: {name: "Piantagione di caffè e cacao"}
+  plantation_spices: {name: "Piantagione di spezie"}
+  plantation_tobacco: {name: "Piantagione di tabacco"}
+  plantation_silk: {name: "Piantagione di seta"}
+  signal_fire: {name: "Fuoco di segnalazione"}
+  watchtower: {name: "Torre di guardia"}
+natural_wonders:
+  everest: {name: "Monte Everest"}
+  fuji: {name: "Monte Fuji"}
+  mariana_trench: {name: "Fossa delle Marianne"}
+  grand_canyon: {name: "Grand Canyon"}
+  baikal: {name: "Lago Bajkal"}
+  victoria_falls: {name: "Cascate Vittoria"}
+  great_barrier_reef: {name: "Grande barriera corallina"}
+  kilimanjaro: {name: "Kilimangiaro"}
+  siwa_oasis: {name: "Oasi di Siwa"}
+  uluru: {name: "Uluru"}
+  valley_of_geysers: {name: "Valle dei Geyser"}
+  dead_sea: {name: "Mar Morto"}
+  amazon: {name: "Foresta amazzonica"}
+resources:
+  fish: {name: "Pesce"}
+  wheat: {name: "Grano"}
+  game: {name: "Selvaggina"}
+  horses: {name: "Cavalli"}
+  coal: {name: "Carbone"}
+  gold: {name: "Oro"}
+  gems: {name: "Gemme"}
+  diamonds: {name: "Diamanti"}
+  furs: {name: "Pellicce"}
+  oil: {name: "Petrolio"}
+  natural_gas: {name: "Gas naturale"}
+  iron: {name: "Ferro"}
+  niter: {name: "Salnitro"}
+  rubber: {name: "Caucciù"}
+  uranium: {name: "Uranio"}
+  aluminum: {name: "Alluminio"}
+  quartz: {name: "Quarzo"}
+  copper: {name: "Rame"}
+  lithium: {name: "Litio"}
+  silicon_wafers: {name: "Wafer di silicio"}
+  stone: {name: "Pietra"}
+  microchips: {name: "Microchip"}
+  plastics: {name: "Plastica"}
+  marble: {name: "Marmo"}
+  salt: {name: "Sale"}
+  sheep: {name: "Pecore"}
+  pearls: {name: "Perle"}
+  grapes: {name: "Uva"}
+  olives: {name: "Olive"}
+  bananas: {name: "Banane"}
+  sugar: {name: "Zucchero"}
+  cotton: {name: "Cotone"}
+  tea: {name: "Tè"}
+  coffee: {name: "Caffè e cacao"}
+  spices: {name: "Spezie"}
+  tobacco: {name: "Tabacco"}
+  silk: {name: "Seta"}
+soils:
+  chernozem: {name: "Cernozëm"}
+  loam: {name: "Terreno franco"}
+  clay: {name: "Argilla"}
+  sand: {name: "Sabbia"}
+  rock: {name: "Roccia"}
+  volcanic: {name: "Suolo vulcanico"}
+  peat: {name: "Torba"}
+  permafrost: {name: "Permafrost"}
+specialists:
+  entertainer: {name: "Intrattenitore"}
+  scientist: {name: "Scienziato"}
+  engineer: {name: "Ingegnere"}
+  merchant: {name: "Mercante"}
+  priest: {name: "Sacerdote"}
+  artist: {name: "Artista"}
+techs:
+  alphabet: {name: "Alfabeto"}
+  bronze_working: {name: "Lavorazione del bronzo"}
+  ceremonial_burial: {name: "Sepoltura rituale"}
+  horseback_riding: {name: "Equitazione"}
+  masonry: {name: "Muratura"}
+  pottery: {name: "Ceramica"}
+  warrior_code: {name: "Codice guerriero"}
+  the_wheel: {name: "La ruota"}
+  iron_working: {name: "Lavorazione del ferro"}
+  map_making: {name: "Cartografia"}
+  writing: {name: "Scrittura"}
+  code_of_laws: {name: "Codice di leggi"}
+  mathematics: {name: "Matematica"}
+  currency: {name: "Moneta"}
+  mysticism: {name: "Misticismo"}
+  monarchy: {name: "Monarchia"}
+  literacy: {name: "Alfabetizzazione"}
+  trade: {name: "Commercio"}
+  philosophy: {name: "Filosofia"}
+  history: {name: "Storia"}
+  astronomy: {name: "Astronomia"}
+  construction: {name: "Edilizia"}
+  seafaring: {name: "Navigazione costiera"}
+  bridge_building: {name: "Costruzione di ponti"}
+  geology: {name: "Geologia"}
+  mining: {name: "Attività mineraria"}
+  feudalism: {name: "Feudalesimo"}
+  crop_rotation: {name: "Rotazione delle colture"}
+  forestry: {name: "Silvicoltura"}
+  the_republic: {name: "La Repubblica"}
+  medicine: {name: "Medicina"}
+  banking: {name: "Attività bancaria"}
+  university: {name: "Università"}
+  chivalry: {name: "Cavalleria"}
+  monotheism: {name: "Monoteismo"}
+  navigation: {name: "Navigazione"}
+  invention: {name: "Invenzione"}
+  gunpowder: {name: "Polvere da sparo"}
+  physics: {name: "Fisica"}
+  theory_of_gravity: {name: "Teoria della gravità"}
+  scientific_theory: {name: "Teoria scientifica"}
+  printing_press: {name: "Stampa"}
+  democracy: {name: "Democrazia"}
+  metallurgy: {name: "Metallurgia"}
+  chemistry: {name: "Chimica"}
+  magnetism: {name: "Magnetismo"}
+  economics: {name: "Economia"}
+  steam_engine: {name: "Macchina a vapore"}
+  railroad: {name: "Ferrovia"}
+  industrialization: {name: "Industrializzazione"}
+  vulcanization: {name: "Vulcanizzazione"}
+  conscription: {name: "Coscrizione"}
+  seismology: {name: "Sismologia"}
+  electricity: {name: "Elettricità"}
+  archaeology: {name: "Archeologia"}
+  steel: {name: "Acciaio"}
+  refining: {name: "Raffinazione"}
+  the_corporation: {name: "La grande impresa"}
+  electronics: {name: "Elettronica"}
+  atomic_theory: {name: "Teoria atomica"}
+  combustion: {name: "Combustione"}
+  replaceable_parts: {name: "Parti intercambiabili"}
+  sanitation: {name: "Igiene pubblica"}
+  automobile: {name: "Automobile"}
+  offshore_engineering: {name: "Ingegneria offshore"}
+  plastics: {name: "Plastica"}
+  flight: {name: "Volo"}
+  radio: {name: "Radio"}
+  mass_production: {name: "Produzione di massa"}
+  advanced_flight: {name: "Volo avanzato"}
+  rocketry: {name: "Missilistica"}
+  semiconductors: {name: "Semiconduttori"}
+  integrated_circuits: {name: "Circuiti integrati"}
+  nuclear_fission: {name: "Fissione nucleare"}
+  computers: {name: "Computer"}
+  jet_propulsion: {name: "Propulsione a getto"}
+  space_flight: {name: "Volo spaziale"}
+  combined_arms: {name: "Armi combinate"}
+  nuclear_power: {name: "Energia nucleare"}
+  recycling: {name: "Riciclaggio"}
+  satellites: {name: "Satelliti"}
+  the_internet: {name: "Internet"}
+  robotics: {name: "Robotica"}
+  lasers: {name: "Laser"}
+  genetic_engineering: {name: "Ingegneria genetica"}
+  renewable_energy: {name: "Energie rinnovabili"}
+  stealth: {name: "Tecnologia stealth"}
+  drones: {name: "Droni"}
+  artificial_intelligence: {name: "Intelligenza artificiale"}
+  mars_colonization: {name: "Colonizzazione di Marte"}
+  superconductors: {name: "Superconduttori"}
+  nanotechnology: {name: "Nanotecnologia"}
+  fusion_power: {name: "Energia da fusione"}
+  climate_engineering: {name: "Ingegneria climatica"}
+  advanced_robotics: {name: "Robotica da combattimento"}
+  arcology: {name: "Arcologia"}
+terrain:
+  deep_ocean: {name: "Oceano profondo"}
+  ocean: {name: "Oceano"}
+  shallow_sea: {name: "Mare basso"}
+  lake: {name: "Lago"}
+  grassland: {name: "Prateria"}
+  plains: {name: "Pianura"}
+  steppe: {name: "Steppa"}
+  desert: {name: "Deserto"}
+  oasis: {name: "Oasi"}
+  tundra: {name: "Tundra"}
+  arctic: {name: "Artico"}
+  palm_grove: {name: "Palmeto"}
+  forest: {name: "Foresta"}
+  taiga: {name: "Taiga"}
+  jungle: {name: "Giungla"}
+  swamp: {name: "Palude"}
+  hills: {name: "Colline"}
+  mountains: {name: "Montagne"}
+  canyon: {name: "Canyon"}
+  volcano: {name: "Vulcano"}
+  lava: {name: "Lava"}
+  basalt: {name: "Campo di lava"}
+  snow_mountains: {name: "Vette innevate"}
+units:
+  settlers: {name: "Coloni"}
+  scout: {name: "Esploratore"}
+  workers: {name: "Lavoratori"}
+  engineers: {name: "Genieri"}
+  robot_engineer: {name: "Robot geniere"}
+  geologist: {name: "Geologo"}
+  caravan: {name: "Carovana"}
+  warriors: {name: "Guerrieri"}
+  missionary: {name: "Missionario"}
+  phalanx: {name: "Falange"}
+  inquisitor: {name: "Inquisitore"}
+  prophet: {name: "Profeta"}
+  archers: {name: "Arcieri"}
+  crossbowmen: {name: "Balestrieri"}
+  warakaq: {name: "Warak'aq"}
+  horsemen: {name: "Cavalieri"}
+  chariot: {name: "Carro"}
+  trebuchet: {name: "Trabucco"}
+  legion: {name: "Legione"}
+  catapult: {name: "Catapulta"}
+  pikemen: {name: "Picchieri"}
+  knights: {name: "Cavalieri pesanti"}
+  conquistadors: {name: "Conquistadores"}
+  musketeers: {name: "Moschettieri"}
+  cannon: {name: "Cannone"}
+  infantry: {name: "Fanteria"}
+  mech_infantry: {name: "Fanteria meccanizzata"}
+  marines: {name: "Fanteria di marina"}
+  paratroopers: {name: "Paracadutisti"}
+  riflemen: {name: "Fucilieri"}
+  cavalry: {name: "Cavalleria"}
+  tank: {name: "Carro armato"}
+  modern_armor: {name: "Corazzato moderno"}
+  anti_aircraft: {name: "Cannone contraereo"}
+  unmanned_tank: {name: "Carro senza equipaggio"}
+  sam: {name: "Batteria SAM"}
+  rocket_artillery: {name: "Lanciarazzi"}
+  artillery: {name: "Artiglieria"}
+  combat_robot: {name: "Robot da combattimento"}
+  helicopter: {name: "Elicottero"}
+  trireme: {name: "Trireme"}
+  waka: {name: "Waka"}
+  caravel: {name: "Caravella"}
+  trade_ship: {name: "Nave mercantile"}
+  galleon: {name: "Galeone"}
+  transport: {name: "Nave da trasporto"}
+  pipelayer: {name: "Nave posatubi"}
+  destroyer: {name: "Cacciatorpediniere"}
+  frigate: {name: "Fregata"}
+  battleship: {name: "Corazzata"}
+  minas_geraes: {name: "Minas Geraes"}
+  ironclad: {name: "Nave corazzata"}
+  submarine: {name: "Sottomarino"}
+  nuclear_submarine: {name: "Sottomarino nucleare"}
+  carrier: {name: "Portaerei"}
+  missile_cruiser: {name: "Incrociatore lanciamissili"}
+  fighter: {name: "Caccia"}
+  jet_fighter: {name: "Caccia a reazione"}
+  ai_interceptor: {name: "Intercettore IA"}
+  bomber: {name: "Bombardiere"}
+  stealth_bomber: {name: "Bombardiere stealth"}
+  cruise_missile: {name: "Missile da crociera"}
+  drone: {name: "Drone"}
+  strike_drone: {name: "Drone d'attacco"}
+  nuclear_missile: {name: "Missile nucleare"}
+  ballistic_missile: {name: "Missile balistico"}
+  icbm: {name: "ICBM"}
+  praetorians: {name: "Pretoriani"}
+  hoplites: {name: "Opliti"}
+  war_chariot: {name: "Carro da guerra"}
+  chu_ko_nu: {name: "Chu-Ko-Nu"}
+  keshig: {name: "Keshig"}
+  jaguar_warriors: {name: "Guerrieri giaguaro"}
+  longbowmen: {name: "Arcieri lunghi"}
+  cossacks: {name: "Cosacchi"}
+  samurai: {name: "Samurai"}
+  great_scientist: {name: "Grande scienziato"}
+  war_elephant: {name: "Elefante da guerra"}
+  great_engineer: {name: "Grande ingegnere"}
+  great_general: {name: "Grande generale"}
+  great_prophet: {name: "Grande profeta"}
+  great_artist: {name: "Grande artista"}
+  mamluks: {name: "Mamelucchi"}
+  garde_imperiale: {name: "Guardia imperiale"}
+  panzer: {name: "Panzer"}
+  tercio: {name: "Tercio"}
+  p51_mustang: {name: "P-51 Mustang"}
+  impi: {name: "Impi"}
+generators:
+  archipelago: {name: "Arcipelago"}
+  continents: {name: "Continenti"}
+  pangaea: {name: "Pangea"}

@@ -593,11 +593,12 @@ func lookup(type_name: String, id: String) -> Variant:
 	return _localize(it)
 
 
-## A data item with every {en, ru} text in one language and art left out.
+## A data item with every {en, ru, ...} text in one language and art left out.
 func _localize(v: Variant) -> Variant:
 	if v is Dictionary:
 		var dct: Dictionary = v
-		if dct.has("en") and dct.size() <= 3 and dct.values().all(func(x: Variant) -> bool: return x is String):
+		if dct.has("en") and dct.keys().all(func(k: Variant) -> bool: return str(k).length() == 2) \
+				and dct.values().all(func(x: Variant) -> bool: return x is String):
 			return str(dct.get(lang, dct["en"]))
 		var out: Dictionary = {}
 		for k: Variant in dct:

@@ -1,0 +1,16 @@
+# Interface languages, in the order of the Settings list. `name` is the
+# language's own name. English and Russian texts are inline in the data
+# ({en, ru}); the others are in assets/locales/<id>/*.yaml (tools/locales.py).
+# On the first start the game takes the system language when it is listed
+# here, else English.
+languages:
+  - {id: en, name: English}
+  - {id: ru, name: Русский}
+  - {id: es, name: Español}
+  - {id: de, name: Deutsch}
+  - {id: it, name: Italiano}
+  - {id: fr, name: Français}
+  - {id: ja, name: 日本語}
+  - {id: ko, name: 한국어}
+  - {id: zh, name: 中文}
+  - {id: vi, name: Tiếng Việt}
