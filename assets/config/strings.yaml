@@ -945,7 +945,8 @@ strings:
   pedia_ab_paradrop: { en: "Drops by parachute from a city", ru: "Высаживается с парашютом из города" }
   pedia_ab_sam:      { en: "Shoots down aircraft attacking nearby", ru: "Сбивает самолёты, атакующие поблизости" }
   pedia_ab_missile_carrier: { en: "Carries missiles", ru: "Несёт ракеты" }
-  pedia_ab_carrier:  { en: "Carries aircraft", ru: "Несёт самолёты" }
+  pedia_ab_carrier:  { en: "Carries light aircraft", ru: "Несёт лёгкие самолёты" }
+  pedia_ab_carrier_based: { en: "Can land on a carrier", ru: "Может садиться на авианосец" }
   pedia_ab_stealth:  { en: "Hard to shoot down", ru: "Малозаметен для ПВО" }
 
   # Resources, religion and government expansion: automation, airlift, dogmas, policy cards, taxes.

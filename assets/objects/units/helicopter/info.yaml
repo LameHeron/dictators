@@ -7,6 +7,7 @@ cost: 90
 attack: 10
 defense: 4
 moves: 8
+abilities: [carrier_based]
 fuel: 2
 requires_tech: combined_arms
 requires_resource: [oil]

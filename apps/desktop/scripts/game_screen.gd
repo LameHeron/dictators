@@ -543,8 +543,8 @@ func _refresh_unit_panel() -> void:
 		info.add_child(UiKit.label(Data.text(ud), 12, UiKit.MUTED))
 	if world.domain_of(u) == "air":
 		var fuel: int = u.fuel if u.fuel >= 0 else GameData.int_of(ud, "fuel", 1)
-		info.add_child(UiKit.label(Data.t("unit_air_base") if world.is_air_base(u.cell, u.owner) else Data.t("unit_fuel", [fuel]), 12,
-			UiKit.MUTED if world.is_air_base(u.cell, u.owner) else Color("#ffb060")))
+		info.add_child(UiKit.label(Data.t("unit_air_base") if world.is_air_base(u.cell, u.owner, u) else Data.t("unit_fuel", [fuel]), 12,
+			UiKit.MUTED if world.is_air_base(u.cell, u.owner, u) else Color("#ffb060")))
 	var atk: int = GameData.int_of(ud, "attack")
 	var dfn: int = GameData.int_of(ud, "defense")
 	info.add_child(UiKit.progress(atk, _max_strength, Color("#c04040"), "%s %d" % [Data.t("word_attack"), atk], 150, 14))

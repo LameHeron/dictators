@@ -2171,8 +2171,9 @@ func declare_war(a: int, b: int) -> bool:
 # ---------------------------------------------------------------- aircraft
 
 ## Where aircraft may land: own (or allied) cities, airfields and carriers with room,
-## unless volcanic ash covers the tile.
-func is_air_base(cell: Vector2i, pid: int) -> bool:
+## unless volcanic ash covers the tile. With `plane` a ship counts only when that
+## plane is aboard it (carriers take light planes, submarines missiles).
+func is_air_base(cell: Vector2i, pid: int, plane: Unit = null) -> bool:
 	cell = map.wrap_cell(cell)
 	if ash.has(cell):
 		return false
@@ -2184,8 +2185,17 @@ func is_air_base(cell: Vector2i, pid: int) -> bool:
 		return true
 	for u: Unit in units_at(cell):
 		if u.owner == pid and (has_ability(u, "carrier") or has_ability(u, "missile_carrier")):
-			return true
+			if plane == null or plane.transport == u.id:
+				return true
 	return false
+
+
+## Whether the ship can take this aircraft aboard: carriers take light planes
+## (ability carrier_based), missile carriers (submarines) take missiles.
+func can_carry_plane(ship: Unit, plane: Unit) -> bool:
+	if has_ability(plane, "missile"):
+		return has_ability(ship, "missile_carrier")
+	return has_ability(ship, "carrier") and has_ability(plane, "carrier_based")
 
 
 ## At the end of a turn aircraft away from a base burn a turn of fuel and are
@@ -2199,7 +2209,7 @@ func _air_fuel(pid: int) -> void:
 			event.emit("air_lost", {"unit": u.id, "owner": pid})
 			remove_unit(u.id)
 			continue
-		if is_air_base(u.cell, pid):
+		if is_air_base(u.cell, pid, u):
 			u.fuel = GameData.int_of(unit_def(u), "fuel", 1)
 			continue
 		if u.fuel < 0:
@@ -2387,7 +2397,7 @@ func _on_built(c: City, bd: Dictionary) -> void:
 
 func _carrier_with_room(pid: int, cell: Vector2i, plane: Unit = null) -> Unit:
 	for s: Unit in units_at(cell):
-		var takes: bool = has_ability(s, "carrier") or (has_ability(s, "missile_carrier") and plane != null and has_ability(plane, "missile"))
+		var takes: bool = has_ability(s, "carrier") if plane == null else can_carry_plane(s, plane)
 		if s.owner == pid and takes:
 			var used := 0
 			for cg: Unit in cargo_of(s):
@@ -2628,7 +2638,7 @@ func _begin_player_turn(pid: int) -> void:
 	for u: Unit in units_of(pid):
 		u.moves_left = full_moves(u)
 		u.done = false
-		if domain_of(u) == "air" and is_air_base(u.cell, pid):
+		if domain_of(u) == "air" and is_air_base(u.cell, pid, u):
 			u.fuel = GameData.int_of(unit_def(u), "fuel", 1)
 		if u.activity == "fortify":
 			u.fortified = true

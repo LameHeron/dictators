@@ -62,6 +62,42 @@ func test_carrier_carries_planes() -> void:
 	check_eq(f.cell, Vector2i(10, 2), "the plane sails with it")
 
 
+func test_carrier_takes_only_light_planes() -> void:
+	var w: World = _world()
+	for x: int in range(8, 14):
+		w.map.set_terrain(Vector2i(x, 2), "ocean")
+	var ca: Unit = w.create_unit("carrier", 0, Vector2i(9, 2))
+	var b: Unit = w.create_unit("bomber", 0, Vector2i(9, 3))
+	check_eq(w.move_unit(b.id, Vector2i(9, 2)), "moved", "flies over")
+	check_eq(b.transport, -1, "a bomber does not land on a carrier")
+	check(not w.is_air_base(Vector2i(9, 2), 0, b), "and is not refuelled there")
+	var m: Unit = w.create_unit("cruise_missile", 0, Vector2i(9, 3))
+	check_eq(w.move_unit(m.id, Vector2i(9, 2)), "moved", "missile flies in")
+	check_eq(m.transport, -1, "missiles go on submarines, not carriers")
+	var h: Unit = w.create_unit("helicopter", 0, Vector2i(9, 3))
+	check_eq(w.move_unit(h.id, Vector2i(9, 2)), "moved", "helicopter flies in")
+	check_eq(h.transport, ca.id, "a helicopter lands on it")
+
+
+func test_submarine_carries_a_missile() -> void:
+	var w: World = _world()
+	for x: int in range(8, 14):
+		w.map.set_terrain(Vector2i(x, 2), "ocean")
+	var sub: Unit = w.create_unit("submarine", 0, Vector2i(9, 2))
+	var m: Unit = w.create_unit("cruise_missile", 0, Vector2i(9, 3))
+	w.move_unit(m.id, Vector2i(9, 2))
+	check_eq(m.transport, sub.id, "the missile is loaded")
+	check(w.is_air_base(Vector2i(9, 2), 0, m), "the submarine is its base")
+	var m2: Unit = w.create_unit("cruise_missile", 0, Vector2i(9, 3))
+	check_eq(w.move_unit(m2.id, Vector2i(9, 2)), "moved", "second missile flies in")
+	check_eq(m2.transport, -1, "room for one missile only")
+	var f: Unit = w.create_unit("fighter", 0, Vector2i(9, 3))
+	check_eq(w.move_unit(f.id, Vector2i(9, 2)), "moved", "fighter flies in")
+	check_eq(f.transport, -1, "no planes on a submarine")
+	w.move_unit(sub.id, Vector2i(10, 2))
+	check_eq(m.cell, Vector2i(10, 2), "the missile sails with it")
+
+
 func test_kola_borehole_reveals_deposits() -> void:
 	var w: World = _world()
 	var c: City = w.cities_of(0)[0]
