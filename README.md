@@ -1,5 +1,8 @@
 # Dictators
 
+[![Play on LaunchPlay](https://raw.githubusercontent.com/criticmind/launchplay/main/docs/badges/play.svg)](https://criticmind.github.io/launchplay/open/?url=LameHeron/dictators/launchplay)
+[![Install LaunchPlay](https://raw.githubusercontent.com/criticmind/launchplay/main/docs/badges/install.svg)](https://github.com/criticmind/launchplay/releases/latest)
+
 A turn-based strategy game in the spirit of Civilization 1 (look, feel and most
 rules) extended with ideas from modern 4X games: cities that grow over many tiles
 with specialized districts, specialists, a tech tree, a civics tree, governments,
