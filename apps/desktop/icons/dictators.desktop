@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Dictators
+Comment=Turn-based strategy in the spirit of Civilization 1
+Exec=Dictators.x86_64
+Icon=dictators
+Categories=Game;StrategyGame;
+Terminal=false
