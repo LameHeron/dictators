@@ -61,6 +61,7 @@ strings:
   setup_size_huge: "거대 (200×120)"
   setup_size_medium: "중간"
   setup_size_very_large: "매우 큼"
+  setup_size_giant: "초거대"
   setup_earth: "지구 (실제 지리, 역사적 시작 위치)"
   setup_scenario: "시나리오: %s"
   setup_generated: "생성됨: %s"

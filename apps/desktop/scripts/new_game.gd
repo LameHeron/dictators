@@ -10,8 +10,8 @@ extends Control
 const SIZES: Array[Vector2i] = [Vector2i(60, 40), Vector2i(100, 60), Vector2i(140, 84), Vector2i(200, 120)]
 const SIZE_KEYS: Array[String] = ["setup_size_small", "setup_size_normal", "setup_size_large", "setup_size_huge"]
 ## The Earth maps (maps/earth/<size>.yaml, built by tools/gen_earth) and their labels.
-const EARTH_SIZES: Array[String] = ["medium", "large", "very_large"]
-const EARTH_SIZE_KEYS: Array[String] = ["setup_size_medium", "setup_size_large", "setup_size_very_large"]
+const EARTH_SIZES: Array[String] = ["medium", "large", "very_large", "huge"]
+const EARTH_SIZE_KEYS: Array[String] = ["setup_size_medium", "setup_size_large", "setup_size_very_large", "setup_size_giant"]
 const ABUNDANCE: Array[String] = ["scarce", "normal", "rich"]
 const CONCEALMENT: Array[String] = ["shallow", "normal", "deep"]
 const UNIQUE_TYPES: Array[String] = ["units", "buildings", "districts"]
