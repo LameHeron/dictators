@@ -1,0 +1,98 @@
+# LaunchPlay game manifest. Format: https://github.com/criticmind/launchplay/blob/main/docs/game-metadata.md
+# Links are relative to this file.
+schema: launchplay.game/v1
+id: io.github.lameheron.dictators   # never change once published
+title: Dictators
+tagline: Turn-based empire building in the spirit of the 1991 classic, with sprawling district cities.
+developer: LameHeron
+publisher: LameHeron
+releaseDate: "TODO"
+website: https://github.com/LameHeron/dictators
+
+descriptionFile: description.md
+description: >-
+  A turn-based 4X strategy game with retro pixel art and AdLib-style sound. Lead a
+  civilization from the first settlers to the space age, growing cities over many hex tiles
+  with specialized districts.
+
+genres: [strategy, simulation, 4X]
+tags:
+  - Turn-based
+  - 4X
+  - Hex map
+  - Pixel art
+  - Retro
+  - Single-player
+  - Multiplayer
+  - Play by email
+  - Online multiplayer
+  - LAN
+  - Moddable
+  - AI opponents
+
+ageRating: TODO
+players:
+  min: 1
+  max: 8
+  online: true
+
+media:
+  poster: TODO                          # 2:3 portrait cover, required
+  hero: ../docs/screenshots/map.png     # 1280x720
+  screenshots:
+    - ../docs/screenshots/map.png
+    - ../docs/screenshots/menu.png
+    - ../docs/screenshots/new_game.png
+    - ../docs/screenshots/city.png
+    - ../docs/screenshots/techs.png
+    - ../docs/screenshots/diplomacy.png
+    - ../docs/screenshots/infopedia.png
+  accentColor: "#e0b03a"
+
+# Assets of the GitHub Release made by .github/workflows/release.yml for tag v0.1.0
+# (tools/build_release.sh). They exist only after that tag is pushed.
+builds:
+  - platform: windows
+    arch: x64
+    version: "0.1.0"
+    url: https://github.com/LameHeron/dictators/releases/download/v0.1.0/Dictators-0.1.0-windows-x86_64.zip
+    executable: Dictators.exe
+    install: archive
+  - platform: macos
+    arch: universal
+    version: "0.1.0"
+    url: https://github.com/LameHeron/dictators/releases/download/v0.1.0/Dictators-0.1.0-macos-universal.zip
+    executable: Dictators.app
+    install: archive
+  - platform: linux
+    arch: x64
+    version: "0.1.0"
+    url: https://github.com/LameHeron/dictators/releases/download/v0.1.0/Dictators-0.1.0-linux-x86_64.tar.gz
+    executable: linux/Dictators.x86_64
+    install: archive
+
+# Godot user:// with the default user dir (project.godot sets no custom one):
+# <OS data dir>/Godot/app_userdata/<config/name = "Dictators">.
+# Saves are user://saves/*.json, network and play-by-email games are user://net/<game id>/.
+saves:
+  - platform: windows
+    path: "{appData}/Godot/app_userdata/Dictators/saves/*"
+  - platform: windows
+    path: "{appData}/Godot/app_userdata/Dictators/net"
+  - platform: macos
+    path: "{home}/Library/Application Support/Godot/app_userdata/Dictators/saves/*"
+  - platform: macos
+    path: "{home}/Library/Application Support/Godot/app_userdata/Dictators/net"
+  - platform: linux
+    path: "{home}/.local/share/godot/app_userdata/Dictators/saves/*"
+  - platform: linux
+    path: "{home}/.local/share/godot/app_userdata/Dictators/net"
+
+locales:
+  ru:
+    tagline: Пошаговое строительство империи в духе классики 1991 года, с городами из многих районов.
+    description: >-
+      Пошаговая 4X-стратегия с ретро-пиксельной графикой и звуком в стиле AdLib. Проведите
+      цивилизацию от первых поселенцев до космической эры, расширяя города на многие
+      гексы специализированными районами.
+    descriptionFile: description.ru.md

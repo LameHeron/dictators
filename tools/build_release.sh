@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # One-command release build: data -> tests -> export for one or more platforms.
 #   macos   build/Dictators.app (universal, ad-hoc signed) + build/Dictators-<version>.dmg
+#           + build/Dictators-<version>-macos-universal.zip (the .app zipped, for launchers)
 #   windows build/windows/Dictators.exe (x86_64)  + build/Dictators-<version>-windows-x86_64.zip
 #   linux   build/linux/Dictators.x86_64          + build/Dictators-<version>-linux-x86_64.tar.gz
 # Needs Godot 4.7.x and its export templates (Editor > Manage Export Templates,
@@ -61,8 +62,15 @@ mkdir -p "$OUT"
 
 build_macos() {
   local app="$OUT/Dictators.app" dmg="$OUT/Dictators-$VERSION.dmg"
-  rm -rf "$app" "$dmg"
+  local zip="$OUT/Dictators-$VERSION-macos-universal.zip"
+  rm -rf "$app" "$dmg" "$zip"
   "$GODOT" --headless --path "$GAME" --export-release "macOS" "$app"
+  # The .app zipped with its executable bit and signature kept (LaunchPlay and other
+  # launchers unpack it; they cannot mount a .dmg).
+  if command -v ditto >/dev/null; then
+    ditto -c -k --keepParent "$app" "$zip"
+    echo "Built $zip"
+  fi
   if command -v hdiutil >/dev/null; then
     local stage
     stage="$(mktemp -d)"

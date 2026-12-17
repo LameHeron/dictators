@@ -90,7 +90,7 @@ on a map with `godot --path apps/desktop -- --map=scenarios/four_kingdoms.yaml`.
 
 - Push a tag such as `v0.2.0` (`git tag v0.2.0 && git push origin v0.2.0`): the tests run,
   the game is exported with version 0.2.0 and a GitHub Release is created with
-  `Dictators-0.2.0.dmg`, `Dictators-0.2.0-windows-x86_64.zip` and
+  `Dictators-0.2.0.dmg`, `Dictators-0.2.0-macos-universal.zip`, `Dictators-0.2.0-windows-x86_64.zip` and
   `Dictators-0.2.0-linux-x86_64.tar.gz`. A tag with a dash (`v0.3.0-beta1`) makes a pre-release.
 - Actions > Release > Run workflow: the same builds without a release; the files are in
   the run's artifacts. An optional version and "skip the tests" can be set there.
