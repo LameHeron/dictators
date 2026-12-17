@@ -84,6 +84,22 @@ godot --path apps/mapeditor
 Open in the Godot editor with `godot -e --path apps/desktop`. Start the game directly
 on a map with `godot --path apps/desktop -- --map=scenarios/four_kingdoms.yaml`.
 
+### Release builds on GitHub
+
+`.github/workflows/release.yml` builds the game for all three platforms on GitHub Actions:
+
+- Push a tag such as `v0.2.0` (`git tag v0.2.0 && git push origin v0.2.0`): the tests run,
+  the game is exported with version 0.2.0 and a GitHub Release is created with
+  `Dictators-0.2.0.dmg`, `Dictators-0.2.0-windows-x86_64.zip` and
+  `Dictators-0.2.0-linux-x86_64.tar.gz`. A tag with a dash (`v0.3.0-beta1`) makes a pre-release.
+- Actions > Release > Run workflow: the same builds without a release; the files are in
+  the run's artifacts. An optional version and "skip the tests" can be set there.
+
+Windows and Linux are exported on Ubuntu, macOS on a macOS runner (ad-hoc codesign and
+`hdiutil` for the .dmg). The macOS build is not notarized, so on first launch macOS asks
+to open it with right-click > Open. `tools/ci_setup_godot.sh` installs Godot and only the
+needed export templates; `tools/set_version.sh` writes the tag's version into the project.
+
 ## Playing
 
 - Left click: select a unit, open a city. Right click: move or set a route.

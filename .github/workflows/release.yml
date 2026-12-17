@@ -1,0 +1,119 @@
+# Release builds for macOS, Windows and Linux.
+#
+# - Push a tag like v0.2.0: tests run, the game is exported for all three
+#   platforms with version 0.2.0, and a GitHub Release with the files is made.
+# - Run it by hand (Actions > Release > Run workflow): the same builds, kept as
+#   workflow artifacts, with no release.
+#
+# Windows and Linux are exported on Ubuntu. macOS is exported on a macOS runner
+# because the .app is signed (ad-hoc) with codesign and the .dmg needs hdiutil.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version for the build (empty: keep the one in project.godot)"
+        required: false
+        default: ""
+      skip_tests:
+        description: "Skip the tests"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  GODOT_VERSION: "4.7.2"
+  VERSION: ${{ github.ref_type == 'tag' && github.ref_name || inputs.version }}
+
+jobs:
+  test:
+    name: Tests
+    if: ${{ !inputs.skip_tests }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.godot-ci
+          key: godot-${{ env.GODOT_VERSION }}-${{ runner.os }}-none
+      - name: Install Godot
+        run: tools/ci_setup_godot.sh "$GODOT_VERSION" none
+      - name: Run tests
+        run: tools/run_tests.sh
+
+  build:
+    name: Build ${{ matrix.platform }}
+    needs: test
+    # Runs after the tests pass, or when they were skipped.
+    if: ${{ !cancelled() && (needs.test.result == 'success' || needs.test.result == 'skipped') }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: linux
+            os: ubuntu-latest
+          - platform: windows
+            os: ubuntu-latest
+          - platform: macos
+            os: macos-latest
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.godot-ci
+          key: godot-${{ env.GODOT_VERSION }}-${{ runner.os }}-${{ matrix.platform }}
+      - name: Install Godot and export templates
+        run: tools/ci_setup_godot.sh "$GODOT_VERSION" ${{ matrix.platform }}
+      - name: Set version
+        if: ${{ env.VERSION != '' }}
+        run: tools/set_version.sh "$VERSION"
+      - name: Export
+        run: tools/build_release.sh --skip-tests ${{ matrix.platform }}
+      - name: Upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: dictators-${{ matrix.platform }}
+          path: |
+            build/Dictators-*.dmg
+            build/Dictators-*.zip
+            build/Dictators-*.tar.gz
+          if-no-files-found: error
+          compression-level: 0
+
+  release:
+    name: GitHub Release
+    needs: build
+    if: ${{ github.ref_type == 'tag' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          pattern: dictators-*
+          merge-multiple: true
+      - run: ls -la dist
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*
+          generate_release_notes: true
+          prerelease: ${{ contains(github.ref_name, '-') }}
