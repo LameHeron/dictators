@@ -6,7 +6,7 @@ title: Dictators
 tagline: Turn-based empire building in the spirit of the 1991 classic, with sprawling district cities.
 developer: LameHeron
 publisher: LameHeron
-releaseDate: "TODO"
+releaseDate: "2026-12-17"
 website: https://github.com/LameHeron/dictators
 
 descriptionFile: description.md
@@ -30,23 +30,23 @@ tags:
   - Moddable
   - AI opponents
 
-ageRating: TODO
+ageRating: "E10+"   # as Sid Meier's Civilization VII (ESRB)
 players:
   min: 1
   max: 8
   online: true
 
 media:
-  poster: TODO                          # 2:3 portrait cover, required
-  hero: ../docs/screenshots/map.png     # 1280x720
+  poster: media/poster.jpg               # 800x1200, tools/gen_poster.py
+  hero: ../docs/screenshots/map.jpg     # 1280x720
   screenshots:
-    - ../docs/screenshots/map.png
-    - ../docs/screenshots/menu.png
-    - ../docs/screenshots/new_game.png
-    - ../docs/screenshots/city.png
-    - ../docs/screenshots/techs.png
-    - ../docs/screenshots/diplomacy.png
-    - ../docs/screenshots/infopedia.png
+    - ../docs/screenshots/map.jpg
+    - ../docs/screenshots/menu.jpg
+    - ../docs/screenshots/new_game.jpg
+    - ../docs/screenshots/city.jpg
+    - ../docs/screenshots/techs.jpg
+    - ../docs/screenshots/diplomacy.jpg
+    - ../docs/screenshots/infopedia.jpg
   accentColor: "#e0b03a"
 
 # Assets of the GitHub Release made by .github/workflows/release.yml for tag v0.1.0
@@ -96,3 +96,15 @@ locales:
       цивилизацию от первых поселенцев до космической эры, расширяя города на многие
       гексы специализированными районами.
     descriptionFile: description.ru.md
+  es:
+    tagline: Construye un imperio por turnos al estilo del clásico de 1991, con ciudades de muchos distritos.
+    description: >-
+      Un juego de estrategia 4X por turnos con pixel art retro y sonido al estilo AdLib. Guía a
+      tu civilización desde los primeros colonos hasta la era espacial, extendiendo tus ciudades
+      por muchas casillas hexagonales con distritos especializados.
+    descriptionFile: description.es.md
+  ja:
+    tagline: 1991年の名作を思わせるターン制の帝国建設。都市は多くの地区へと広がる。
+    description: >-
+      レトロなピクセルアートとAdLib風サウンドのターン制4Xストラテジー。最初の開拓者から宇宙時代まで文明を導き、専門地区で都市を多くのヘクスへと広げよう。
+    descriptionFile: description.ja.md

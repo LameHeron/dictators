@@ -8,17 +8,17 @@ rules) extended with ideas from modern 4X games: cities that grow over many tile
 with specialized districts, specialists, a tech tree, a civics tree, governments,
 religion and culture. Hex map, Godot 4.7, everything data-driven in YAML.
 
-![The map in the ancient era](docs/screenshots/map.png)
+![The map in the ancient era](docs/screenshots/map.jpg)
 
 ## Screenshots
 
 | | |
 |---|---|
-| ![Main menu](docs/screenshots/menu.png) | ![New game on the Earth map](docs/screenshots/new_game.png) |
+| ![Main menu](docs/screenshots/menu.jpg) | ![New game on the Earth map](docs/screenshots/new_game.jpg) |
 | Main menu | New game: random maps or the real Earth |
-| ![City screen](docs/screenshots/city.png) | ![Technology tree](docs/screenshots/techs.png) |
+| ![City screen](docs/screenshots/city.jpg) | ![Technology tree](docs/screenshots/techs.jpg) |
 | City screen: tiles, yields, specialists, production | Technology tree with the science advisor |
-| ![Diplomacy](docs/screenshots/diplomacy.png) | ![Infopedia](docs/screenshots/infopedia.png) |
+| ![Diplomacy](docs/screenshots/diplomacy.jpg) | ![Infopedia](docs/screenshots/infopedia.jpg) |
 | Diplomacy with rival leaders | Infopedia: every unit, building and rule |
 
 Screenshots come from the smoke tour in English:
