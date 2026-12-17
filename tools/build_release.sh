@@ -91,6 +91,9 @@ build_linux() {
   mkdir -p "$dir"
   "$GODOT" --headless --path "$GAME" --export-release "Linux" "$dir/Dictators.x86_64"
   chmod +x "$dir/Dictators.x86_64"
+  # Icon and desktop entry (from tools/gen_icon.py) for menus and launchers.
+  cp "$GAME/icons/linux/256x256/dictators.png" "$dir/dictators.png"
+  cp "$GAME/icons/dictators.desktop" "$dir/dictators.desktop"
   tar -czf "$tgz" -C "$OUT" linux
   echo "Built $dir/Dictators.x86_64"
   echo "Built $tgz"

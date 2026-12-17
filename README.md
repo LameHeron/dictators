@@ -766,6 +766,11 @@ every building, wonder, tech, civic, government, belief and specialist. A PNG th
 hand-drawn and is never overwritten (`--force` overrides). Objects without a sprite
 fall back to procedural art.
 
+App icon: `tools/gen_icon.py` draws it (32x32 pixel art plus a 16x16 variant) and
+writes `apps/desktop/icons/`: `icon.png` (project and window icon), `icon.ico`
+(Windows exe), `icon.icns` (macOS app) and `linux/<size>/dictators.png` with a
+`dictators.desktop` entry, which `tools/build_release.sh linux` puts next to the binary.
+
 ## Data and hot reload
 
 There are no balance numbers in code.
