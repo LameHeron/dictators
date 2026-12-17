@@ -61,6 +61,7 @@ strings:
   setup_size_huge: "巨大 (200×120)"
   setup_size_medium: "中"
   setup_size_very_large: "特大"
+  setup_size_giant: "超巨大"
   setup_earth: "地球（真实地理，历史起始位置）"
   setup_scenario: "剧本：%s"
   setup_generated: "生成：%s"

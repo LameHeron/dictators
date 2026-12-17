@@ -60,6 +60,7 @@ strings:
   setup_size_huge: "Riesig (200×120)"
   setup_size_medium: "Mittel"
   setup_size_very_large: "Sehr groß"
+  setup_size_giant: "Gigantisch"
   setup_earth: "Erde (echte Geografie, historische Startpunkte)"
   setup_scenario: "Szenario: %s"
   setup_generated: "Generiert: %s"

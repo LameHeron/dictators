@@ -19,6 +19,7 @@ sizes:
   medium:     { width: 100, height: 60,  island_km2: 6000, rivers: 4, start_distance: 3, resource_scale: 1.0 }
   large:      { width: 140, height: 84,  island_km2: 2500, rivers: 5, start_distance: 4, resource_scale: 2.0 }
   very_large: { width: 200, height: 120, island_km2: 1000, rivers: 6, start_distance: 5, resource_scale: 4.0 }
+  huge:       { width: 284, height: 170, island_km2: 500,  rivers: 7, start_distance: 7, resource_scale: 8.0 }
 
 # Narrow seas: the cells along each line become water, so seas stay connected
 # (and Britain, Sicily or Sri Lanka stay islands) on a coarse grid.

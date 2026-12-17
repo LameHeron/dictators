@@ -61,6 +61,7 @@ strings:
   setup_size_huge: "Khổng lồ (200×120)"
   setup_size_medium: "Vừa"
   setup_size_very_large: "Rất lớn"
+  setup_size_giant: "Siêu lớn"
   setup_earth: "Trái Đất (địa lý thật, vị trí xuất phát lịch sử)"
   setup_scenario: "Kịch bản: %s"
   setup_generated: "Tạo ngẫu nhiên: %s"

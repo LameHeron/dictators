@@ -1,8 +1,8 @@
 extends TestCase
 ## The Earth maps (maps/earth, built by tools/gen_earth from real geodata).
 
-const SIZES: Array[String] = ["medium", "large", "very_large"]
-const DIMS: Array[Vector2i] = [Vector2i(100, 60), Vector2i(140, 84), Vector2i(200, 120)]
+const SIZES: Array[String] = ["medium", "large", "very_large", "huge"]
+const DIMS: Array[Vector2i] = [Vector2i(100, 60), Vector2i(140, 84), Vector2i(200, 120), Vector2i(284, 170)]
 
 
 func _load(size: String) -> HexMap:

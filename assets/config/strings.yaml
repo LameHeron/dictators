@@ -61,6 +61,7 @@ strings:
   setup_size_huge:   { en: Huge (200×120), ru: Огромная (200×120) }
   setup_size_medium: { en: Medium, ru: Средняя }
   setup_size_very_large: { en: Very large, ru: Очень большая }
+  setup_size_giant: { en: Giant, ru: Гигантская }
   setup_earth:       { en: "Earth (real geography, historical starts)", ru: "Земля (реальная география, исторические старты)" }
   setup_scenario:    { en: "Scenario: %s", ru: "Сценарий: %s" }
   setup_generated:   { en: "Generated: %s", ru: "Генерация: %s" }
