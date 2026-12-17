@@ -33,7 +33,7 @@ const SPEC: Dictionary = {
 	"open_dogma_slot": "p", "set_policy": "pss", "tax_step": "pi", "state_policy_step": "psi",
 	# Diplomacy.
 	"declare_war": "pP", "propose_peace": "pP", "answer_peace": "Pb",
-	"propose_deal": "pPaa", "answer_deal": "ib", "congress_vote": "psb",
+	"propose_deal": "pPaa", "answer_deal": "ib?b", "congress_vote": "psb",
 	"propose_supply": "d", "answer_supply": "ib", "cut_supply": "ip", "resume_supply": "ip", "cancel_supply": "ip",
 }
 
@@ -288,7 +288,7 @@ static func apply(world: World, cmd: Dictionary) -> Variant:
 		"propose_deal":
 			return Diplomacy.propose(world, a[0], a[1], a[2], a[3])
 		"answer_deal":
-			Diplomacy.answer_offer(world, a[0], a[1])
+			Diplomacy.answer_offer(world, a[0], a[1], a.size() > 2 and bool(a[2]))
 		"congress_vote":
 			Congress.vote(world, a[0], a[1], a[2])
 		"propose_supply":

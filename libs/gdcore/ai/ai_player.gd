@@ -826,7 +826,7 @@ func _wanted_improvement(world: World, u: Unit, cell: Vector2i) -> String:
 ## the nearest base; with nothing to hit they stay home.
 func _move_aircraft(world: World, p: Player, u: Unit) -> void:
 	var reach: int = world.full_moves(u) / Unit.MP / 2
-	if world.is_air_base(u.cell, p.id) and world.in_war(p.id):
+	if world.is_air_base(u.cell, p.id, u) and world.in_war(p.id):
 		var best := Vector2i(-1, -1)
 		var best_c := 0.0
 		for c: Vector2i in world.map.cells_in_radius(u.cell, reach):
@@ -844,7 +844,7 @@ func _move_aircraft(world: World, p: Player, u: Unit) -> void:
 				if world.move_unit(u.id, step) != "moved":
 					break
 	var u2: Unit = world.unit(u.id)
-	if u2 != null and world.is_air_base(u2.cell, p.id) and u2.moves_left > 0 and world.in_war(p.id):
+	if u2 != null and world.is_air_base(u2.cell, p.id, u2) and u2.moves_left > 0 and world.in_war(p.id):
 		# Rebase to our city closest to the enemy.
 		var front: City = null
 		var fd := 1 << 20
@@ -858,7 +858,7 @@ func _move_aircraft(world: World, p: Player, u: Unit) -> void:
 		if front != null and front.cell != u2.cell and world.map.distance(u2.cell, front.cell) <= world.full_moves(u2) / Unit.MP:
 			world.set_goto(u2.id, front.cell)
 			return
-	if u2 == null or world.is_air_base(u2.cell, p.id):
+	if u2 == null or world.is_air_base(u2.cell, p.id, u2):
 		if u2 != null:
 			world.sentry(u2.id)
 		return

@@ -183,6 +183,7 @@ strings:
   dip_offer_from:    { en: "%s of the %s proposes a deal", ru: "%s (%s) предлагает сделку" }
   dip_accept:        { en: Accept, ru: Принять }
   dip_decline:       { en: Decline, ru: Отказать }
+  dip_decline_snooze: { en: "No for %d turns", ru: "Нет на %d ходов" }
   dip_item_gold:     { en: Gold, ru: Золото }
   dip_item_gold_n:   { en: "%d gold", ru: "%d золота" }
   dip_item_tech:     { en: Technology, ru: Технология }
@@ -369,6 +370,7 @@ strings:
   act_auto_explore:  { en: Explore (X), ru: Разведка (X) }
 
   hud_capture:       { en: "Capture without a fight", ru: "Похитить без боя" }
+  hud_not_met:       { en: Not met yet, ru: Ещё не встречались }
   hud_battle_chance: { en: "Win chance %d%% (%.1f vs %.1f)", ru: "Шанс победы %d%% (%.1f против %.1f)" }
   dep_depth_0:       { en: on the surface, ru: на поверхности }
   dep_depth_1:       { en: shallow, ru: неглубоко }
@@ -943,7 +945,8 @@ strings:
   pedia_ab_paradrop: { en: "Drops by parachute from a city", ru: "Высаживается с парашютом из города" }
   pedia_ab_sam:      { en: "Shoots down aircraft attacking nearby", ru: "Сбивает самолёты, атакующие поблизости" }
   pedia_ab_missile_carrier: { en: "Carries missiles", ru: "Несёт ракеты" }
-  pedia_ab_carrier:  { en: "Carries aircraft", ru: "Несёт самолёты" }
+  pedia_ab_carrier:  { en: "Carries light aircraft", ru: "Несёт лёгкие самолёты" }
+  pedia_ab_carrier_based: { en: "Can land on a carrier", ru: "Может садиться на авианосец" }
   pedia_ab_stealth:  { en: "Hard to shoot down", ru: "Малозаметен для ПВО" }
 
   # Resources, religion and government expansion: automation, airlift, dogmas, policy cards, taxes.

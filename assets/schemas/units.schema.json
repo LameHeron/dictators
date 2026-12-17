@@ -67,6 +67,7 @@
           "anti_air",
           "build_improvements",
           "carrier",
+          "carrier_based",
           "found_city",
           "great_person",
           "intercept",

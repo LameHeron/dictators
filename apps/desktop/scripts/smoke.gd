@@ -103,6 +103,7 @@ func run() -> void:
 		await _volcano_demo(game, cities[0])
 		await _wonder_demo(game, cities[0])
 		await _watch_demo(game, cities[0])
+		await _unit_owner_demo(game, cities[0])
 	if not cities.is_empty():
 		game.open_city(cities[0].id)
 		await _frames(10)
@@ -335,6 +336,50 @@ func _watch_demo(game: GameScreen, c: City) -> void:
 	await _frames(10)
 	await _shot("08x_pedia_watchtower")
 	game.close_dialogs()
+
+
+## A foreign unit next to our city: the mouse over it shows whose it is
+## (08u_unit_owner); then a deal offer with "No for 10 turns" (10n_deal_offer).
+func _unit_owner_demo(game: GameScreen, c: City) -> void:
+	var w: World = game.world
+	var other: int = -1
+	for o: Player in w.players:
+		if o.id != c.owner and o.alive and not o.barbarian:
+			other = o.id
+			break
+	if other < 0:
+		return
+	var at := Vector2i(-1, -1)
+	for cell: Vector2i in w.map.neighbors(c.cell):
+		if w.is_land(cell) and w.units_at(cell).is_empty() and w.city_at(cell) == null:
+			at = cell
+			break
+	if at.x < 0:
+		return
+	w.meet(c.owner, other)
+	w.create_unit("warriors", other, at)
+	w.create_unit("warriors", other, at)
+	w.create_unit("settlers", other, at)
+	w.update_visibility(c.owner)
+	game.camera.center_on_cell(c.cell)
+	game.camera.set_pixel_zoom(4.0)
+	game._dirty = true
+	await _frames(5)
+	var screen: Vector2 = game.renderer.get_global_transform_with_canvas() * game.renderer.cell_center(at)
+	game.get_viewport().warp_mouse(screen)
+	var ev := InputEventMouseMotion.new()
+	ev.position = screen
+	ev.global_position = screen
+	Input.parse_input_event(ev)
+	await _frames(6)
+	await _shot("08u_unit_owner")
+	game._unit_tip.visible = false
+	Diplomacy.offer_to_human(w, other, c.owner, [{"kind": "gold", "amount": 50}], [{"kind": "open_borders"}])
+	Dialogs.deal_offer(game, w.deal_offers.size() - 1)
+	await _frames(5)
+	await _shot("10n_deal_offer")
+	game.close_dialogs()
+	w.deal_offers.clear()
 
 
 func _road_demo(game: GameScreen, c: City) -> void:

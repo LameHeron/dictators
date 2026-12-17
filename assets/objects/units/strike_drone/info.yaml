@@ -7,6 +7,7 @@ cost: 70
 attack: 12
 defense: 2
 moves: 12
+abilities: [carrier_based]
 fuel: 2
 requires_tech: drones
 requires_resource: [aluminum, microchips, lithium]

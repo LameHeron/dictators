@@ -7,7 +7,8 @@ cost: 60
 attack: 8
 defense: 2
 moves: 5
-abilities: [submerged]
+abilities: [submerged, missile_carrier]
+air_cargo: 1                     # one missile in its tubes
 requires_tech: combustion
 requires_resource: [oil]
 obsoleted_by: nuclear_submarine

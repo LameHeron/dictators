@@ -44,6 +44,7 @@ var wonders: Dictionary = {}      # building id -> city id
 var treaties: Array[Dictionary] = []     # { kind: open_borders|alliance|resource, a, b, until, id? } (see Diplomacy)
 var memory: Dictionary = {}                # "a:b" -> [ { reason, value, until } ]: what a remembers about b
 var deal_offers: Array[Dictionary] = []    # deals waiting for a human: { from, to, give, get }
+var deal_mutes: Dictionary = {}             # "from:to" -> turn until which `to` refuses offers from `from` (Diplomacy.mute_offers)
 var _dip_cache: Dictionary = {}
 var trade_routes: Array[Dictionary] = []  # { from, to, owner, sea, since } (see Trade)
 var supply_deals: Array[Dictionary] = []   # oil and gas supply contracts (see Pipelines)
@@ -1368,7 +1369,7 @@ func can_produce(c: City, kind: String, id: String) -> bool:
 			var obs: String = unit_for_civ(str(ud.get("obsoleted_by", "")), p.civ)
 			if not obs.is_empty() and _tech_ok(p, data.find("units", obs)):
 				return false
-			if ud.get("domain", "land") == "sea" and not _is_coastal(c):
+			if ud.get("domain", "land") == "sea" and not can_launch_ships(c):
 				return false
 			return true
 		"building":
@@ -1540,6 +1541,20 @@ func _is_coastal(c: City) -> bool:
 		if not is_land(n):
 			return true
 	return false
+
+
+## Whether the city can build ships: it is on the coast or has a port
+## (a harbor district on the water, even when the center itself is inland).
+func can_launch_ships(c: City) -> bool:
+	return _is_coastal(c) or c.has_district("harbor")
+
+
+## Where a new unit of the city appears: ships of an inland city with a port
+## are launched from the harbor tile.
+func unit_spawn_cell(c: City, unit_id: String) -> Vector2i:
+	if str(data.find("units", unit_id).get("domain", "land")) == "sea" and not _is_coastal(c) and c.has_district("harbor"):
+		return c.district_cell("harbor")
+	return c.cell
 
 
 ## Everything the city can produce now: [ { kind, id } ].
@@ -2156,8 +2171,9 @@ func declare_war(a: int, b: int) -> bool:
 # ---------------------------------------------------------------- aircraft
 
 ## Where aircraft may land: own (or allied) cities, airfields and carriers with room,
-## unless volcanic ash covers the tile.
-func is_air_base(cell: Vector2i, pid: int) -> bool:
+## unless volcanic ash covers the tile. With `plane` a ship counts only when that
+## plane is aboard it (carriers take light planes, submarines missiles).
+func is_air_base(cell: Vector2i, pid: int, plane: Unit = null) -> bool:
 	cell = map.wrap_cell(cell)
 	if ash.has(cell):
 		return false
@@ -2169,8 +2185,17 @@ func is_air_base(cell: Vector2i, pid: int) -> bool:
 		return true
 	for u: Unit in units_at(cell):
 		if u.owner == pid and (has_ability(u, "carrier") or has_ability(u, "missile_carrier")):
-			return true
+			if plane == null or plane.transport == u.id:
+				return true
 	return false
+
+
+## Whether the ship can take this aircraft aboard: carriers take light planes
+## (ability carrier_based), missile carriers (submarines) take missiles.
+func can_carry_plane(ship: Unit, plane: Unit) -> bool:
+	if has_ability(plane, "missile"):
+		return has_ability(ship, "missile_carrier")
+	return has_ability(ship, "carrier") and has_ability(plane, "carrier_based")
 
 
 ## At the end of a turn aircraft away from a base burn a turn of fuel and are
@@ -2184,7 +2209,7 @@ func _air_fuel(pid: int) -> void:
 			event.emit("air_lost", {"unit": u.id, "owner": pid})
 			remove_unit(u.id)
 			continue
-		if is_air_base(u.cell, pid):
+		if is_air_base(u.cell, pid, u):
 			u.fuel = GameData.int_of(unit_def(u), "fuel", 1)
 			continue
 		if u.fuel < 0:
@@ -2372,7 +2397,7 @@ func _on_built(c: City, bd: Dictionary) -> void:
 
 func _carrier_with_room(pid: int, cell: Vector2i, plane: Unit = null) -> Unit:
 	for s: Unit in units_at(cell):
-		var takes: bool = has_ability(s, "carrier") or (has_ability(s, "missile_carrier") and plane != null and has_ability(plane, "missile"))
+		var takes: bool = has_ability(s, "carrier") if plane == null else can_carry_plane(s, plane)
 		if s.owner == pid and takes:
 			var used := 0
 			for cg: Unit in cargo_of(s):
@@ -2613,7 +2638,7 @@ func _begin_player_turn(pid: int) -> void:
 	for u: Unit in units_of(pid):
 		u.moves_left = full_moves(u)
 		u.done = false
-		if domain_of(u) == "air" and is_air_base(u.cell, pid):
+		if domain_of(u) == "air" and is_air_base(u.cell, pid, u):
 			u.fuel = GameData.int_of(unit_def(u), "fuel", 1)
 		if u.activity == "fortify":
 			u.fortified = true
@@ -2770,7 +2795,7 @@ func _produce(c: City, rep: Dictionary, effects: Array[Dictionary]) -> void:
 			if pop_cost > 0 and c.size <= pop_cost:
 				return
 			c.size -= pop_cost
-			var u: Unit = create_unit(id, c.owner, c.cell, c.id)
+			var u: Unit = create_unit(id, c.owner, unit_spawn_cell(c, id), c.id)
 			u.veteran = Modifiers.total(effects, "veteran_units") > 0
 			# Geologists go surveying on their own (the AI drives its own units).
 			if player(c.owner).human and bool((ud.get("survey", {}) as Dictionary).get("auto", false)) and Automation.can_auto_survey(self, u):
@@ -3106,7 +3131,7 @@ func to_dict() -> Dictionary:
 		"projects_done": projects_done.duplicate(), "fallout": _cell_values(fallout), "congress": congress.duplicate(true),
 		"sea_level": sea_level, "history": history.duplicate(true), "score_history": score_history.duplicate(true),
 		"trade_routes": trade_routes.duplicate(true), "pipelines": Pipelines.to_dict(self), "plant_owner": PowerGrid.to_list(self), "watch": WatchPosts.to_dict(self),
-		"treaties": treaties.duplicate(true), "memory": memory.duplicate(true), "deal_offers": deal_offers.duplicate(true),
+		"treaties": treaties.duplicate(true), "memory": memory.duplicate(true), "deal_offers": deal_offers.duplicate(true), "deal_mutes": deal_mutes.duplicate(),
 		"peace_offers": offers, "game_over": game_over, "winner": winner, "victory": victory,
 		"messages": messages.duplicate(true), "settings": settings.duplicate(),
 	}
@@ -3227,6 +3252,8 @@ static func from_dict(data_: GameData, d: Dictionary) -> World:
 		for m4: Dictionary in w.memory[k4]:
 			m4["value"] = int(m4["value"])
 			m4["until"] = int(m4["until"])
+	for mk: String in (d.get("deal_mutes", {}) as Dictionary):
+		w.deal_mutes[mk] = int(d["deal_mutes"][mk])
 	for o: Dictionary in d.get("deal_offers", []):
 		w.deal_offers.append({"from": int(o["from"]), "to": int(o["to"]), "give": _int_items(o["give"]), "get": _int_items(o["get"])})
 	for tr: Dictionary in d.get("trade_routes", []):

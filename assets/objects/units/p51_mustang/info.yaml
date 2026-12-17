@@ -8,7 +8,7 @@ attack: 6
 defense: 4
 moves: 12
 fuel: 1
-abilities: [intercept]
+abilities: [intercept, carrier_based]
 requires_tech: flight
 obsoleted_by: jet_fighter
 requires_resource: [oil, rubber]

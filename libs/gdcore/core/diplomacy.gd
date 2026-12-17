@@ -374,6 +374,8 @@ static func _transfer(world: World, from: int, to: int, it: Dictionary) -> void:
 ## A deal waiting for a human: { from, to, give, get } where `give` goes from
 ## `from` to `to` and `get` from `to` to `from`.
 static func offer_to_human(world: World, from: int, to: int, give: Array, get: Array) -> void:
+	if offers_muted(world, from, to):
+		return
 	for o: Dictionary in world.deal_offers:
 		if int(o["from"]) == from and int(o["to"]) == to:
 			return
@@ -381,15 +383,44 @@ static func offer_to_human(world: World, from: int, to: int, give: Array, get: A
 	world.event.emit("deal_offer", {"from": from, "to": to})
 
 
-static func answer_offer(world: World, index: int, accept: bool) -> void:
+## Answers a deal offer. `snooze` declines it and also refuses any further
+## offers from the same civilization for rules.diplomacy.snooze_turns turns.
+static func answer_offer(world: World, index: int, accept: bool, snooze: bool = false) -> void:
 	if index < 0 or index >= world.deal_offers.size():
 		return
 	var o: Dictionary = world.deal_offers[index]
 	world.deal_offers.remove_at(index)
 	if accept:
 		execute(world, int(o["from"]), int(o["to"]), o["give"], o["get"])
-	else:
-		remember(world, int(o["from"]), int(o["to"]), "refused", -3, 20)
+		return
+	remember(world, int(o["from"]), int(o["to"]), "refused", -3, 20)
+	if snooze:
+		mute_offers(world, int(o["from"]), int(o["to"]), snooze_turns(world))
+
+
+## How many turns "No for N turns" keeps a civilization's offers away.
+static func snooze_turns(world: World) -> int:
+	return int(_r(world, "snooze_turns", 10))
+
+
+## `to` refuses deal offers from `from` until turn + turns.
+static func mute_offers(world: World, from: int, to: int, turns: int) -> void:
+	world.deal_mutes["%d:%d" % [from, to]] = world.turn + turns
+	# Offers from the same civilization that are already waiting go too.
+	for i: int in range(world.deal_offers.size() - 1, -1, -1):
+		if int(world.deal_offers[i]["from"]) == from and int(world.deal_offers[i]["to"]) == to:
+			world.deal_offers.remove_at(i)
+
+
+## Whether `to` does not want to hear deal offers from `from` right now.
+static func offers_muted(world: World, from: int, to: int) -> bool:
+	var key: String = "%d:%d" % [from, to]
+	if not world.deal_mutes.has(key):
+		return false
+	if world.turn >= int(world.deal_mutes[key]):
+		world.deal_mutes.erase(key)
+		return false
+	return true
 
 
 ## A human (or any player) proposes a deal to an AI: true when it was accepted.

@@ -7,7 +7,7 @@ cost: 60
 attack: 4
 defense: 3
 moves: 10
-abilities: [intercept]
+abilities: [intercept, carrier_based]
 fuel: 1
 requires_tech: flight
 requires_resource: [oil, rubber]

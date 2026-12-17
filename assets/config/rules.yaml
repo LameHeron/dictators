@@ -207,6 +207,7 @@ rules:
     refuse_below: -50            # no deals at all below this attitude
     attitude_weight: 2           # gold per point of attitude when weighing a deal
     ai_deal_pct: 25              # chance per turn and known civilization that an AI tries a deal
+    snooze_turns: 10             # "No for N turns" on a deal offer refuses that civilization's offers this long
 
   great_people:                  # core/great_people.gd
     base_cost: 100               # points for the first great person of a type...
